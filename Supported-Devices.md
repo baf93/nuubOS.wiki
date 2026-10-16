@@ -7,7 +7,7 @@ one file.
 | Your console | `DEVICE=` | Tested |
 |---|---|---|
 | RG40XX-V | `rg40xx-v` | ✅ |
-| RG40XX-V (newer screen) | `rg40xx-v-v2` | |
+| RG40XX-V (newer screen) | `rg40xx-v-v2` | ✅ |
 | RG CubeXX | `rgcubexx` | ✅ |
 | RG35XX Pro | `rg35xx-pro` | ✅ (brightness control not tested yet) |
 | RG35XX 2024 | `rg35xx-2024` or `rg35xx-2024-v6` | |

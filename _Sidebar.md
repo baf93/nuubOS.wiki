@@ -6,6 +6,7 @@
 - [First Boot and Setup](First-Boot-and-Setup)
 - [Adding Games](Adding-Games)
 - [BIOS Files](BIOS-Files)
+- [Game Metadata](Game-Metadata)
 
 **Use**
 - [Controls](Controls)

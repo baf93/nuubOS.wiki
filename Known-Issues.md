@@ -6,7 +6,7 @@ tested yet. Please report anything else in the
 
 ## Devices
 
-- Only the **RG40XX-V**, **RG CubeXX** and **RG35XX Pro** have been tested. Every other
+- Only the **RG40XX-V** (both screen versions), **RG CubeXX** and **RG35XX Pro** have been tested. Every other
   model is expected to work but is untested: lid, rotated screen (RG28XX), 720x480
   screen (RG34XX), sticks and lights may need fixes.
 - RG35XX Pro: brightness control (new backlight driver) is untested.

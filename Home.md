@@ -106,7 +106,7 @@ not just stretch the picture.
 | [Installation](Installation) | [Home and Game Library](Home-and-Game-Library) | [Web Control Panel](Web-Control-Panel) | [Updates](Updates) |
 | [First Boot and Setup](First-Boot-and-Setup) | [Playing Games](Playing-Games) | [Remote Access](Remote-Access) | [Troubleshooting](Troubleshooting) |
 | [Adding Games](Adding-Games) | [Quick Menu](Quick-Menu) | [Syncthing](Syncthing) | [Known Issues](Known-Issues) |
-| [BIOS Files](BIOS-Files) | [Systems and Emulators](Systems-and-Emulators) | [PC Streaming](PC-Streaming) | [FAQ](FAQ) |
+| [BIOS Files](BIOS-Files) · [Game Metadata](Game-Metadata) | [Systems and Emulators](Systems-and-Emulators) | [PC Streaming](PC-Streaming) | [FAQ](FAQ) |
 | [Users and Profiles](Users-and-Profiles) | [Media Player](Media-Player) | [Screen Casting](Screen-Casting) | [Privacy](Privacy) |
 | [Settings](Settings) | [Moods](Moods) | [TV and HDMI](TV-and-HDMI) | [License](License) |
 
@@ -118,8 +118,9 @@ have the right to use. You add your own files, legally obtained, for example dum
 from cartridges, discs and consoles you own, or free homebrew. nuubOS does not help
 you obtain anything else, and the project does not accept or share such files.
 
-Game titles shown in the screenshots are examples of how your own library looks;
-the covers are placeholders. All trademarks belong to their owners; nuubOS is not
-affiliated with Anbernic or any game company.
+All trademarks belong to their owners; nuubOS is not affiliated with Anbernic or any
+game company.
+
+<sub>Screenshots show free homebrew games, used under their licenses: *Tobu Tobu Girl* and *Tobu Tobu Girl Deluxe* by Tangram Games ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), *µCity* by Antonio Niño Díaz (GPL-3.0+), *Libbet and the Magic Floor* (zlib), *Concentration Room* and *Thwaite* (GPL-3.0+) by Damian Yerrick. Music: Kevin MacLeod, incompetech.com (CC BY 4.0).</sub>
 
 <sub>nuubOS is free for noncommercial use ([license](License)).</sub>

@@ -57,6 +57,8 @@ After copying with methods 3 or 4, run **Settings → Gaming → Scan for New Ga
 
 ## Cover art and game information
 
+Full guide: [Game Metadata](Game-Metadata).
+
 | | |
 |---|---|
 | ![Settings → Gaming → Library](images/gaming_library.png) |   |
