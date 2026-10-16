@@ -11,6 +11,7 @@ Switch it on, pick a game, play. On the go, on your TV, with your family.</p>
   <a href="Installation"><b>Install in 5 minutes</b></a> ·
   <a href="Supported-Devices"><b>Supported devices</b></a>
 </p>
+<p align="center"><sub>No games, BIOS or copyrighted files included: you bring your own, legally. <a href="#no-games-no-bios-no-copyrighted-content">Why?</a></sub></p>
 
 ---
 
@@ -109,5 +110,16 @@ not just stretch the picture.
 | [Users and Profiles](Users-and-Profiles) | [Media Player](Media-Player) | [Screen Casting](Screen-Casting) | [Privacy](Privacy) |
 | [Settings](Settings) | [Moods](Moods) | [TV and HDMI](TV-and-HDMI) | [License](License) |
 
-<sub>nuubOS is free for noncommercial use. It does not include games or BIOS files.
-Game titles in the screenshots are examples; the covers are placeholders.</sub>
+## No games, no BIOS, no copyrighted content
+
+nuubOS is an operating system only. **It does not include, download or link to any
+games (ROMs), BIOS or firmware files, or any other copyrighted content** you do not
+have the right to use. You add your own files, legally obtained, for example dumped
+from cartridges, discs and consoles you own, or free homebrew. nuubOS does not help
+you obtain anything else, and the project does not accept or share such files.
+
+Game titles shown in the screenshots are examples of how your own library looks;
+the covers are placeholders. All trademarks belong to their owners; nuubOS is not
+affiliated with Anbernic or any game company.
+
+<sub>nuubOS is free for noncommercial use ([license](License)).</sub>
