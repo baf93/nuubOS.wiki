@@ -13,6 +13,20 @@ by themselves, and come back to the built-in screen when you unplug it.
 - On consoles with a lid, closing the lid does not put the console to sleep while
   it is connected to a TV.
 
+| | |
+|---|---|
+| ![Home on a TV](images/tv_home_recent.png) | ![Game Details on a TV](images/tv_game_details.png) |
+| *Home on a TV* | *Game Details on a TV* |
+| ![Music on a TV](images/tv_media_np.png) | ![Systems on a TV](images/tv_home_shelf.png) |
+| *Music on a TV* | *Systems on a TV* |
+
+## Use it as a TV box
+
+You can run the console permanently on the TV, even **with the battery and the screen
+unplugged**: power it from a USB charger, connect HDMI and a controller. nuubOS starts
+directly on the TV (the charging screen, which is shown on the built-in screen, is
+skipped when a TV is connected), and treats the missing battery as normal.
+
 ## If the picture or sound is wrong
 
 - If the TV was off or in standby when you plugged the console in, nuubOS retries

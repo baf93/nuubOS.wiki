@@ -4,6 +4,17 @@ Open **Settings** from Home (Start). Categories are on the left; moving over one
 shows its real page on the right. Each section has a chip: **USER** settings belong
 to the current user, **DEVICE** settings apply to everyone.
 
+| | |
+|---|---|
+| ![General](images/general_profile.png) | ![Connectivity](images/connectivity.png) |
+| *General* | *Connectivity* |
+| ![Controllers & Input](images/controllers.png) | ![Gaming](images/gaming.png) |
+| *Controllers & Input* | *Gaming* |
+| ![Display & Audio](images/display_audio.png) | ![Power](images/power.png) |
+| *Display & Audio* | *Power* |
+| ![System](images/system.png) | ![Input Tester](images/tester.png) |
+| *System* | *Input Tester* |
+
 ## General
 
 - **PROFILE**: name and picture, **Language**, **Mood** (theme, see [Moods](Moods)).
@@ -54,6 +65,7 @@ built-in tracks play (Kevin MacLeod, CC BY 4.0).
 - **Performance Profile**: Auto, Performance, Battery Saver.
 - **Automatic Battery Saver**: switches to Battery Saver below a battery level.
 - **Sleep After**: idle time before Sleep, or Off.
+- **Charge** and **Battery Health**: "No battery" on a console running without one.
 - **Charge Limit**: stop charging at 80, 85, 90 or 95 % to save battery wear when the
   console is often plugged in.
 - **Battery Health**.

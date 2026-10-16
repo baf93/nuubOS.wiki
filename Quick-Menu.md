@@ -6,6 +6,14 @@ clock and the battery are at the top.
 
 ## Sections
 
+| | |
+|---|---|
+| ![Over a game](images/qm_game.png) | ![Audio output and volume](images/qm_audio.png) |
+| *Over a game* | *Audio output and volume* |
+| ![Music while playing](images/qm_music_game.png) | ![Power menu](images/power_menu.png) |
+| *Music while playing* | *Power menu* |
+
+
 **GAME** (only during a game, always first)
 
 - Resume
@@ -44,6 +52,12 @@ progress and a Stop action.
 - Sleep, Restart, Power Off (Restart and Power Off ask for a second press)
 
 ## Notifications
+
+| | |
+|---|---|
+| ![State saved](images/notif_game_saved.png) | ![Headphones connected](images/notif_headphones.png) |
+| *State saved* | *Headphones connected* |
+
 
 Notifications appear in the top right corner, over games too: saved states,
 controllers connecting, low battery, Wi-Fi, finished downloads. Long tasks (a backup,

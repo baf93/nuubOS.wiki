@@ -13,6 +13,11 @@ place to end it.
 
 During a game or a stream only low-delay receivers are offered.
 
+| | |
+|---|---|
+| ![Quick Menu → Cast Screen](images/qm_cast_dropdown.png) | ![Settings → Display & Audio](images/display_audio_cast.png) |
+| *Quick Menu → Cast Screen* | *Settings → Display & Audio* |
+
 ## Settings
 
 **Settings → Display & Audio → SCREEN CASTING**:

@@ -2,6 +2,12 @@
 
 ## Save states
 
+| | |
+|---|---|
+| ![Start from any save](images/start_game.png) | ![Slots with their times](images/qm_game_slot_dropdown.png) |
+| *Start from any save* | *Slots with their times* |
+
+
 A save state stores the exact moment of the game. Your in-game saves (battery saves,
 memory cards) are kept too, separately.
 
@@ -23,6 +29,14 @@ Beginning**.
 Saves and states belong to the user who plays: every user has their own.
 
 ## Game settings
+
+| | |
+|---|---|
+| ![Game Settings](images/game_settings.png) | ![Settings → Gaming](images/gaming.png) |
+| *Game Settings* | *Settings → Gaming* |
+| ![Game Hotkeys](images/game_hotkeys.png) | ![Performance Overlay](images/perf_overlay.png) |
+| *Game Hotkeys* | *Performance Overlay* |
+
 
 Game Details → **Game Settings** changes one game only:
 
@@ -53,6 +67,12 @@ few columns on each side.
 
 ## RetroAchievements
 
+| | |
+|---|---|
+| ![RetroAchievements](images/achievements.png) | ![Hardcore Mode: no save states](images/start_game_hardcore.png) |
+| *RetroAchievements* | *Hardcore Mode: no save states* |
+
+
 [RetroAchievements](https://retroachievements.org) adds achievements to classic
 games. Sign in with your account in **Settings → Gaming → RetroAchievements**. Only
 a sign-in token is stored, not your password.
@@ -61,6 +81,12 @@ a sign-in token is stored, not your password.
 loading states, fast forward and cheats; games always start from the beginning.
 
 ## Cheats
+
+| | |
+|---|---|
+| ![Cheats in the Quick Menu](images/qm_game_cheats.png) |   |
+| *Cheats in the Quick Menu* |   |
+
 
 Quick Menu → **Cheats** during a game. nuubOS finds cheat files for the game in:
 
@@ -72,6 +98,12 @@ Choose a list, then switch the cheats on or off. Your choice is remembered for t
 game. Cheats are not available in Hardcore Mode or during netplay.
 
 ## Netplay (local network)
+
+| | |
+|---|---|
+| ![Host a game](images/qm_game_netplay.png) | ![Join from Home → Netplay](images/netplay.png) |
+| *Host a game* | *Join from Home → Netplay* |
+
 
 Play together on two consoles on the same Wi-Fi network:
 

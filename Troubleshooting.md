@@ -15,7 +15,19 @@ Use a USB-A to USB-C cable. Some USB-C to USB-C chargers do not power these cons
 (see [Supported Devices](Supported-Devices#charging)). Also check **Settings → Power
 → Charge Limit**: charging stops at the limit you set.
 
+## The console shows a battery screen instead of starting
+
+When you plug in the charger while the console is off, it shows the charging screen
+(battery level) and does not start. Press **Power** or **Start** to start nuubOS.
+With a TV connected, or without a battery, the console starts directly.
+
 ## Safe mode
+
+| | |
+|---|---|
+| ![Safe mode](images/safe_screen.png) |   |
+| *Safe mode* |   |
+
 
 If the interface crashes three times in a short time, nuubOS starts in **safe mode**:
 the default look, and a screen with:
@@ -28,6 +40,12 @@ the default look, and a screen with:
 - **Factory Reset** and **Full Factory Reset**.
 
 ## Recovery
+
+| | |
+|---|---|
+| ![Recovery](images/recovery.png) | ![Diagnostics](images/diagnostics.png) |
+| *Recovery* | *Diagnostics* |
+
 
 **Settings → System → Troubleshooting → Recovery** (also in safe mode):
 

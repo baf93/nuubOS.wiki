@@ -55,6 +55,12 @@ the game where it is; Restart and Power Off save its state first.
 
 ## External controllers
 
+| | |
+|---|---|
+| ![Remap any control](images/mapping.png) | ![Input Tester](images/tester.png) |
+| *Remap any control* | *Input Tester* |
+
+
 USB and Bluetooth controllers work in menus and games. With several controllers,
 choose who is player 1, 2 and so on in **Settings → Controllers & Input → Player
 Assignment**, or in a game from the Quick Menu.

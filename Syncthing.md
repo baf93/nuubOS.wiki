@@ -9,6 +9,16 @@ syncs.
 
 ## Setting it up
 
+| | |
+|---|---|
+| ![What is the other device?](images/sync_guide_intro.png) | ![What to sync](images/sync_guide_folders.png) |
+| *What is the other device?* | *What to sync* |
+| ![On the other console](images/sync_guide_console.png) | ![Done](images/sync_guide_done.png) |
+| *On the other console* | *Done* |
+| ![Settings → Gaming → Syncthing](images/sync_page.png) |   |
+| *Settings → Gaming → Syncthing* |   |
+
+
 **Settings → Gaming → SYNCTHING → Syncthing** on. With no device yet, a guided setup
 opens:
 
@@ -29,6 +39,12 @@ opens:
 
 ## Good to know
 
+- **Use the same profile name on every console.** Each profile has its own folders,
+  named after it (for example "nuubOS Saves · Baf"): a profile called "Baf" on two
+  consoles syncs between them, a profile called "Anna" stays separate, even when both
+  sync with the same PC. Upper and lower case do not matter. Renaming a
+  profile creates new folders that the other devices have to accept again.
+- Covers & Metadata are shared by every profile (they are the same for everyone).
 - Saves are matched by the game's file name: the same game must have the same file
   name on every device to share its save.
 - Games themselves are never synced.

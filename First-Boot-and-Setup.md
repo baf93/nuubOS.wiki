@@ -13,6 +13,16 @@ your BIOS files, then restarts. See [Storage, SD2 and Backup](Storage-SD2-and-Ba
 
 ## The steps
 
+| | |
+|---|---|
+| ![Language: Welcome in your language](images/oob_language.png) | ![Date & Time](images/oob_datetime.png) |
+| *Language: Welcome in your language* | *Date & Time* |
+| ![Wi-Fi (skippable)](images/oob_wifi.png) | ![Users](images/oob_users.png) |
+| *Wi-Fi (skippable)* | *Users* |
+| ![Pick an avatar](images/oob_avatar_picker.png) | ![Ready to play](images/oob_ready.png) |
+| *Pick an avatar* | *Ready to play* |
+
+
 1. **Language.** "Welcome" rolls in many languages. Move left and right to pick
    yours, then confirm. nuubOS has 29 languages. The language is also a per-user
    setting you can change later.

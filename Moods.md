@@ -8,6 +8,11 @@ each Mood live; Back keeps the current one.
 nuubOS comes with several Moods. The default **nuubOS** Mood is always available
 and is used in safe mode or if a Mood is broken.
 
+| | |
+|---|---|
+| ![nuubOS (default)](images/home_recent.png) | ![Ember](images/theme_ember.png) |
+| *nuubOS (default)* | *Ember* |
+
 ## Installing a Mood
 
 A Mood is a folder with one text file, `theme.conf`, and an optional preview image.

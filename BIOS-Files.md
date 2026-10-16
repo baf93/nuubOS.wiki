@@ -6,6 +6,12 @@ ideally dumped from hardware you own.
 
 ## Where to put them
 
+| | |
+|---|---|
+| ![Settings → Gaming → BIOS Files](images/bios.png) |   |
+| *Settings → Gaming → BIOS Files* |   |
+
+
 Copy them into the `bios` folder on internal storage (USERDATA), with the **exact
 file names** listed below (names are case-sensitive). The
 [Web Control Panel](Web-Control-Panel) has a **BIOS Files** page where you can drop

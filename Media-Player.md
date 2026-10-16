@@ -13,6 +13,14 @@ Switch between **Music**, **Video** and **Settings** with L2/R2.
 
 ## Music
 
+| | |
+|---|---|
+| ![Music](images/media_home_music.png) | ![An album](images/media_album.png) |
+| *Music* | *An album* |
+| ![Now Playing](images/media_np.png) | ![Control it from the Quick Menu](images/qm_music_game.png) |
+| *Now Playing* | *Control it from the Quick Menu* |
+
+
 - **Albums** (folders of audio files, `Music/Artist/Album` works well; covers from a
   `cover.jpg`/`folder.jpg` or from the files), **Shuffle All**, **Playlists** (make
   your own: left face button → Add to Playlist), your Jellyfin music libraries and a
@@ -32,6 +40,12 @@ plays, to save battery. Press **Start** or **Power** to turn it back on; every o
 button is ignored, so the console can sit in a pocket.
 
 ## Video
+
+| | |
+|---|---|
+| ![Video](images/media_home.png) | ![A video folder](images/media_grid.png) |
+| *Video* | *A video folder* |
+
 
 - **Continue Watching** (local and Jellyfin), **Videos**, **Recordings**, Jellyfin
   video libraries, folder browser.
@@ -56,6 +70,12 @@ Media → Browse → Jellyfin → sign in with your server address, user and pas
 Only plain `http://` addresses work at the moment (no HTTPS).
 
 ## Settings tab
+
+| | |
+|---|---|
+| ![Settings tab](images/media_settings.png) |   |
+| *Settings tab* |   |
+
 
 On consoles with RGB lights: **Show track progress** turns the rings into a progress
 bar of the current song, and **Keep lit with the screen off** keeps them on when the

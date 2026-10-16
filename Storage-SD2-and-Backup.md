@@ -2,6 +2,12 @@
 
 ## The two card slots
 
+| | |
+|---|---|
+| ![Settings → System → Storage](images/storage.png) | ![A new card](images/storage_prompt.png) |
+| *Settings → System → Storage* | *A new card* |
+
+
 - **SD1** (first slot) holds nuubOS and everything that is yours: users, settings,
   saves, states, screenshots, BIOS files, covers, and games too if you like.
 - **SD2** (second slot) is an optional **games card**: ROMs and media only. Your
@@ -25,6 +31,12 @@ the game's state and closes it.
 
 ## Console backup
 
+| | |
+|---|---|
+| ![Backup](images/backup.png) | ![Destination](images/backup_dest.png) |
+| *Backup* | *Destination* |
+
+
 One backup of the whole console, kept up to date automatically.
 
 **Settings → System → Troubleshooting → Backup**:
@@ -45,6 +57,12 @@ tokens and SSH keys are never included.
 Software updates make a backup first, too.
 
 ## Restoring
+
+| | |
+|---|---|
+| ![Choose a backup](images/restore.png) | ![Restoring](images/restore_running.png) |
+| *Choose a backup* | *Restoring* |
+
 
 - **Settings → System → Troubleshooting → Recovery → Restore from Backup**, or
 - the first screen of the setup wizard on a fresh card.

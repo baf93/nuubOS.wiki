@@ -5,6 +5,11 @@ Connectivity → SERVICES**. They share one device password, shown in the same
 section (**Password**; confirm to reveal it). **Regenerate Password** makes a new
 one.
 
+| | |
+|---|---|
+| ![Settings → Connectivity → Services](images/connectivity_services.png) |   |
+| *Settings → Connectivity → Services* |   |
+
 ## File Sharing (SMB)
 
 Turn on **File Sharing (SMB)**. From your computer, open:

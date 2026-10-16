@@ -5,6 +5,14 @@ a PC connected by cable give the best results.
 
 ## Moonlight (Sunshine, GeForce Experience)
 
+| | |
+|---|---|
+| ![Your PCs](images/moonlight_pcs.png) | ![Pairing PIN](images/moonlight_pin.png) |
+| *Your PCs* | *Pairing PIN* |
+| ![Stream Settings](images/moonlight_settings.png) | ![Quick Menu during a stream](images/qm_stream.png) |
+| *Stream Settings* | *Quick Menu during a stream* |
+
+
 [Sunshine](https://github.com/LizardByte/Sunshine) is a free streaming host for
 Windows, Linux and macOS. GeForce Experience's streaming works too on older NVIDIA
 setups.
@@ -30,6 +38,12 @@ settings, quit the app on the PC after streaming.
 when it is off.
 
 ## Steam Link
+
+| | |
+|---|---|
+| ![Download Steam Link](images/steamlink_absent.png) | ![Ready to open](images/steamlink_installed.png) |
+| *Download Steam Link* | *Ready to open* |
+
 
 Valve's Steam Link app streams from Steam on your PC. It is not included in nuubOS:
 Home → Applications → **Steam Link** → **Download** fetches it from Valve (its use is

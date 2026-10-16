@@ -13,6 +13,12 @@ date and time) are shared.
 
 ## Managing users
 
+| | |
+|---|---|
+| ![Who is playing?](images/user_picker.png) | ![Your profile](images/general_profile.png) |
+| *Who is playing?* | *Your profile* |
+
+
 **Settings → General → USERS**:
 
 - **Manage Users**: create, rename, change picture, delete (with confirmation:

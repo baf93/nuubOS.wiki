@@ -18,6 +18,12 @@ yours.
 
 ## How it works
 
+| | |
+|---|---|
+| ![What's New](images/notes_view.png) | ![Installing](images/update_screen.png) |
+| *What's New* | *Installing* |
+
+
 1. **Check** (or wait: with **Check Automatically** on, the console checks once a day
    and shows a notification when a version is available; it never installs by
    itself).

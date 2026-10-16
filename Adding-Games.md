@@ -18,6 +18,12 @@ folders: [Systems and Emulators](Systems-and-Emulators).
 
 ## How to copy them
 
+| | |
+|---|---|
+| ![Files → Actions → Add to Library](images/files_actions.png) | ![nuubOS asks only when unsure](images/files_import_ask.png) |
+| *Files → Actions → Add to Library* | *nuubOS asks only when unsure* |
+
+
 Pick whichever is easiest:
 
 1. **From your computer, with the Web Control Panel.** Turn on **Settings →
@@ -50,6 +56,12 @@ After copying with methods 3 or 4, run **Settings → Gaming → Scan for New Ga
   belong to. Put them in a system folder.
 
 ## Cover art and game information
+
+| | |
+|---|---|
+| ![Settings → Gaming → Library](images/gaming_library.png) |   |
+| *Settings → Gaming → Library* |   |
+
 
 nuubOS can download covers, descriptions, release years and genres:
 **Settings → Gaming → Get Metadata for All Games** (or **Fill Missing Data**).

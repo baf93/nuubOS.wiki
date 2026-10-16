@@ -1,58 +1,113 @@
-# Welcome to nuubOS
+<p align="center">
+  <img src="images/tv_home_recent.png" alt="nuubOS Home on a TV" width="860">
+</p>
 
-nuubOS turns your Anbernic H700 handheld into a console: it starts straight into a
-home screen built for buttons, plays your games through RetroArch, streams games
-from your PC, plays music and video, and updates itself safely.
+<h1 align="center">nuubOS</h1>
+<p align="center"><b>Your Anbernic handheld, turned into a real console.</b><br>
+Switch it on, pick a game, play. On the go, on your TV, with your family.</p>
 
-> **nuubOS is in Alpha.** Nightly images are meant for testers. Keep a copy of your
-> saves, and see [Known Issues](Known-Issues) before you start.
+<p align="center">
+  <a href="https://github.com/baf93/nuubOS/releases"><b>⬇ Download</b></a> ·
+  <a href="Installation"><b>Install in 5 minutes</b></a> ·
+  <a href="Supported-Devices"><b>Supported devices</b></a>
+</p>
+
+---
+
+## Feels like a console, not a file manager
+
+No menus full of folders, no config files to edit. nuubOS starts straight into a home
+screen made for your thumbs: your recently played games with their covers, how long
+you played, and one button to jump back in, right where you left off.
+
+| | |
+|---|---|
+| ![Home](images/home_recent.png) | ![Systems](images/home_shelf.png) |
+| **Pick up where you left off.** Every game remembers its last state. | **All your systems at a glance.** About 80 of them, from the NES to the PSP. |
+| ![Game details](images/game_details.png) | ![Start game](images/start_game.png) |
+| **Game pages worth looking at.** Covers, descriptions, play time, tags. | **Every save at your fingertips.** Hold a button to choose any save state. |
+
+## One menu, everywhere
+
+Press the Menu button anytime: in a game, in a stream, while music plays. Save,
+load, change the volume, cast to the TV, switch user, sleep. The game waits for you.
+
+| | |
+|---|---|
+| ![Quick Menu in a game](images/qm_game.png) | ![Save slots](images/qm_game_slot_dropdown.png) |
+| **The Quick Menu** puts the game first. | **Save slots with times**, never overwritten by mistake. |
+
+## Play everything, beautifully
+
+- **About 80 systems** with emulators tuned for the H700 chip.
+- **Rotating save states**, automatic saves when you sleep or switch off.
+- **Bezels and a soft CRT look** for the classics, a **performance overlay** for the curious.
+- **RetroAchievements** with Hardcore Mode, **cheats**, **netplay** on your Wi-Fi.
+- **Cover art and game info** downloaded for you.
+
+## Bring the whole family
+
+Everyone gets their own profile: their saves, their language, their theme, their
+controls. Pick who is playing when the console starts.
+
+| | |
+|---|---|
+| ![Who is playing](images/user_picker.png) | ![Moods](images/theme_ember.png) |
+| **Profiles for everyone.** | **Moods** change the colours to match yours. |
+
+## More than games
+
+| | |
+|---|---|
+| ![Music](images/media_np.png) | ![Moonlight](images/moonlight_pcs.png) |
+| **A real music and video player.** Hi-res FLAC, your NAS, Jellyfin. Turn the screen off and keep listening. | **Stream your PC games** with Moonlight or Steam Link. |
+
+- **Plug it into your TV** and get a 1080p interface built for the sofa. It even works
+  as a **TV box with no battery and no screen**.
+- **Cast your screen** to a Chromecast, a Windows PC or a DLNA TV.
+- **Sync your saves** between consoles and your PC with Syncthing: no cloud, no account.
+- **Manage it from your browser**: drop games and BIOS files, change settings.
+
+## Worry-free
+
+- **Updates over Wi-Fi**, signed, with **automatic rollback** if something goes wrong.
+- **One-button console backup** to your second card or a USB drive.
+- **Safe mode and recovery** built in, no reflashing.
+- **29 languages.** **No telemetry, no account, no ads.** Works fully offline.
+
+## Made for your screen
+
+640x480, 720x720, 720x480 or a 1080p TV: nuubOS draws a layout for each one, it does
+not just stretch the picture.
+
+| RG CubeXX (720x720) | RG34XX (720x480) |
+|---|---|
+| ![Square screen](images/square_home_recent.png) | ![Wide screen](images/wide_home_recent.png) |
+
+---
 
 ## Get started
 
-1. Check that your console is on the [Supported Devices](Supported-Devices) list.
-2. [Install nuubOS](Installation) on a microSD card.
-3. Go through the [First Boot and Setup](First-Boot-and-Setup).
-4. [Add your games](Adding-Games), and [BIOS files](BIOS-Files) for the systems that
-   need them.
+1. **[Check your device](Supported-Devices)**: RG40XX-V, RG CubeXX, RG35XX Pro and the
+   rest of the Anbernic H700 family.
+2. **[Install nuubOS](Installation)** with Raspberry Pi Imager.
+3. **[Add your games](Adding-Games)**, from your computer's browser or a USB drive.
 
-## Using nuubOS
+> **nuubOS is in Alpha.** Nightly builds are for adventurous testers: keep a copy of
+> your saves and read the [Known Issues](Known-Issues). Feedback is very welcome in
+> the [issue tracker](https://github.com/baf93/nuubOS/issues).
 
-| | |
-|---|---|
-| [Controls](Controls) | Buttons, the Quick Menu, hotkeys |
-| [Home and Game Library](Home-and-Game-Library) | Finding games, collections, tags, game details |
-| [Playing Games](Playing-Games) | Save states, game settings, bezels, achievements, cheats, netplay |
-| [Systems and Emulators](Systems-and-Emulators) | Every system, its folder and its file types |
-| [Users and Profiles](Users-and-Profiles) | Several players on one console |
-| [Settings](Settings) | What every settings page does |
-| [Quick Menu](Quick-Menu) | The menu that works everywhere |
-| [Media Player](Media-Player) | Music, video, Jellyfin, screen off |
-| [PC Streaming](PC-Streaming) | Moonlight and Steam Link |
-| [TV and HDMI](TV-and-HDMI) | Playing on a TV |
-| [Screen Casting](Screen-Casting) | Show the screen on a Chromecast, Miracast or DLNA TV |
+## The guide
 
-## Connecting
+| Start | Play | Connect | Keep it safe |
+|---|---|---|---|
+| [Supported Devices](Supported-Devices) | [Controls](Controls) | [Wi-Fi and Bluetooth](Wi-Fi-and-Bluetooth) | [Storage, SD2 and Backup](Storage-SD2-and-Backup) |
+| [Installation](Installation) | [Home and Game Library](Home-and-Game-Library) | [Web Control Panel](Web-Control-Panel) | [Updates](Updates) |
+| [First Boot and Setup](First-Boot-and-Setup) | [Playing Games](Playing-Games) | [Remote Access](Remote-Access) | [Troubleshooting](Troubleshooting) |
+| [Adding Games](Adding-Games) | [Quick Menu](Quick-Menu) | [Syncthing](Syncthing) | [Known Issues](Known-Issues) |
+| [BIOS Files](BIOS-Files) | [Systems and Emulators](Systems-and-Emulators) | [PC Streaming](PC-Streaming) | [FAQ](FAQ) |
+| [Users and Profiles](Users-and-Profiles) | [Media Player](Media-Player) | [Screen Casting](Screen-Casting) | [Privacy](Privacy) |
+| [Settings](Settings) | [Moods](Moods) | [TV and HDMI](TV-and-HDMI) | [License](License) |
 
-| | |
-|---|---|
-| [Wi-Fi and Bluetooth](Wi-Fi-and-Bluetooth) | Networks, headphones, controllers |
-| [Web Control Panel](Web-Control-Panel) | Manage the console from a browser |
-| [Remote Access](Remote-Access) | SSH, SFTP, file sharing |
-| [Syncthing](Syncthing) | Keep saves in sync between consoles and your PC |
-
-## Keeping things safe
-
-| | |
-|---|---|
-| [Storage, SD2 and Backup](Storage-SD2-and-Backup) | The two card slots, the console backup |
-| [Updates](Updates) | Update channels, how updates and rollback work |
-| [Troubleshooting](Troubleshooting) | Safe mode, recovery, common problems |
-| [Known Issues](Known-Issues) | What does not work yet |
-
-Also: [Moods (themes)](Moods), [FAQ](FAQ), [Privacy](Privacy), [License](License).
-
-## Getting help
-
-Ask or report a problem in the
-[issue tracker](https://github.com/baf93/nuubOS/issues). Attach a diagnostic report
-when you can: see [Troubleshooting](Troubleshooting#diagnostic-report).
+<sub>nuubOS is free for noncommercial use. It does not include games or BIOS files.
+Game titles in the screenshots are examples; the covers are placeholders.</sub>

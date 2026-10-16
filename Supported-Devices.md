@@ -47,6 +47,17 @@ Some models were sold with a newer screen. The variant names end in `-v2` or `-v
 | HDMI output | All models with an HDMI port |
 | Wi-Fi and Bluetooth | Models with Wi-Fi (Realtek RTL8821CS). The original RG35XX 2024 has none |
 
+## Without a battery or a screen
+
+Every model also works **without its battery and without its screen**, for example as
+a box under the TV powered from USB:
+
+- connect the HDMI cable and the power: nuubOS starts straight on the TV;
+- Settings → Power shows **No battery**, the battery icon disappears, and nothing
+  battery-related happens (no low-battery warnings, no automatic Battery Saver).
+
+See [TV and HDMI](TV-and-HDMI#use-it-as-a-tv-box).
+
 ## Charging
 
 Some USB-C chargers do not charge these consoles with a USB-C to USB-C cable: the

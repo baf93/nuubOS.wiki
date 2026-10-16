@@ -2,6 +2,12 @@
 
 ## Wi-Fi
 
+| | |
+|---|---|
+| ![Networks](images/wifi_list.png) | ![On-screen keyboard](images/keyboard.png) |
+| *Networks* | *On-screen keyboard* |
+
+
 **Settings → Connectivity → WI-FI**: switch it on, choose a network, type the
 password with the on-screen keyboard (a USB keyboard works too) or use **Connect
 with WPS**. Hidden networks can be added by name.

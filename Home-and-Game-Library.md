@@ -2,6 +2,12 @@
 
 ## Home
 
+| | |
+|---|---|
+| ![Recently Played](images/home_recent.png) | ![Systems & Collections](images/home_shelf.png) |
+| *Recently Played* | *Systems & Collections* |
+
+
 Home has three rows. Move between them with up and down:
 
 - **Recently Played**: your last 15 games, with the cover, system, when you last
@@ -15,6 +21,12 @@ controllers and a mute icon when the sound is off. Home can play background musi
 
 ## Starting a game
 
+| | |
+|---|---|
+| ![Hold confirm: Start Game](images/start_game.png) |   |
+| *Hold confirm: Start Game* |   |
+
+
 - **Confirm** on a game: it starts where you left it (your latest save state, if
   any).
 - **Hold confirm**: **Start Game** opens. Choose **Start from the Beginning** or one
@@ -24,6 +36,12 @@ controllers and a mute icon when the sound is off. Home can play background musi
 A game whose file is on an SD2 card that is not inserted shows as *Unavailable*.
 
 ## Game Details
+
+| | |
+|---|---|
+| ![Game Details](images/game_details.png) | ![Tags](images/game_details_tags.png) |
+| *Game Details* | *Tags* |
+
 
 Cover, description, year, genre, developer, players, rating, and your play time.
 Actions along the bottom (move with left/right):
@@ -40,11 +58,23 @@ Actions along the bottom (move with left/right):
 
 ## Collections
 
+| | |
+|---|---|
+| ![A system page](images/home_grid.png) | ![Collections](images/home_collections.png) |
+| *A system page* | *Collections* |
+
+
 Make your own lists: Game Details → **Collections** → New Collection. Collections
 appear in **Systems & Collections**. On a collection, the top face button opens its
 management (rename, delete).
 
 ## Find a Game
+
+| | |
+|---|---|
+| ![Find a Game](images/home_find.png) | ![Results](images/home_find_results.png) |
+| *Find a Game* | *Results* |
+
 
 Press **Select** on Home. Search by title, or filter by system, collection, tag,
 decade, genre, number of players, or only games you have never played. **Surprise
