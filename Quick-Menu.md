@@ -19,6 +19,7 @@ clock and the battery are at the top.
 - Resume
 - Save State, Load State, State Slot (shows when each slot was saved)
 - Player Assignment (when an external controller is connected)
+- Stylus and Screen Layout (Nintendo DS games, see [Playing Games](Playing-Games#nintendo-ds))
 - Restart Game
 - Cheats, Netplay (see [Playing Games](Playing-Games))
 - RetroArch: opens RetroArch's own menu, for advanced settings

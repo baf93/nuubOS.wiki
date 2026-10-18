@@ -39,6 +39,8 @@ Menu; held together with another button, it runs a hotkey:
 | Menu + top face button | Fast forward on/off |
 | Menu + L2 | Screenshot |
 | Menu + Start | Save and quit the game |
+| Menu + Select | Nintendo DS: next screen layout |
+| Menu + R2 | Nintendo DS: stylus on/off |
 
 Each user can change them: **Settings → Gaming → Game Hotkeys**.
 

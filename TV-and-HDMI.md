@@ -5,9 +5,10 @@ by themselves, and come back to the built-in screen when you unplug it.
 
 - The interface runs at 1080p (a 4K TV gets 1080p and scales it). It is laid out
   for a TV, with the same controls.
-- Games are drawn at a lower resolution and scaled up by the display hardware, so
-  they keep full speed. Consoles that were played on a TV get the CRT look when the
-  CRT Effect is on.
+- Games are drawn at 720 lines, with whole pixel steps (a NES or SNES game at
+  exactly three times its size), and the display hardware scales that to the TV,
+  so they keep full speed. Consoles that were played on a TV get the CRT look when
+  the CRT Effect is on.
 - Sound goes to the TV. Its volume is the TV's own.
 - Use an external controller (USB or Bluetooth) to play from the sofa.
 - On consoles with a lid, closing the lid does not put the console to sleep while

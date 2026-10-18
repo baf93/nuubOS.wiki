@@ -33,6 +33,7 @@
 **Care**
 - [Storage, SD2 and Backup](Storage-SD2-and-Backup)
 - [Updates](Updates)
+- [Release Notes](Release-Notes)
 - [Troubleshooting](Troubleshooting)
 - [Known Issues](Known-Issues)
 

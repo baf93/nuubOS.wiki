@@ -45,6 +45,8 @@ Game Details → **Game Settings** changes one game only:
 - **Aspect Ratio**: as the game, 4:3, 16:9, full screen, or integer scaling.
 - **Video Filter**: sharp, smooth or pixel; CRT systems default to the CRT Effect
   when it is on.
+- **Emulation Accuracy** (Nintendo DS): Fast, the default, or Accurate if a game
+  misbehaves.
 - **Reset**: back to your general settings.
 
 General options, for each user, in **Settings → Gaming**:
@@ -64,6 +66,19 @@ By default the game fills as much of the screen height as possible with whole
 pixel steps, aligned to the top. Small pictures (Game Boy Advance, PSP, DS) are
 scaled to fit. On square screens (RG CubeXX), 4:3 TV games fill the height and lose a
 few columns on each side.
+
+## Nintendo DS
+
+The two screens can be arranged four ways: **two screens** one above the other, a
+**large top screen** with the bottom one below it, **picture in picture** (the top
+screen fills the picture, the bottom one sits see-through in the corner) and a
+**single screen**. Change it with **Menu + Select** or from the Quick Menu
+(**Screen Layout**); R2 in the game swaps the two screens.
+
+The touch screen works with the **stylus**: turn it on with **Menu + R2** or the
+Quick Menu (**Stylus**). It moves with the right stick, or the left stick or D-pad on
+consoles without one, and **L2** touches. Each game remembers its layout and
+whether the stylus was on.
 
 ## RetroAchievements
 

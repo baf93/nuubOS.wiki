@@ -22,9 +22,14 @@ tested yet. Please report anything else in the
 
 ## Games
 
-- PSP: heavy 3D games draw fewer frames (they keep full game speed).
+- PSP: heavy 3D games draw fewer frames (they keep full game speed); right after
+  loading, a heavy scene can take a few seconds to settle.
 - Nintendo 64: some games run below full speed; homebrew built with recent libdragon
-  does not boot.
+  does not boot. If a game shows graphics errors, pick Mupen64Plus-Next-nuubOS in
+  its Game Settings.
+- Nintendo DS: the Large Top Screen and Picture in Picture layouts show the picture
+  one frame later than the others.
+- On a TV, Saturn and Dreamcast games are drawn at a lower resolution (360 lines).
 - Commodore 64/128, Plus/4 and VIC-20 now need their ROM files, which are no longer
   bundled (see [BIOS Files](BIOS-Files)).
 - Achievement unlocks show RetroArch's own popup, not a nuubOS notification.

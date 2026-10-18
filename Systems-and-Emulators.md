@@ -19,11 +19,11 @@ Systems listed under "Required" in [BIOS Files](BIOS-Files) need firmware files.
 |---|---|---|---|---|
 | Nintendo Entertainment System | `nes` | `famicom`, `fc`, `nintendo` | nes, fds, unf, unif, zip | FCEUmm |
 | Super Nintendo | `snes` | `superfamicom`, `sfc`, `supernes` | sfc, smc, swc, fig, bs, zip | Snes9x |
-| Nintendo 64 | `n64` | `nintendo64` | n64, z64, v64, zip | Mupen64Plus-Next, ParaLLEl N64 |
+| Nintendo 64 | `n64` | `nintendo64` | n64, z64, v64, zip | ParaLLEl N64-nuubOS, Mupen64Plus-Next-nuubOS |
 | Game Boy | `gb` | `gameboy` | gb, zip | Gambatte, mGBA |
 | Game Boy Color | `gbc` | `gameboycolor` | gbc, zip | Gambatte, mGBA |
 | Game Boy Advance | `gba` | `gameboyadvance` | gba, zip | mGBA |
-| Nintendo DS | `nds` | `ds`, `nintendods` | nds, zip | melonDS |
+| Nintendo DS | `nds` | `ds`, `nintendods` | nds, zip | melonDS-nuubOS |
 | Virtual Boy | `virtualboy` | `vb` | vb, zip | Beetle VB |
 | Master System | `mastersystem` | `sms`, `segamastersystem`, `markiii` | sms, zip | Genesis Plus GX, PicoDrive |
 | Mega Drive / Genesis | `megadrive` | `genesis`, `md`, `segagenesis` | md, gen, smd, bin, zip | Genesis Plus GX, PicoDrive |
@@ -33,7 +33,7 @@ Systems listed under "Required" in [BIOS Files](BIOS-Files) need firmware files.
 | Sega Saturn | `saturn` | `segasaturn` | chd, cue, m3u | YabaSanshiro |
 | Dreamcast | `dreamcast` | `dc`, `segadreamcast` | chd, cdi, gdi, m3u | Flycast |
 | PlayStation | `psx` | `ps1`, `ps`, `psone` | chd, cue, m3u, pbp | PCSX ReARMed |
-| PlayStation Portable | `psp` | `playstationportable` | iso, cso, chd, pbp | PPSSPP |
+| PlayStation Portable | `psp` | `playstationportable` | iso, cso, chd, pbp | PPSSPP-nuubOS |
 | PC Engine / TurboGrafx-16 | `pcengine` | `pce`, `turbografx`, `turbografx16` | pce, chd, cue, m3u, zip | Beetle PCE Fast |
 | Neo Geo | `neogeo` | `neogeoaes`, `neogeomvs` | zip, 7z | FinalBurn Neo |
 | Arcade | `arcade` | `fba`, `finalburn` | zip, 7z | FinalBurn Neo, MAME 2003-Plus |
@@ -106,11 +106,15 @@ Systems listed under "Required" in [BIOS Files](BIOS-Files) need firmware files.
 
 The H700 is a modest chip (four Cortex-A53 cores, a small Mali-G31 GPU):
 
-- **Full speed**: everything up to the 16-bit consoles, Game Boy family, PlayStation,
-  most arcade games, home computers.
-- **Most games**: Nintendo 64, Dreamcast, Saturn, Nintendo DS. Some games are slow.
-- **Lighter games**: PSP. Heavy 3D games run with frame skipping (the game runs at
-  full speed but draws fewer frames).
+- **Full speed**: everything up to the 16-bit consoles, Game Boy family, PlayStation
+  (at twice its resolution), most arcade games, home computers, and the Nintendo DS
+  games we tested (60 fps, skipping a frame now and then when needed).
+- **Most games**: Nintendo 64, Dreamcast, Saturn. Some games are slow.
+- **PSP**: light games at full speed. Heavy 3D games keep their real speed but draw
+  fewer frames (God of War: Chains of Olympus at its own 30 fps).
+
+Emulators named **-nuubOS** are versions tuned by nuubOS for the H700. The
+original versions stay available under **Get More Emulators**.
 
 Per-game tips: if a game is slow, try the other emulator in Game Settings, turn
 off Bezels and the CRT Effect for that game, or use the Performance profile in the
