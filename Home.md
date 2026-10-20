@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">nuubOS</h1>
-<p align="center"><b>Your Anbernic handheld, turned into a real console.</b><br>
+<p align="center"><b>Small System. Big Adventures.</b><br>
 Switch it on, pick a game, play. On the go, on your TV, with your family.</p>
 
 <p align="center">
