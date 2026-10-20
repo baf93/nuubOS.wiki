@@ -13,14 +13,11 @@ Wi-Fi, Bluetooth, and the services that let a computer reach the console. Everyt
 **Wi-Fi**
 : On or off. Off saves a little battery when you play offline.
 
-**Networks** (the list)
-: Nearby networks, the best signal first. Choose yours and type the password with the on-screen keyboard. Or open the network and choose **Connect with WPS**, then press the WPS button on your router within two minutes.
+**Connect**
+: Shows the network you are on and opens the list of nearby networks, the best signal first. Choose yours and type the password with the on-screen keyboard. Or open the network and choose **Connect with WPS**, then press the WPS button on your router. **Add Hidden Network** adds a network that does not broadcast its name.
 
-**Hidden network**
-: A network that does not broadcast its name can be added by typing its name and password.
-
-**A saved network** (open it)
-: See the address the console got, forget the network, or set a **manual IP address** (address, gateway, DNS) if your network needs it.
+**Saved Networks**
+: The networks the console remembers. Open one to see the address it got, set a **manual IP address** (address, gateway, DNS) if your network needs it, or forget it.
 
 The console reconnects by itself to the networks it knows. 2.4 GHz and 5 GHz both work; when your router has both, nuubOS prefers 5 GHz. Full guide: [Wi-Fi and Bluetooth](Wi-Fi-and-Bluetooth).
 
@@ -39,7 +36,7 @@ Headphones take the sound as soon as they connect (when the audio output is Auto
 
 ## SERVICES
 
-**SSH**
+**SSH, SCP and SFTP**
 : Terminal and SFTP access to the console as `root` with the device password. For advanced users. See [Remote Access](Remote-Access).
 
 **File Sharing (SMB)**

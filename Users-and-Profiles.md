@@ -23,8 +23,8 @@ date and time) are shared.
 
 - **Manage Users**: create, rename, change picture, delete (with confirmation:
   deleting a user also deletes their saves).
-- **Startup**: ask who is playing at every start, or start the **Boot User**
-  directly.
+- **Startup**: **User Picker** asks who is playing at every start; **Direct Login**
+  starts the **Boot User** without asking.
 
 Pictures: 20 built-in avatars, or your own images placed in your user's pictures
 folder.

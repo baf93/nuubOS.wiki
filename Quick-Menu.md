@@ -31,7 +31,7 @@ Load State, Restart Game and Quit Game ask for a second press, so you do not los
 progress by mistake. The game is paused while the menu is open.
 
 **STREAM / STEAM LINK** (during a PC stream): Resume, PC Home Button, Steam Quick
-Access, Performance Overlay, Quit. See [PC Streaming](PC-Streaming).
+Access, Performance Overlay, Quit and Close Application. See [PC Streaming](PC-Streaming).
 
 **MUSIC** (while music plays): pause/play, previous/next track, Music Volume, Game
 Volume (during a game), Stop Music.
@@ -46,11 +46,14 @@ progress and a Stop action.
 - **Brightness**.
 - **Cast Screen**: send the screen to a TV (see [Screen Casting](Screen-Casting)).
 
+**USER** (not during a game)
+
+- Switch User
+
 **SYSTEM**
 
-- Battery Saver: on or off (lower CPU speed and lights; also from Settings → Power)
-- Switch User (not during a game)
-- Sleep, Restart, Power Off (Restart and Power Off ask for a second press)
+- Battery Saver: on or off (lower CPU speed and lights; also in Settings → Power)
+- Sleep, Reboot, Power Off (Reboot and Power Off ask for a second press)
 
 ## Notifications
 

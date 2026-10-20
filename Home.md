@@ -95,6 +95,7 @@ not just stretch the picture.
 2. **[Install nuubOS](Installation)** with Raspberry Pi Imager.
 3. **[Add your games](Adding-Games)**, from your computer's browser or a USB drive.
 4. **[Take the Grand Tour](Grand-Tour)**: every screen, one stop at a time.
+5. Looking for something specific? **[How do I...?](How-Do-I)** has the steps.
 
 > **nuubOS 1.0.0 is in its release candidate phase.** Only bug fixes go in until
 > 1.0.0. Keep a copy of your saves, read the [Known Issues](Known-Issues), and report
@@ -124,6 +125,7 @@ Everything else: [Controls](Controls).
 | [First Boot and Setup](First-Boot-and-Setup) | [Settings](Settings) | [Game Metadata](Game-Metadata) | [Remote Access](Remote-Access) | [Release Notes](Release-Notes) |
 | [Updates](Updates) | [Users and Profiles](Users-and-Profiles) | [Playing Games](Playing-Games) | [Syncthing](Syncthing) | [Privacy](Privacy) |
 | [Storage, SD2 and Backup](Storage-SD2-and-Backup) | [Moods](Moods) | [Controls](Controls) | [PC Streaming](PC-Streaming) · [Screen Casting](Screen-Casting) | [License](License) |
+| | [Files](Files) · [Media Player](Media-Player) | | | [How do I...?](How-Do-I) |
 
 ## No games, no BIOS, no copyrighted content
 

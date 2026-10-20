@@ -41,11 +41,11 @@ The screen, where the sound goes, and the console's own sounds.
 **Navigation Sounds**
 : The little sounds when you move and confirm.
 
-**Power Sounds**
-: Sounds at start-up, sleep and power off.
-
 **Notification Sounds**
 : The sound that comes with a notification.
+
+**Power Sounds**
+: Sounds at start-up, sleep and power off.
 
 ## SCREEN CASTING
 
@@ -53,10 +53,10 @@ The screen, where the sound goes, and the console's own sounds.
 : When you cast the screen, the sound plays on the TV too.
 
 **Casting Latency**
-: Lower delay (better for games) or a steadier picture (better for videos).
+: **Low** suits playing; **Smooth** copes better with a weak Wi-Fi.
 
 **Miracast Encoder**
-: How the picture is encoded for Windows PCs and Miracast TVs.
+: Casting to Windows PCs and Miracast TVs needs the free OpenH264 video codec from Cisco. Choose this row to download it once; then it shows *Installed*.
 
 More: [TV and HDMI](TV-and-HDMI) · [Screen Casting](Screen-Casting) · [Media Player](Media-Player).
 

@@ -1,5 +1,7 @@
 **[Home](Home)**
 
+- [How do I...?](How-Do-I)
+
 **Get nuubOS**
 - [Supported Devices](Supported-Devices)
 - [Releases](Releases)
@@ -36,6 +38,7 @@
   - [Fantasy Consoles and Engines](Systems-Fantasy-Consoles-and-Engines)
 
 **Apps**
+- [Files](Files)
 - [Media Player](Media-Player)
 - [PC Streaming](PC-Streaming)
 - [Screen Casting](Screen-Casting)

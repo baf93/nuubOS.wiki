@@ -28,10 +28,12 @@ Storage, updates, information, and the tools for when something goes wrong.
 : Backs up the whole console (users, settings, saves, states, library data, BIOS files) to SD2 or a USB drive, by hand or automatically, and restores it. See [Storage, SD2 and Backup](Storage-SD2-and-Backup#console-backup).
 
 **Recovery**
-: Safe mode and repair tools, for when the console misbehaves. See [Troubleshooting](Troubleshooting).
-
-**Reset System Settings**
-: Puts the console's settings back to their defaults: sound levels, brightness, power settings, controller mappings. It **never** erases games, BIOS files, saves or user data, and keeps users, Wi-Fi networks and Bluetooth pairings. Press twice.
+: Repair and reset tools, also available in safe mode:
+: - **Repair Settings**: finds and fixes damaged settings files. Games and saves are not touched.
+: - **Reset User Profile**: resets the current user's preferences, controls and app settings; saves are kept; the console restarts.
+: - **Factory Reset**: erases users, settings, Wi-Fi networks and Bluetooth pairings, then starts the setup wizard. Games and BIOS files are kept.
+: - **Full Factory Reset**: like Factory Reset, and also erases every user's saves, states, screenshots and app data. Games and BIOS files are kept.
+: Each reset asks you to press again to confirm (the full one once more). See [Troubleshooting](Troubleshooting#recovery).
 
 ---
 

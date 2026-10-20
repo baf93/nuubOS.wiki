@@ -8,23 +8,31 @@
 
 Battery life, sleep and charging.
 
-**Performance Profile**
-: **Auto** (default): full speed when a game needs it, slower when it does not. **Battery Saver**: lower speed, slower and dimmer lights: the battery lasts longer, but heavy games (N64, PSP, Dreamcast) may slow down. You can also switch Battery Saver on and off from the Quick Menu.
+## ENERGY SAVING
+
+**Battery Saver**
+: On: lower CPU speed, slower and dimmer lights. The battery lasts longer, but heavy games (N64, PSP, Dreamcast) may slow down. Off (default): full speed when a game needs it. The same switch is in the Quick Menu.
 
 **Automatic Battery Saver**
-: Switches to Battery Saver by itself when the battery gets low (default: at 20 %).
+: Turns Battery Saver on by itself when the battery gets low: choose the level (10 to 50 %) or Off. When it is active, the Battery Saver row shows it underneath.
 
 **Sleep After**
-: How long the console waits without any button press before it sleeps (default 10 minutes), or **Off**. It never sleeps while music or a video plays, or during an update. A game stays exactly where it was.
+: How long the console waits without any button press before it sleeps (1 minute to 2 hours), or **Off**. It never sleeps while music or a video plays, or during an update. A game stays exactly where it was.
+
+## BATTERY
 
 **Charge**
 : Battery level and whether it is charging. "No battery" when the console runs without one, for example as a TV box.
 
-**Charge Limit**
-: Stops charging at 80, 85, 90 or 95 % (default: 100 %, no limit). Use it if the console is often plugged in: a battery kept below full lasts more years.
-
 **Battery Health**
-: How much of its original capacity the battery still has.
+: The battery's condition as the charger chip reports it (Good, hot, cold...).
+
+**Charge Limit** (on consoles whose charger supports it)
+: Stops charging at 80, 85, 90 or 95 % (default Off: charges to 100 %). Use it if the console is often plugged in: a battery kept below full lasts more years.
+
+## ACCESSORY BATTERIES
+
+The battery level of your Bluetooth controllers and headphones, when they report it.
 
 > Tip: the battery icon turns orange while Battery Saver is on.
 

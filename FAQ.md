@@ -1,8 +1,15 @@
 # FAQ
 
+Short answers to common questions. For step-by-step help see
+[How do I...?](How-Do-I); for problems see [Troubleshooting](Troubleshooting).
+
+## About nuubOS
+
 **Is nuubOS free?**
 Yes, for any noncommercial use. It may not be sold or preinstalled on hardware that is
 sold. See [License](License).
+
+## Games and saves
 
 **Does nuubOS include games or BIOS files?**
 No. Add your own ([Adding Games](Adding-Games), [BIOS Files](BIOS-Files)).
@@ -19,13 +26,40 @@ RetroArch saves (`.srm`) work if you copy them to `users/<you>/saves/<system>/` 
 the same file name as the game. Save states from other RetroArch versions or other
 emulators may not load.
 
+**What happens to my games if I take out the SD2 card?**
+Nothing is lost. Its games are hidden (or shown as *Unavailable* if you turn on
+**Settings → Gaming → Show Unavailable Games**) and come back with their history as
+soon as you put the card back. Saves always live on SD1.
+
+**Why is a game slow?**
+Nintendo 64, Saturn, Dreamcast and PSP are hard work for the H700. Try: Quick Menu →
+**Battery Saver** off, Game Settings → the other emulator, Bezels and CRT Effect off
+for that game. See [Systems and Emulators](Systems-and-Emulators#how-well-do-they-run).
+
+**How do I use the stylus in Nintendo DS games?**
+The analog stick moves a pointer and L2 touches; switch it on with **Menu + R2** or
+from the Quick Menu. See [Nintendo DS](Playing-Games#nintendo-ds).
+
+## Setup and updates
+
+**Which microSD card do I need?**
+8 GB or more for nuubOS alone, 16 GB or more if you keep your games on the same card.
+A known brand (SanDisk, Samsung, Kingston) avoids most problems.
+
+**Can I go back to the stock firmware?**
+Yes: put your original card back in SD1. See [Installation](Installation#going-back-to-the-stock-firmware).
+
 **Do I need Internet?**
 No. Everything works offline. Internet is used only for features you start: updates,
 metadata and covers, RetroAchievements, streaming from outside your home, Syncthing
 across the Internet, downloading Steam Link or cheats.
 
+## Privacy
+
 **Does nuubOS collect data?**
 No telemetry, no analytics, no account. See [Privacy](Privacy).
+
+## Using it
 
 **How do I update?**
 Settings → System → Software Update ([Updates](Updates)).
@@ -37,6 +71,10 @@ The console goes back to the previous version by itself.
 Every controller labels its buttons differently; the dots show the position of the
 button to press. See [Controls](Controls).
 
+**What do Nightly, RC and Stable mean?**
+Nightly: newest work, for testers. RC: a release candidate, almost final. Stable: the
+tested release. See [Releases](Releases).
+
 **Can I use RetroArch's menu?**
 Yes: Quick Menu → RetroArch during a game.
 
@@ -47,3 +85,11 @@ for that system. Standalone emulators are not supported.
 **The console gets warm / battery life?**
 Use the Battery Saver profile, lower brightness, and turn off RGB lights or set them
 to a calmer effect. Sleep uses very little battery.
+
+**My family shares the console: will they see my saves?**
+No. Every user has their own saves, history, settings and language. Games and covers
+are shared. See [Users and Profiles](Users-and-Profiles).
+
+**Can I control the console from my phone?**
+Yes, with the [Web Control Panel](Web-Control-Panel) in the phone's browser (on the
+same Wi-Fi): add games, change settings, see what is playing.

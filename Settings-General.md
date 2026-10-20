@@ -27,16 +27,16 @@ These belong to the user who is playing now. Every user can have different ones.
 : Add a user, rename one, change their picture or delete them. Deleting asks you to press twice. You cannot delete the user who is playing now: switch user first.
 
 **Startup**
-: What happens when the console starts, with two or more users: **ask who is playing** (the user picker) or **go straight to the Boot User**.
+: What happens when the console starts, with two or more users: **User Picker** (it asks who is playing) or **Direct Login** (it starts the Boot User without asking).
 
 **Boot User**
-: The user that starts without asking, when Startup is set to it.
+: The user that starts when Startup is **Direct Login**.
 
 > Switch user any time from the [Quick Menu](Quick-Menu) → **Switch User** (not during a game).
 
 ## DATE & TIME (whole console)
 
-**Time Zone**
+**Timezone**
 : Where you are. It also sets the Wi-Fi channels your country allows, so pick the right one.
 
 **Automatic Time**

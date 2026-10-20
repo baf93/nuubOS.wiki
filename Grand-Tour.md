@@ -137,7 +137,8 @@ The game pauses and waits.
 - **GAME**: resume, save and load states, slot, restart, cheats, netplay,
   screenshot, performance overlay, quit.
 - **DISPLAY & AUDIO**: volume and audio output, brightness, cast the screen.
-- **SYSTEM**: Battery Saver on/off, switch user, sleep, restart, power off.
+- **USER**: switch user (not during a game).
+- **SYSTEM**: Battery Saver on/off, sleep, reboot, power off.
 
 More: [Quick Menu](Quick-Menu).
 
@@ -150,7 +151,7 @@ More: [Quick Menu](Quick-Menu).
 | <img src="images/media_home.png" width="360" alt="Media"> | <img src="images/moonlight_pcs.png" width="360" alt="Moonlight"> |
 | **[Media Player](Media-Player)**: music and video from the cards, your NAS or Jellyfin | **[PC Streaming](PC-Streaming)**: Moonlight and Steam Link |
 | <img src="images/files_actions.png" width="360" alt="Files"> | <img src="images/netplay.png" width="360" alt="Netplay"> |
-| **Files**: copy, move and rename between cards, USB drives and network shares | **Netplay**: join a game hosted by another console on your Wi-Fi ([Playing Games](Playing-Games#netplay-local-network)) |
+| **[Files](Files)**: copy, move and rename between cards, USB drives and network folders | **Netplay**: join a game hosted by another console on your Wi-Fi ([Playing Games](Playing-Games#netplay-local-network)) |
 
 ---
 
@@ -169,7 +170,7 @@ that apply to everyone.
 | [Controllers & Input](Settings-Controllers-and-Input) | Players, remapping, rumble, RGB lights |
 | [Gaming](Settings-Gaming) | Achievements, save slots, hotkeys, bezels, CRT, library, metadata, BIOS |
 | [Display & Audio](Settings-Display-and-Audio) | Brightness, audio output, sounds, screen casting |
-| [Power](Settings-Power) | Performance profile, sleep, charge limit, battery |
+| [Power](Settings-Power) | Battery Saver, sleep, charge limit, battery |
 | [System](Settings-System) | Storage, updates, information, backup, recovery, reset |
 
 ---

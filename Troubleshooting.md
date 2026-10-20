@@ -32,7 +32,7 @@ With a TV connected, or without a battery, the console starts directly.
 If the interface crashes three times in a short time, nuubOS starts in **safe mode**:
 the default look, and a screen with:
 
-- **Exit Safe Mode** (Restart Normally),
+- **Restart Normally**: leaves safe mode,
 - **Repair Settings**: finds and fixes damaged settings files,
 - **Save Diagnostic Report**,
 - **Reset User Profile**,
@@ -76,8 +76,8 @@ removed, and it never contains games, saves or BIOS files. Attach it to your
 
 ## A game is slow
 
-Turn off Bezels and the CRT Effect for it, set the Quick Menu performance profile to
-**Performance**, or try the other emulator. See
+Turn off Bezels and the CRT Effect for it, turn **Battery Saver** off in the Quick
+Menu, or try the other emulator. See
 [Systems and Emulators](Systems-and-Emulators#how-well-do-they-run).
 
 ## Wi-Fi drops or is slow
