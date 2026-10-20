@@ -11,6 +11,7 @@ Switch it on, pick a game, play. On the go, on your TV, with your family.</p>
   <a href="Installation"><b>Install in 5 minutes</b></a> ·
   <a href="Supported-Devices"><b>Supported devices</b></a>
 </p>
+<p align="center"><b>Now: 1.0.0-rc.1</b>, the first release candidate · <a href="Releases">All releases</a> · <a href="Release-Notes">What's new</a></p>
 <p align="center"><sub>No games, BIOS or copyrighted files included: you bring your own, legally. <a href="#no-games-no-bios-no-copyrighted-content">Why?</a></sub></p>
 
 ---
@@ -93,22 +94,36 @@ not just stretch the picture.
    rest of the Anbernic H700 family.
 2. **[Install nuubOS](Installation)** with Raspberry Pi Imager.
 3. **[Add your games](Adding-Games)**, from your computer's browser or a USB drive.
+4. **[Take the Grand Tour](Grand-Tour)**: every screen, one stop at a time.
 
-> **nuubOS is in Alpha.** Nightly builds are for adventurous testers: keep a copy of
-> your saves and read the [Known Issues](Known-Issues). Feedback is very welcome in
-> the [issue tracker](https://github.com/baf93/nuubOS/issues).
+> **nuubOS 1.0.0 is in its release candidate phase.** Only bug fixes go in until
+> 1.0.0. Keep a copy of your saves, read the [Known Issues](Known-Issues), and report
+> problems in the [issue tracker](https://github.com/baf93/nuubOS/issues).
+
+## Handy hotkeys
+
+In a game, hold the **Menu button** and press:
+
+| Menu + | Action | | Menu + | Action |
+|---|---|---|---|---|
+| R1 | Save state | | L1 | Load state |
+| D-pad Up / Down | Next / previous slot | | Top button | Fast forward |
+| L2 | Screenshot | | Start | Save and quit |
+| Select | DS: next screen layout | | R2 | DS: stylus on/off |
+
+Menu alone opens the [Quick Menu](Quick-Menu). Power: Sleep, Restart, Power Off.
+Everything else: [Controls](Controls).
 
 ## The guide
 
-| Start | Play | Connect | Keep it safe |
-|---|---|---|---|
-| [Supported Devices](Supported-Devices) | [Controls](Controls) | [Wi-Fi and Bluetooth](Wi-Fi-and-Bluetooth) | [Storage, SD2 and Backup](Storage-SD2-and-Backup) |
-| [Installation](Installation) | [Home and Game Library](Home-and-Game-Library) | [Web Control Panel](Web-Control-Panel) | [Updates](Updates) |
-| [First Boot and Setup](First-Boot-and-Setup) | [Playing Games](Playing-Games) | [Remote Access](Remote-Access) | [Troubleshooting](Troubleshooting) |
-| [Adding Games](Adding-Games) | [Quick Menu](Quick-Menu) | [Syncthing](Syncthing) | [Known Issues](Known-Issues) |
-| [BIOS Files](BIOS-Files) · [Game Metadata](Game-Metadata) | [Systems and Emulators](Systems-and-Emulators) | [PC Streaming](PC-Streaming) | [FAQ](FAQ) |
-| [Users and Profiles](Users-and-Profiles) | [Media Player](Media-Player) | [Screen Casting](Screen-Casting) | [Privacy](Privacy) |
-| [Settings](Settings) | [Moods](Moods) | [TV and HDMI](TV-and-HDMI) | [License](License) |
+| Start | Explore | Games | Connect | Help |
+|---|---|---|---|---|
+| [Supported Devices](Supported-Devices) | [Grand Tour](Grand-Tour) | [Adding Games](Adding-Games) | [Wi-Fi and Bluetooth](Wi-Fi-and-Bluetooth) | [Troubleshooting](Troubleshooting) |
+| [Releases](Releases) | [Home and Game Library](Home-and-Game-Library) | [Systems](Systems-and-Emulators) | [TV and HDMI](TV-and-HDMI) | [Known Issues](Known-Issues) |
+| [Installation](Installation) | [Quick Menu](Quick-Menu) | [BIOS Files](BIOS-Files) | [Web Control Panel](Web-Control-Panel) | [FAQ](FAQ) |
+| [First Boot and Setup](First-Boot-and-Setup) | [Settings](Settings) | [Game Metadata](Game-Metadata) | [Remote Access](Remote-Access) | [Release Notes](Release-Notes) |
+| [Updates](Updates) | [Users and Profiles](Users-and-Profiles) | [Playing Games](Playing-Games) | [Syncthing](Syncthing) | [Privacy](Privacy) |
+| [Storage, SD2 and Backup](Storage-SD2-and-Backup) | [Moods](Moods) | [Controls](Controls) | [PC Streaming](PC-Streaming) · [Screen Casting](Screen-Casting) | [License](License) |
 
 ## No games, no BIOS, no copyrighted content
 

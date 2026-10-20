@@ -14,7 +14,7 @@ safe, or back it up, so you can go back to it.
 ## 1. Download
 
 Open the [Releases page](https://github.com/baf93/nuubOS/releases) and download
-`nuubOS-<version>-<build>-anbernic-h700.img.xz` from the newest release. Nightly
+`nuubOS-<version>-anbernic-h700.img.xz` from the newest release. Nightly
 builds are marked *Pre-release*.
 
 Optional: check the download against `SHA256SUMS` from the same release.

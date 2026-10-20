@@ -1,6 +1,6 @@
 # Known Issues
 
-nuubOS is in **Alpha**. This page lists what is known not to work or not to be
+nuubOS 1.0.0 is a **release candidate**. This page lists what is known not to work or not to be
 tested yet. Please report anything else in the
 [issue tracker](https://github.com/baf93/nuubOS/issues).
 

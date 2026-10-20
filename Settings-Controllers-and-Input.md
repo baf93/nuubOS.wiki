@@ -1,0 +1,36 @@
+# Controllers & Input
+
+<sub>[Settings](Settings) › Controllers & Input</sub>
+
+> **How to get here:** on Home press **Start**, move down to **Controllers & Input** on the left, then press the bottom button to enter. Move with the D-pad, change a value with **left/right** or the **bottom button**, go back with the **right button**.
+
+<img src="images/controllers.png" width="480" alt="Controllers & Input">
+
+Which controller is which player, what every button does, and the console's rumble and lights.
+
+## CONTROLLERS
+
+**Player Assignment**
+: Who is player 1, 2... up to 8. **Automatic** gives player 1 to the console's own controls and the next numbers to the controllers in the order they connect. Choose a slot and pick a controller to fix it. You can also change it during a game from the Quick Menu.
+
+**Controllers**
+: Every controller the console knows, the built-in one included. Open one to:
+: - **remap** any button or stick: choose the action, then press the button you want for it;
+: - set the **dead zone** of the sticks (raise it if a character moves by itself);
+: - open the **Input Tester**: it shows what every button and stick sends. Hold **Menu + Start** to leave it.
+
+Mappings are per user: everyone can have their own. Hotkeys used in games are in [Gaming](Settings-Gaming) → Game Hotkeys.
+
+## RUMBLE & LIGHTING
+
+**Internal Rumble**
+: The console's own vibration motor: on or off, and **Test Rumble**. Games that rumble also rumble your Bluetooth or USB controller.
+
+**RGB Lighting** (RG40XX H/V, RG CubeXX)
+: The lights around the sticks: effect (Aurora, Spectrum, Breathe, Orbit, Battery...), colour, brightness, and which events light them up. In Battery Saver the lights run slower and dimmer.
+
+More: [Controls](Controls).
+
+---
+
+Settings: [General](Settings-General) · [Connectivity](Settings-Connectivity) · [Controllers & Input](Settings-Controllers-and-Input) · [Gaming](Settings-Gaming) · [Display & Audio](Settings-Display-and-Audio) · [Power](Settings-Power) · [System](Settings-System)

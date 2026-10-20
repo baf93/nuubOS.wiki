@@ -5,16 +5,11 @@ do not need to reflash the card.
 
 ## Channels
 
-| Channel | For |
-|---|---|
-| **Nightly** | Testers: the newest work, may have bugs |
-| **RC** | Release candidates: close to stable, bug fixes only |
-| **Stable** | Everyone |
-
-Choose it in **Update Channel**. A console flashed with a Nightly image follows the
-Nightly channel. Moving to a channel whose newest version is older than yours does
-not install anything: you get the next version published there that is newer than
-yours.
+**Stable** for everyone, **RC** (release candidates, bug fixes only) and **Nightly**
+(testers). Choose it in **Update Channel**; a console flashed with an image follows
+that image's channel. Moving to a channel whose newest version is older than yours
+installs nothing until a newer one is published there. Versions and channels are
+explained in [Releases](Releases).
 
 ## How it works
 

@@ -1,44 +1,60 @@
 **[Home](Home)**
 
-**Start**
+**Get nuubOS**
 - [Supported Devices](Supported-Devices)
+- [Releases](Releases)
 - [Installation](Installation)
 - [First Boot and Setup](First-Boot-and-Setup)
-- [Adding Games](Adding-Games)
-- [BIOS Files](BIOS-Files)
-- [Game Metadata](Game-Metadata)
+- [Updates](Updates)
 
-**Use**
-- [Controls](Controls)
+**Grand Tour**
+- [Start the tour](Grand-Tour)
 - [Home and Game Library](Home-and-Game-Library)
-- [Playing Games](Playing-Games)
-- [Systems and Emulators](Systems-and-Emulators)
 - [Quick Menu](Quick-Menu)
 - [Users and Profiles](Users-and-Profiles)
-- [Settings](Settings)
 - [Moods](Moods)
+- [Settings](Settings)
+  - [General](Settings-General)
+  - [Connectivity](Settings-Connectivity)
+  - [Controllers & Input](Settings-Controllers-and-Input)
+  - [Gaming](Settings-Gaming)
+  - [Display & Audio](Settings-Display-and-Audio)
+  - [Power](Settings-Power)
+  - [System](Settings-System)
+
+**Games**
+- [Adding Games](Adding-Games)
+- [Controls](Controls)
+- [Playing Games](Playing-Games)
+- [BIOS Files](BIOS-Files)
+- [Game Metadata](Game-Metadata)
+- [Systems](Systems-and-Emulators)
+  - [Home Consoles](Systems-Home-Consoles)
+  - [Handhelds](Systems-Handhelds)
+  - [Arcade](Systems-Arcade)
+  - [Computers](Systems-Computers)
+  - [Fantasy Consoles and Engines](Systems-Fantasy-Consoles-and-Engines)
 
 **Apps**
 - [Media Player](Media-Player)
 - [PC Streaming](PC-Streaming)
 - [Screen Casting](Screen-Casting)
-- [TV and HDMI](TV-and-HDMI)
 
 **Connect**
 - [Wi-Fi and Bluetooth](Wi-Fi-and-Bluetooth)
+- [TV and HDMI](TV-and-HDMI)
 - [Web Control Panel](Web-Control-Panel)
 - [Remote Access](Remote-Access)
 - [Syncthing](Syncthing)
 
-**Care**
-- [Storage, SD2 and Backup](Storage-SD2-and-Backup)
-- [Updates](Updates)
-- [Release Notes](Release-Notes)
+**Help**
 - [Troubleshooting](Troubleshooting)
 - [Known Issues](Known-Issues)
+- [Storage, SD2 and Backup](Storage-SD2-and-Backup)
+- [FAQ](FAQ)
 
 **About**
-- [FAQ](FAQ)
+- [Release Notes](Release-Notes)
 - [Privacy](Privacy)
 - [License](License)
 - [Technical docs](https://github.com/baf93/nuubOS/blob/main/docs/technical/README.md)

@@ -17,7 +17,7 @@ Home has three rows. Move between them with up and down:
 
 The top bar shows the time, battery, Wi-Fi, Bluetooth headphones, connected
 controllers and a mute icon when the sound is off. Home can play background music
-(see [Settings](Settings#display--audio)).
+(see [Settings](Settings-Display-and-Audio)).
 
 ## Starting a game
 

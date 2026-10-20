@@ -1,0 +1,57 @@
+# Releases
+
+Every nuubOS image is on the
+[GitHub Releases page](https://github.com/baf93/nuubOS/releases). Installed consoles
+update themselves over Wi-Fi: see [Updates](Updates).
+
+## Current release
+
+| | |
+|---|---|
+| **Release candidate** | **1.0.0-rc.1**: the first release candidate of nuubOS 1.0.0. [What's new](Release-Notes#100-rc1-first-release-candidate) |
+| **Nightly** | `1.0.0-nightly.<date>`: the newest work, for testers |
+| **Stable** | 1.0.0 comes after the release candidates, once every supported device has been checked |
+
+Download the file ending in `-anbernic-h700.img.xz` and follow
+[Installation](Installation). One image works on every
+[supported device](Supported-Devices).
+
+## Channels
+
+| Channel | Who it is for | What changes |
+|---|---|---|
+| **Stable** | Everyone | Tested on every supported device |
+| **RC** | Players who want the next version early | Release candidates: bug fixes only |
+| **Nightly** | Testers | New work as soon as it is ready; may have bugs |
+
+A console follows the channel of the image it was flashed with. Change it in
+**Settings → System → Software Update → Update Channel**.
+
+## Version numbers
+
+nuubOS versions are `MAJOR.MINOR.PATCH`, the way most software counts:
+
+| Example | What it means |
+|---|---|
+| `1.0.0` | A stable release |
+| `1.0.1` | Bug fixes for 1.0.0 |
+| `1.1.0` | New features |
+| `2.0.0` | A big change, for example one that needs a fresh installation |
+| `1.0.0-rc.2` | Release candidate 2 of 1.0.0: what 1.0.0 will be, unless a bug turns up |
+| `1.0.0-nightly.20261020` | A nightly build on the way to 1.0.0, made on 20 October 2026 |
+
+The version is in **Settings → System → Software Update** and **System
+Information**, followed by the build (the exact source it was made from). Report it
+with any bug.
+
+## Archive
+
+| Version | Date | Channel | Notes |
+|---|---|---|---|
+| 0.5 nightly 2 (`v0.5-1792346944`) | 18 October 2026 | Nightly | [Release Notes](Release-Notes#05-nightly-2-build-1792346944-18-october-2026-tag-v05-1792346944) |
+| 0.5 nightly 1 (`v0.5-1792170322`) | 16 October 2026 | Nightly | [Release Notes](Release-Notes#05-nightly-1-build-1792170322-16-october-2026-tag-v05-1792170322) |
+
+Before 1.0.0-rc.1 every build was called 0.5; the number after it is the build.
+
+Each release also has its licence material (`legal-info`, the sources of every
+component) and `SHA256SUMS` to check the download.

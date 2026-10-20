@@ -48,7 +48,7 @@ progress and a Stop action.
 
 **SYSTEM**
 
-- Performance profile (Auto, Performance, Battery Saver)
+- Battery Saver: on or off (lower CPU speed and lights; also from Settings → Power)
 - Switch User (not during a game)
 - Sleep, Restart, Power Off (Restart and Power Off ask for a second press)
 

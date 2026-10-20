@@ -1,0 +1,61 @@
+# Connectivity
+
+<sub>[Settings](Settings) › Connectivity</sub>
+
+> **How to get here:** on Home press **Start**, move down to **Connectivity** on the left, then press the bottom button to enter. Move with the D-pad, change a value with **left/right** or the **bottom button**, go back with the **right button**.
+
+<img src="images/connectivity.png" width="480" alt="Connectivity">
+
+Wi-Fi, Bluetooth, and the services that let a computer reach the console. Everything in **SERVICES** is off until you turn it on.
+
+## WI-FI
+
+**Wi-Fi**
+: On or off. Off saves a little battery when you play offline.
+
+**Networks** (the list)
+: Nearby networks, the best signal first. Choose yours and type the password with the on-screen keyboard. Or open the network and choose **Connect with WPS**, then press the WPS button on your router within two minutes.
+
+**Hidden network**
+: A network that does not broadcast its name can be added by typing its name and password.
+
+**A saved network** (open it)
+: See the address the console got, forget the network, or set a **manual IP address** (address, gateway, DNS) if your network needs it.
+
+The console reconnects by itself to the networks it knows. 2.4 GHz and 5 GHz both work; when your router has both, nuubOS prefers 5 GHz. Full guide: [Wi-Fi and Bluetooth](Wi-Fi-and-Bluetooth).
+
+## BLUETOOTH
+
+**Bluetooth**
+: On or off.
+
+**Connect New Device**
+: Put headphones, a speaker, a controller or a keyboard in pairing mode, then choose it in the list.
+
+**My Devices**
+: Connect, disconnect or forget the devices you paired.
+
+Headphones take the sound as soon as they connect (when the audio output is Automatic).
+
+## SERVICES
+
+**SSH**
+: Terminal and SFTP access to the console as `root` with the device password. For advanced users. See [Remote Access](Remote-Access).
+
+**File Sharing (SMB)**
+: Shows the console's storage as a network folder on Windows, macOS and Linux: the easiest way to copy games and BIOS files. The row shows the address to type.
+
+**Web Administration**
+: The [Web Control Panel](Web-Control-Panel) in a browser: add games, change settings, browse the library. The row shows the address, for example `https://192.168.1.42`.
+
+**Password**
+: The one password of these three services (user `root`). Press the bottom button to show it.
+
+**Regenerate Password**
+: Makes a new random password. Anyone signed in with the old one is signed out. Press twice.
+
+> Turn services off when you do not need them: nobody can reach the console then.
+
+---
+
+Settings: [General](Settings-General) · [Connectivity](Settings-Connectivity) · [Controllers & Input](Settings-Controllers-and-Input) · [Gaming](Settings-Gaming) · [Display & Audio](Settings-Display-and-Audio) · [Power](Settings-Power) · [System](Settings-System)
