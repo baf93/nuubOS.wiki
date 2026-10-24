@@ -4,6 +4,40 @@ What changed in each published build. The console shows the same list under
 **Settings → System → Software Update → What's New**. Known problems:
 [Known Issues](Known-Issues).
 
+## 1.0.0-rc.2 (second release candidate)
+
+Fixes and polish on the way to 1.0.0. Consoles on RC 1 update themselves:
+**Settings → System → Software Update**.
+
+- **No more ghost input**: a released button or D-pad direction could stay pressed
+  until you pressed it again. Fixed at the root, together with a D-pad direction
+  that could stop responding.
+- **Lower input lag**: buttons react sooner, and games of the lighter systems show
+  your input a frame earlier.
+- **HyperSleep**: sleep now uses almost no battery. Wake the console with the power
+  key (**Settings → Power → HyperSleep**; turn it off to wake with START or the lid
+  again, using more battery).
+- **Faster Boot Time.**
+- **Dreamcast runs much smoother**, close to full speed. **Saturn runs much
+  faster.** **PICO-8** runs faster and its save states keep the whole game.
+- **CRT look on the TV** for Saturn and Dreamcast too, with the same light
+  scanlines as the other systems.
+- Systems with square pictures fill the square screen; no overscan crop by default.
+- **Rumble on Xbox Wireless Controllers** over Bluetooth.
+- **Notifications and the volume indicator follow your Mood.**
+- **Tailscale** (**Settings → Connectivity**, downloaded on request): reach your
+  console from your own devices, anywhere. New: feedback welcome.
+- **Diagnostic mode** (**Settings → System → Diagnostics**): keeps logs for the next
+  starts and saves a report at each restart or power off, to attach to a bug report.
+- **Updates**: checked shortly after the start; an interrupted download resumes
+  safely; updates now also bring the console's startup software. An update starts
+  with the battery above 30 %; without a battery, keep the power cable connected
+  until it is complete.
+- Fixed: the Wi-Fi icon could stay on "connecting" after sleep or at start.
+- Fixed: a screenshot right before quitting no longer loses the quit save.
+- More robust memory card access: a stalled card is recovered instead of freezing
+  the console.
+
 ## 1.0.0-rc.1 (first release candidate)
 
 The first **RC**: from here on only bug fixes until 1.0.0. New version numbers: see

@@ -49,9 +49,10 @@ the game where it is; Restart and Power Off save its state first.
 
 ## Sleep and waking
 
-- Short press on Power → **Sleep**. Press Power or Start to wake the console.
+- Short press on Power → **Sleep**. Press Power to wake the console (with
+  **HyperSleep** off in **Settings → Power**, Start also wakes it).
 - On consoles with a lid, closing it puts the console to sleep (not while it is
-  connected to a TV).
+  connected to a TV); with HyperSleep, open it and press Power to wake it.
 - The console also sleeps by itself after a while without input (**Settings → Power
   → Sleep After**), but never while music or a video plays.
 

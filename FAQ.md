@@ -84,7 +84,7 @@ for that system. Standalone emulators are not supported.
 
 **The console gets warm / battery life?**
 Use the Battery Saver profile, lower brightness, and turn off RGB lights or set them
-to a calmer effect. Sleep uses very little battery.
+to a calmer effect. With HyperSleep (on by default) sleep uses almost no battery.
 
 **My family shares the console: will they see my saves?**
 No. Every user has their own saves, history, settings and language. Games and covers

@@ -8,7 +8,7 @@ update themselves over Wi-Fi: see [Updates](Updates).
 
 | | |
 |---|---|
-| **Release candidate** | **1.0.0-rc.1**: the first release candidate of nuubOS 1.0.0. [What's new](Release-Notes#100-rc1-first-release-candidate) |
+| **Release candidate** | **1.0.0-rc.2**: the second release candidate of nuubOS 1.0.0. [What's new](Release-Notes#100-rc2-second-release-candidate) |
 | **Nightly** | `1.0.0-nightly.<date>`: the newest work, for testers |
 | **Stable** | 1.0.0 comes after the release candidates, once every supported device has been checked |
 

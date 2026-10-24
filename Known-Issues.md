@@ -6,10 +6,14 @@ tested yet. Please report anything else in the
 
 ## Devices
 
-- Only the **RG40XX-V** (both screen versions), **RG CubeXX** and **RG35XX Pro** have been tested. Every other
+- Only the **RG40XX-V** (both screen versions), **RG CubeXX** and **RG35XX Pro** have been tested; the
+  **RG SP**, **RG35XX H**, **RG35XX SP** and **RG40XX H** are tested by the community. Every other
   model is expected to work but is untested: lid, rotated screen (RG28XX), 720x480
   screen (RG34XX), sticks and lights may need fixes.
 - RG35XX Pro: brightness control (new backlight driver) is untested.
+- RG35XX SP: one unit stops at a black screen after the boot logo with
+  `DEVICE=rg35xx-sp` (another boots fine). If yours does, please send the
+  `nuubos-debug` folder from the NUUBOS_BOOT drive in an issue.
 
 ## Stability
 
@@ -29,12 +33,14 @@ tested yet. Please report anything else in the
   its Game Settings.
 - Nintendo DS: the Large Top Screen and Picture in Picture layouts show the picture
   one frame later than the others.
-- On a TV, Saturn and Dreamcast games are drawn at a lower resolution (360 lines).
+- On a TV, Saturn and Dreamcast games are drawn at a lower resolution than the
+  other systems (540 and 480 lines), to keep them at full speed.
 - Commodore 64/128, Plus/4 and VIC-20 now need their ROM files, which are no longer
   bundled (see [BIOS Files](BIOS-Files)).
 - Achievement unlocks show RetroArch's own popup, not a nuubOS notification.
 - Closing a game from RetroArch's own menu skips nuubOS's automatic save state.
-- Rumble does not reach games yet.
+- Rumble: controllers whose Linux driver has no rumble support (for example some
+  8BitDo pads over Bluetooth) do not rumble.
 - Netplay works only on the local network.
 
 ## Streaming, media, casting

@@ -23,6 +23,7 @@ Storage, updates, information, and the tools for when something goes wrong.
 
 **Diagnostics**
 : Makes a support file with the console's logs, to attach to a bug report. It contains no passwords.
+: **Diagnostic Mode**: logs everything for the next 10 starts and saves a report at each restart or power off (a notification tells you the file name). Off by default: logging costs performance and card writes. Turn it on when you want to report a problem, then reproduce it and restart.
 
 **Backup**
 : Backs up the whole console (users, settings, saves, states, library data, BIOS files) to SD2 or a USB drive, by hand or automatically, and restores it. See [Storage, SD2 and Backup](Storage-SD2-and-Backup#console-backup).

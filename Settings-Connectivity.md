@@ -45,6 +45,9 @@ Headphones take the sound as soon as they connect (when the audio output is Auto
 **Web Administration**
 : The [Web Control Panel](Web-Control-Panel) in a browser: add games, change settings, browse the library. The row shows the address, for example `https://192.168.1.42`.
 
+**Tailscale**
+: Reach this console from anywhere through your tailnet (your own private network of devices, [tailscale.com](https://tailscale.com)). The first time, **Download** fetches Tailscale's own app (about 25 MB, from tailscale.com). Then turn it on and choose **Sign In**: scan the code with your phone, or open the address on another device, and sign in to Tailscale. The row then shows the console's tailnet address; SSH, File Sharing and Web Administration, when on, answer at this address too. **Sign Out** and **Remove** take the console out of your tailnet. New in 1.0.0-rc.2: feedback welcome.
+
 **Password**
 : The one password of these three services (user `root`). Press the bottom button to show it.
 

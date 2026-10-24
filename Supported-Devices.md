@@ -12,15 +12,17 @@ one file.
 | RG35XX Pro | `rg35xx-pro` | ✅ (brightness control not tested yet) |
 | RG35XX 2024 | `rg35xx-2024` or `rg35xx-2024-v6` | |
 | RG35XX Plus | `rg35xx-plus` or `rg35xx-plus-v6` | |
-| RG35XX H | `rg35xx-h` or `rg35xx-h-v6` | |
-| RG35XX SP | `rg35xx-sp` or `rg35xx-sp-v2` | |
+| RG35XX H | `rg35xx-h` or `rg35xx-h-v6` | Community tested |
+| RG35XX SP | `rg35xx-sp` or `rg35xx-sp-v2` | Community tested |
 | RG34XX | `rg34xx` | |
 | RG34XX SP | `rg34xx-sp` or `rg34xx-sp-v2` | |
-| RG40XX H | `rg40xx-h` or `rg40xx-h-v2` | |
+| RG40XX H | `rg40xx-h` or `rg40xx-h-v2` | Community tested |
 | RG28XX | `rg28xx` | |
-| RG SP | `rg-sp` | |
+| RG SP | `rg-sp` | Community tested |
 
 **Tested** means the device was checked by hand and with the platform test suite.
+**Community tested** means users run nuubOS on it and reported back
+([Reddit](https://www.reddit.com/r/ANBERNIC/comments/1xb016y/nuubos_mainline_kernel_tuned_for_the_h700/)).
 The others share the same hardware design and should work, but nobody has confirmed
 them yet. If you try one, please report what works and what does not in the
 [issue tracker](https://github.com/baf93/nuubOS/issues).
@@ -42,7 +44,7 @@ Some models were sold with a newer screen. The variant names end in `-v2` or `-v
 | Screen | 640x480 on most models, 720x720 on the RG CubeXX, 720x480 on the RG34XX family, 480x640 turned sideways on the RG28XX |
 | Analog sticks | Two on RG35XX H, RG35XX Pro, RG34XX SP, RG40XX H and RG CubeXX; one on RG40XX-V; none on the others |
 | RGB lights | RG40XX H/V and RG CubeXX |
-| Lid (closing puts the console to sleep) | RG35XX SP, RG34XX SP, RG SP |
+| Lid (closing puts the console to sleep; with HyperSleep, press Power to wake it) | RG35XX SP, RG34XX SP, RG SP |
 | Second card slot (SD2) | All models |
 | HDMI output | All models with an HDMI port |
 | Wi-Fi and Bluetooth | Models with Wi-Fi (Realtek RTL8821CS). The original RG35XX 2024 has none |

@@ -16,6 +16,9 @@ Battery life, sleep and charging.
 **Automatic Battery Saver**
 : Turns Battery Saver on by itself when the battery gets low: choose the level (10 to 50 %) or Off. When it is active, the Battery Saver row shows it underneath.
 
+**HyperSleep**
+: On (default): sleep uses almost no battery; wake the console with the **power button**. Off: START and the lid also wake it, but sleep uses more battery.
+
 **Sleep After**
 : How long the console waits without any button press before it sleeps (1 minute to 2 hours), or **Off**. It never sleeps while music or a video plays, or during an update. A game stays exactly where it was.
 
