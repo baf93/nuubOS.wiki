@@ -50,7 +50,9 @@ button is ignored, so the console can sit in a pocket.
 - **Continue Watching** (local and Jellyfin), **Videos**, **Recordings**, Jellyfin
   video libraries, folder browser.
 - H.264, HEVC, MPEG-2, VP8 and VP9 use the hardware decoder; other formats are
-  decoded in software (fine for small resolutions).
+  decoded in software (fine for small resolutions). H.264 **10-bit** (common in
+  anime releases) is one of them: the hardware decodes only 8-bit H.264, so 1080p
+  10-bit H.264 may drop frames; HEVC 10-bit uses the hardware decoder.
 - Controls while playing (any button first shows the controls):
 
 | Button | Action |

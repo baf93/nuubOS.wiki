@@ -11,7 +11,7 @@ Switch it on, pick a game, play. On the go, on your TV, with your family.</p>
   <a href="Installation"><b>Install in 5 minutes</b></a> ·
   <a href="Supported-Devices"><b>Supported devices</b></a>
 </p>
-<p align="center"><b>Now: 1.0.0-rc.1</b>, the first release candidate · <a href="Releases">All releases</a> · <a href="Release-Notes">What's new</a></p>
+<p align="center"><b>Now: 1.0.0-rc.3</b>, the third release candidate · <a href="Releases">All releases</a> · <a href="Release-Notes">What's new</a></p>
 <p align="center"><sub>No games, BIOS or copyrighted files included: you bring your own, legally. <a href="#no-games-no-bios-no-copyrighted-content">Why?</a></sub></p>
 
 ---
@@ -46,6 +46,7 @@ load, change the volume, cast to the TV, switch user, sleep. The game waits for 
 - **Bezels and a soft CRT look** for the classics, a **performance overlay** for the curious.
 - **RetroAchievements** with Hardcore Mode, **cheats**, **netplay** on your Wi-Fi.
 - **Cover art and game info** downloaded for you.
+- **[Ports](Ports-and-PortMaster)** through PortMaster: PC games and engines made for handhelds, each in its own sandbox.
 
 ## Bring the whole family
 
@@ -123,7 +124,7 @@ Everything else: [Controls](Controls).
 | [Releases](Releases) | [Home and Game Library](Home-and-Game-Library) | [Systems](Systems-and-Emulators) | [TV and HDMI](TV-and-HDMI) | [Known Issues](Known-Issues) |
 | [Installation](Installation) | [Quick Menu](Quick-Menu) | [BIOS Files](BIOS-Files) | [Web Control Panel](Web-Control-Panel) | [FAQ](FAQ) |
 | [First Boot and Setup](First-Boot-and-Setup) | [Settings](Settings) | [Game Metadata](Game-Metadata) | [Remote Access](Remote-Access) | [Release Notes](Release-Notes) |
-| [Updates](Updates) | [Users and Profiles](Users-and-Profiles) | [Playing Games](Playing-Games) | [Syncthing](Syncthing) | [Privacy](Privacy) |
+| [Updates](Updates) | [Users and Profiles](Users-and-Profiles) | [Playing Games](Playing-Games) · [Ports](Ports-and-PortMaster) | [Syncthing](Syncthing) | [Privacy](Privacy) |
 | [Storage, SD2 and Backup](Storage-SD2-and-Backup) | [Moods](Moods) | [Controls](Controls) | [PC Streaming](PC-Streaming) · [Screen Casting](Screen-Casting) | [License](License) |
 | | [Files](Files) · [Media Player](Media-Player) | | | [How do I...?](How-Do-I) |
 

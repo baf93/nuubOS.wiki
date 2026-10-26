@@ -13,7 +13,7 @@ Home has three rows. Move between them with up and down:
 - **Recently Played**: your last 15 games, with the cover, system, when you last
   played and for how long. The console starts here.
 - **Systems & Collections**: every system that has games, plus your collections.
-- **Applications**: Files, Media, Moonlight, Steam Link, Netplay.
+- **Applications**: Files, Media, Moonlight, Steam Link, Netplay, [PortMaster](Ports-and-PortMaster).
 
 The top bar shows the time, battery, Wi-Fi, Bluetooth headphones, connected
 controllers and a mute icon when the sound is off. Home can play background music

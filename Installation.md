@@ -51,6 +51,8 @@ certutil -hashfile nuubOS-...img.xz SHA256        # Windows: compare by eye
    DEVICE=rg40xx-v
    ```
 
+   Spaces, quotes and Windows line endings around the name are fine.
+
 4. Save the file and eject the card safely.
 
 > **Windows** may say that it needs to format other partitions of the card, or show

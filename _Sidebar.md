@@ -28,6 +28,7 @@
 - [Adding Games](Adding-Games)
 - [Controls](Controls)
 - [Playing Games](Playing-Games)
+- [Ports and PortMaster](Ports-and-PortMaster)
 - [BIOS Files](BIOS-Files)
 - [Game Metadata](Game-Metadata)
 - [Systems](Systems-and-Emulators)

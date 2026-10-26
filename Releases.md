@@ -8,7 +8,7 @@ update themselves over Wi-Fi: see [Updates](Updates).
 
 | | |
 |---|---|
-| **Release candidate** | **1.0.0-rc.2**: the second release candidate of nuubOS 1.0.0. [What's new](Release-Notes#100-rc2-second-release-candidate) |
+| **Release candidate** | **1.0.0-rc.3**: the third release candidate of nuubOS 1.0.0. [What's new](Release-Notes#100-rc3-third-release-candidate) |
 | **Nightly** | `1.0.0-nightly.<date>`: the newest work, for testers |
 | **Stable** | 1.0.0 comes after the release candidates, once every supported device has been checked |
 
@@ -21,7 +21,7 @@ Download the file ending in `-anbernic-h700.img.xz` and follow
 | Channel | Who it is for | What changes |
 |---|---|---|
 | **Stable** | Everyone | Tested on every supported device |
-| **RC** | Players who want the next version early | Release candidates: bug fixes only |
+| **RC** | Players who want the next version early | Release candidates: mostly bug fixes |
 | **Nightly** | Testers | New work as soon as it is ready; may have bugs |
 
 A console follows the channel of the image it was flashed with. Change it in
@@ -37,7 +37,7 @@ nuubOS versions are `MAJOR.MINOR.PATCH`, the way most software counts:
 | `1.0.1` | Bug fixes for 1.0.0 |
 | `1.1.0` | New features |
 | `2.0.0` | A big change, for example one that needs a fresh installation |
-| `1.0.0-rc.2` | Release candidate 2 of 1.0.0: what 1.0.0 will be, unless a bug turns up |
+| `1.0.0-rc.3` | Release candidate 3 of 1.0.0: what 1.0.0 will be, unless a bug turns up |
 | `1.0.0-nightly.20261020` | A nightly build on the way to 1.0.0, made on 20 October 2026 |
 
 The version is in **Settings → System → Software Update** and **System

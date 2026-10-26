@@ -17,6 +17,8 @@ tested yet. Please report anything else in the
 
 ## Stability
 
+- Random freezes or restarts on some consoles (clamshells in particular) went away
+  with **Fast Startup** off, the default since RC 3 (**Settings → Power**).
 - Rare whole-console freezes or restarts have been seen during long, heavy Wi-Fi
   transfers (copying hundreds of MB over the network), and once under heavy load on
   battery. Under investigation. If it happens to you, note what you were doing and
@@ -42,6 +44,9 @@ tested yet. Please report anything else in the
 - Rumble: controllers whose Linux driver has no rumble support (for example some
   8BitDo pads over Bluetooth) do not rumble.
 - Netplay works only on the local network.
+- Ports built on Godot 4, Java or Ren'Py do not start yet. With an Xbox-style
+  controller, A and B are swapped in ports (they follow the console's labels).
+  See [Ports and PortMaster](Ports-and-PortMaster).
 
 ## Streaming, media, casting
 
@@ -58,5 +63,4 @@ tested yet. Please report anything else in the
 
 - Translations: most of the 29 languages were written by machine and need review by
   native speakers. Corrections are welcome.
-- Launching applications other than the built-in ones from Home is not available yet.
 - No right-to-left languages yet (Arabic, Hebrew, Persian).

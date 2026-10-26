@@ -3,7 +3,10 @@
 ## The console does not start after flashing
 
 - Check `DEVICE=` in `nuubos.cfg` on the **NUUBOS_BOOT** partition: the name must
-  match exactly ([Supported Devices](Supported-Devices)).
+  match one of the [Supported Devices](Supported-Devices) (upper/lower case,
+  spaces, quotes and Windows line endings do not matter).
+- The console freezes or restarts by itself: check that **Fast Startup** is off in
+  **Settings → Power**.
 - Black or garbled screen on an RG35XX/RG34XX/RG40XX: try the `-v2` or `-v6` variant
   of your device name.
 - Write the card again with Raspberry Pi Imager ([Installation](Installation)); try

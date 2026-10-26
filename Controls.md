@@ -11,13 +11,15 @@ you.
 |---|---|
 | D-pad or left stick | Move |
 | Bottom face button | Confirm |
-| Right face button | Back |
+| Right face button | Back (swap the two in **Settings → Controllers & Input → Swap Confirm/Back Buttons**) |
 | Top face button | Game Details (on a game), other page actions |
 | Left face button | Actions menu in Files and Media; on the keyboard, delete |
 | Select | Find a Game |
 | L2 / R2 | Switch tabs (for example Music and Video in Media) |
 | **Menu button** (M, sometimes labelled Function) | Open the [Quick Menu](Quick-Menu) |
 | Power, short press | Power menu: Sleep, Restart, Power Off |
+
+On the on-screen keyboard, **Start** confirms the text.
 
 Holding the confirm button on a game opens **Start Game**: start from the beginning,
 or from one of your save states.

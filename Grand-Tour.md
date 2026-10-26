@@ -107,6 +107,7 @@ row of buttons:
 | **Get / Update Metadata** | Download cover and details again |
 | **Search Name** | The name used to look the game up, if the match was wrong |
 | **Reset Play Statistics** | Forget play time and history for this game |
+| **Music & Videos Access** | Ports only: let this port read your music and videos (off by default) |
 | **Delete Game** | Delete the game file (or, for an unavailable game, only remove it from the library). Press twice to confirm. Saves are kept |
 
 More: [Game Details](Home-and-Game-Library#game-details) · [Game settings](Playing-Games#game-settings).
@@ -153,6 +154,8 @@ More: [Quick Menu](Quick-Menu).
 | <img src="images/files_actions.png" width="360" alt="Files"> | <img src="images/netplay.png" width="360" alt="Netplay"> |
 | **[Files](Files)**: copy, move and rename between cards, USB drives and network folders | **Netplay**: join a game hosted by another console on your Wi-Fi ([Playing Games](Playing-Games#netplay-local-network)) |
 
+**[PortMaster](Ports-and-PortMaster)** installs ports, PC games and engines made for handhelds; they appear under the **Ports** system.
+
 ---
 
 ## 10. Settings
@@ -167,10 +170,10 @@ that apply to everyone.
 |---|---|
 | [General](Settings-General) | Profile, language, Mood, users, date and time, keyboard |
 | [Connectivity](Settings-Connectivity) | Wi-Fi, Bluetooth, SSH, file sharing, web panel |
-| [Controllers & Input](Settings-Controllers-and-Input) | Players, remapping, rumble, RGB lights |
+| [Controllers & Input](Settings-Controllers-and-Input) | Players, remapping, Confirm/Back swap, rumble, RGB lights |
 | [Gaming](Settings-Gaming) | Achievements, save slots, hotkeys, bezels, CRT, library, metadata, BIOS |
 | [Display & Audio](Settings-Display-and-Audio) | Brightness, audio output, sounds, screen casting |
-| [Power](Settings-Power) | Battery Saver, sleep, charge limit, battery |
+| [Power](Settings-Power) | Battery Saver, sleep, HyperSleep, Fast Startup, charge limit, battery |
 | [System](Settings-System) | Storage, updates, information, backup, recovery, reset |
 
 ---

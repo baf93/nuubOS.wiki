@@ -4,6 +4,36 @@ What changed in each published build. The console shows the same list under
 **Settings → System → Software Update → What's New**. Known problems:
 [Known Issues](Known-Issues).
 
+## 1.0.0-rc.3 (third release candidate)
+
+**PortMaster**, a Confirm/Back swap and fixes. Consoles on RC 2 update themselves:
+**Settings → System → Software Update**.
+
+- **PortMaster**: download it from **Home → Applications → PortMaster**, install
+  ports from it, and play them from your library like any other game, with covers,
+  play time and the Quick Menu over them. Every port runs in a **sandbox** that only
+  sees the ports folder. See [Ports and PortMaster](Ports-and-PortMaster).
+- Ports can get **read-only access to your music and videos**, one port at a time
+  (**Game Details → Music & Videos Access**, off by default).
+- **Swap Confirm/Back Buttons** in the menus, per user (**Settings → Controllers &
+  Input**). Games are not affected. Thanks to
+  [@thiagoa](https://github.com/thiagoa) for the contribution!
+- On the on-screen keyboard, **START confirms** the text.
+- **Fixed: random freezes and restarts** on some consoles. **Fast Startup** is now
+  an experimental option, off by default (**Settings → Power**).
+- Fixed: a **black screen at start** when `nuubos.cfg` was saved on Windows, or with
+  spaces or quotes around the device name.
+- Fixed: Nintendo DS games could show a white screen when the console boot screen
+  was on and the DS BIOS files were missing.
+- **Videos**: smoother 1080p playback, fixed a blue screen with some video sizes,
+  and 10-bit H.264 videos play too.
+- Fixed: two update downloads running at the same time could damage the update.
+- Fixed: the progress of a long cover download could look stuck.
+- Fixed: Rumble and RGB Lighting could not be reached in Controllers & Input.
+- New system icons for Ports and PICO-8.
+
+**Known issue:** ports built on Godot 4, Java or Ren'Py do not start yet.
+
 ## 1.0.0-rc.2 (second release candidate)
 
 Fixes and polish on the way to 1.0.0. Consoles on RC 1 update themselves:

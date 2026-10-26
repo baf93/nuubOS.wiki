@@ -30,6 +30,10 @@ clock and the battery are at the top.
 Load State, Restart Game and Quit Game ask for a second press, so you do not lose
 progress by mistake. The game is paused while the menu is open.
 
+**GAME / PORTMASTER** (during a port, or over PortMaster's own screen): Resume and
+Quit Game (Quit PortMaster). The port pauses while the menu is open. See
+[Ports and PortMaster](Ports-and-PortMaster).
+
 **STREAM / STEAM LINK** (during a PC stream): Resume, PC Home Button, Steam Quick
 Access, Performance Overlay, Quit and Close Application. See [PC Streaming](PC-Streaming).
 

@@ -19,6 +19,9 @@ Which controller is which player, what every button does, and the console's rumb
 : - set the **dead zone** of the sticks (raise it if a character moves by itself);
 : - open the **Input Tester**: it shows what every button and stick sends. Hold **Menu + Start** to leave it.
 
+**Swap Confirm/Back Buttons**
+: Use the opposite face button to confirm in menus (Home, Settings, Quick Menu, keyboard): the right button confirms, the bottom one goes back. Per user. Games are not affected: their buttons stay as they are, or as you remapped them.
+
 Mappings are per user: everyone can have their own. Hotkeys used in games are in [Gaming](Settings-Gaming) → Game Hotkeys.
 
 ## RUMBLE & LIGHTING
