@@ -6,7 +6,9 @@ What changed in each published build. The console shows the same list under
 
 ## 1.0.0-rc.4 (fourth release candidate)
 
-Many of your requests, more speed and fixes. Consoles on RC 3 update themselves:
+**The biggest update so far**: settings for whole systems, your own button layout per
+game, your data on the second card, a faster Nintendo DS and many of your requests.
+Consoles on RC 3 update themselves:
 **Settings → System → Software Update**.
 
 **Games and emulation**
