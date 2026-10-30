@@ -10,9 +10,10 @@
 
 - **SD1** (first slot) holds nuubOS and everything that is yours: users, settings,
   saves, states, screenshots, BIOS files, covers, and games too if you like.
-- **SD2** (second slot) is an optional **games card**: ROMs and media only. Your
-  progress never lives there, so removing it never loses anything: its games show
-  as *Unavailable* and come back when you insert it again.
+- **SD2** (second slot) is an optional **games card**: ROMs and media. By default
+  your progress never lives there, so removing it never loses anything: its games
+  show as *Unavailable* and come back when you insert it again. If SD1 is small, you
+  can move some of your data to SD2 too (see [Data on SD2](#data-on-sd2)).
 
 SD2 can be exFAT, FAT32 or ext4, and can be the card of another firmware: nuubOS
 reads its `roms` folder and the usual folder names as they are.
@@ -28,6 +29,26 @@ leaves the card alone for good (**Settings → System → Storage → Use SD2** 
 mind). Eject SD2 from **Settings → System → Storage → Removable Media** before
 pulling it out while the console is on; if you pull it during a game, nuubOS saves
 the game's state and closes it.
+
+## Data on SD2
+
+**Settings → System → Storage → Data on SD2** moves some kinds of data to the SD2
+card, one at a time: **BIOS**, **Saves**, **Save States**, **Screenshots &
+Recordings**, **Covers & Metadata**. Nothing moves until you choose it; profiles,
+settings and the library always stay on SD1. Each row shows where that data is now
+(SD1 or SD2); choose it to move it the other way. The data goes to the `nuubOS`
+folder of the card.
+
+- Moving takes a while for big folders (covers above all): nuubOS shows the progress.
+  If a file already exists on the other card, nuubOS keeps both: the other copy goes
+  to a conflicts folder and nuubOS tells you how many.
+- While SD2 is out, the data that lives there is not available: games that need it
+  do not start, and nuubOS asks you to insert the card. Put it back and everything
+  is there again.
+- To stop using that card for your data, move each category back to SD1 first.
+- The console backup knows where each kind of data is.
+
+Ports have their own switch: [Ports and PortMaster](Ports-and-PortMaster).
 
 ## Console backup
 

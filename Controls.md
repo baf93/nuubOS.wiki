@@ -15,9 +15,11 @@ you.
 | Top face button | Game Details (on a game), other page actions |
 | Left face button | Actions menu in Files and Media; on the keyboard, delete |
 | Select | Find a Game |
-| L2 / R2 | Switch tabs (for example Music and Video in Media) |
+| L2 / R2 | Switch tabs (for example Music and Video in Media); in game lists, a page up / down |
+| L1 / R1 | In game lists: previous / next system or collection |
 | **Menu button** (M, sometimes labelled Function) | Open the [Quick Menu](Quick-Menu) |
-| Power, short press | Power menu: Sleep, Restart, Power Off |
+| Power, short press | Sleep (**Settings → Power → Press Power to Sleep**, on by default) |
+| Power, hold | Power menu: Sleep, Restart, Power Off |
 
 On the on-screen keyboard, **Start** confirms the text.
 
@@ -40,19 +42,24 @@ Menu; held together with another button, it runs a hotkey:
 | Menu + D-pad Up / Down | Next / previous save slot |
 | Menu + top face button | Fast forward on/off |
 | Menu + L2 | Screenshot |
-| Menu + Start | Save and quit the game |
+| Menu + Start | Save and quit the game (also closes ports, PortMaster, the Terminal, PC streams and the browser) |
 | Menu + Select | Nintendo DS: next screen layout |
 | Menu + R2 | Nintendo DS: stylus on/off |
 
 Each user can change them: **Settings → Gaming → Game Hotkeys**.
 
-The power button, in a game, opens the power menu and pauses the game. Sleep keeps
-the game where it is; Restart and Power Off save its state first.
+The power button, in a game, puts the console to sleep with a short press, or opens
+the power menu and pauses the game when you hold it. Sleep keeps the game where it
+is; Restart and Power Off save its state first.
+
+To change what the buttons do **in one game or one system** (for example X and Y as A
+and B), see Game Settings → **Controls** in [Playing Games](Playing-Games#game-settings).
 
 ## Sleep and waking
 
-- Short press on Power → **Sleep**. Press Power to wake the console (with
-  **HyperSleep** off in **Settings → Power**, Start also wakes it).
+- Short press on Power → **Sleep** (with **Press Power to Sleep** off in
+  **Settings → Power**, the short press opens the power menu instead). Press Power to
+  wake the console (with **HyperSleep** off, Start also wakes it).
 - On consoles with a lid, closing it puts the console to sleep (not while it is
   connected to a TV); with HyperSleep, open it and press Power to wake it.
 - The console also sleeps by itself after a while without input (**Settings → Power

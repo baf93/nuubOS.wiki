@@ -26,8 +26,8 @@ Mappings are per user: everyone can have their own. Hotkeys used in games are in
 
 ## RUMBLE & LIGHTING
 
-**Internal Rumble**
-: The console's own vibration motor: on or off, and **Test Rumble**. Games that rumble also rumble your Bluetooth or USB controller.
+**Vibration**
+: Opens **Vibration Intensity** and **Test Rumble**. Vibration Intensity, for the console's own motor and your controllers: **Off**, **Light** (default: skips the faintest vibration some games keep sending, so the console does not buzz all the time) or **Strong** (every vibration the game asks for). Games that rumble also rumble your Bluetooth or USB controller.
 
 **RGB Lighting** (RG40XX H/V, RG CubeXX)
 : The lights around the sticks: effect (Aurora, Spectrum, Breathe, Orbit, Battery...), colour, brightness, and which events light them up. In Battery Saver the lights run slower and dimmer.

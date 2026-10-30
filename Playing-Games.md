@@ -45,9 +45,32 @@ Game Details → **Game Settings** changes one game only:
 - **Aspect Ratio**: as the game, 4:3, 16:9, full screen, or integer scaling.
 - **Video Filter**: sharp, smooth or pixel; CRT systems default to the CRT Effect
   when it is on.
-- **Emulation Accuracy** (Nintendo DS): Fast, the default, or Accurate if a game
-  misbehaves.
-- **Reset**: back to your general settings.
+- **Emulation Accuracy** (Nintendo DS, Dreamcast): Fast, the default, or Accurate /
+  Precise if a game misbehaves. On Dreamcast, Fast can draw smoke and glass wrong.
+- **Resolution** (PS1, PSP, Dreamcast, Saturn, N64): **Auto**, 1x or 2x. Auto is 1x
+  on the console's screen and 2x on a TV for PS1; 2x is sharper but can slow the
+  game down.
+- **Frameskip** (DS, Dreamcast, PSP, PS1): **Auto** (the default) skips a frame only
+  when the game slows down; **Auto (up to 3)** can skip up to three in a row, for
+  heavy scenes; **Off** never skips.
+- **Controller Accessory** (N64): Rumble Pak or Controller Pak.
+- **Controls**: what each button of your console presses in the game, named as on
+  that console (Cross, Circle, Triangle, Square on PlayStation, for example). Useful
+  when a game expects another layout: on two-button Nintendo systems you can make X
+  and Y work as A and B. **Reset Controls** puts them back. Game hotkeys keep their
+  usual buttons.
+- **<System> Settings**: opens the settings shared by all the games of that system
+  (see below).
+- **Reset Game Settings**: back to the system's and your general settings.
+
+### System settings
+
+**Settings → Gaming → System Settings**, or the **<System> Settings** row of any
+game's Game Settings, holds the same rows for **every game of a system**: emulator,
+aspect ratio, video filter, accuracy, accessory, resolution, frameskip and controls.
+A game uses them unless it has its own setting; the list shows how many games of the
+system use their own. **Apply to All Games** also clears those own settings, **Reset
+System Settings** goes back to the defaults.
 
 General options, for each user, in **Settings → Gaming**:
 
@@ -57,23 +80,26 @@ General options, for each user, in **Settings → Gaming**:
 | Save State Slots, Rotate Save Slots | See above |
 | Game Hotkeys | Change the hotkeys ([Controls](Controls#in-games-hotkeys)) |
 | Performance Overlay | Show frame rate, CPU, RAM, temperature, battery, clock on top of games; choose the items |
+| Picture Position | Where the game sits when it does not fill the screen: top, center (default) or bottom |
 | Bezels | Fill the black borders around the picture with a frame in the colour of the console. The picture size never changes |
 | CRT Effect | A soft TV-screen look for consoles that were played on a TV |
 
 ## Picture
 
 By default the game fills as much of the screen height as possible with whole
-pixel steps, aligned to the top. Small pictures (Game Boy Advance, PSP, DS) are
-scaled to fit. On square screens (RG CubeXX), 4:3 TV games fill the height and lose a
+pixel steps, centred on the screen (**Settings → Gaming → Picture Position** puts it
+at the top or bottom instead). Small pictures (Game Boy Advance, PSP, DS) are scaled
+to fit. On square screens (RG CubeXX), 4:3 TV games fill the height and lose a
 few columns on each side.
 
 ## Nintendo DS
 
 The two screens can be arranged four ways: **two screens** one above the other, a
 **large top screen** with the bottom one below it, **picture in picture** (the top
-screen fills the picture, the bottom one sits see-through in the corner) and a
+screen fills the picture, the bottom one sits see-through in a corner) and a
 **single screen**. Change it with **Menu + Select** or from the Quick Menu
-(**Screen Layout**); R2 in the game swaps the two screens.
+(**Screen Layout**); R2 in the game swaps the two screens. In picture in picture,
+Quick Menu → **Small Screen Position** moves the small screen to another corner.
 
 The touch screen works with the **stylus**: turn it on with **Menu + R2** or the
 Quick Menu (**Stylus**). It moves with the right stick, or the left stick or D-pad on
@@ -95,6 +121,9 @@ a sign-in token is stored, not your password.
 **Hardcore Mode** gives full credit for achievements, but turns off save states,
 loading states, fast forward and cheats; games always start from the beginning.
 
+**Offline Achievements** (on by default, casual mode only): without a connection,
+achievements you unlock are kept and sent when you are back online.
+
 ## Cheats
 
 | | |
@@ -110,7 +139,8 @@ Quick Menu → **Cheats** during a game. nuubOS finds cheat files for the game i
   Collection** (about 37 MB).
 
 Choose a list, then switch the cheats on or off. Your choice is remembered for that
-game. Cheats are not available in Hardcore Mode or during netplay.
+game, and a cheat you turned off stays off. Cheats are not available in Hardcore Mode
+or during netplay.
 
 ## Netplay (local network)
 
@@ -130,10 +160,24 @@ Play together on two consoles on the same Wi-Fi network:
 Both consoles need the same game file (nuubOS matches it by file name) and the same
 emulator. Netplay over the Internet is not supported yet.
 
+## Games on more discs
+
+For PlayStation, Saturn, Dreamcast and other disc systems, put the discs of a game
+in one `.m3u` playlist (a text file with one disc file per line). Quick Menu →
+**Disc** changes the disc when the game asks for the next one. If every disc has
+its own one-line playlist, nuubOS joins them into one game.
+
 ## RetroArch's own menu
 
-Quick Menu → **RetroArch** opens RetroArch's menu for options nuubOS does not cover
-(core options, shaders, input latency...). Changes are kept for your user.
+RetroArch's menu has the options nuubOS does not cover (core options, shaders, input
+latency...). Changes are kept for your user.
+
+- **Settings → Gaming → RetroArch in the Quick Menu** (off by default) adds a
+  **RetroArch** row to the Quick Menu during a game.
+- **Home → Applications → RetroArch** opens its menu without a game.
+- If something stops working after a change there, **Settings → System → Recovery →
+  Reset RetroArch Settings** puts your RetroArch options, core options and remaps back
+  to the defaults. Games, saves and states are kept.
 
 ## Screenshots
 

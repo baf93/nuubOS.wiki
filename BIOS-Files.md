@@ -17,6 +17,10 @@ file names** listed below (names are case-sensitive). The
 [Web Control Panel](Web-Control-Panel) has a **BIOS Files** page where you can drop
 them; it shows which files are missing.
 
+If you copy a file that belongs in a sub-folder (for example `naomi.zip`, which goes
+in `dc/`) straight into `bios/`, nuubOS moves it into the right sub-folder by itself,
+after checking it when its checksum is known.
+
 On the console, **Settings → Gaming → BIOS Files** lists your systems first, then
 the others, and checks each file: *ready*, *missing*, or *invalid* (a known file
 whose checksum does not match).
@@ -62,7 +66,7 @@ accurate boot, fewer compatibility problems):
 
 | System | Files |
 |---|---|
-| PlayStation | `scph5501.bin` (USA), `scph5500.bin` (Japan), `scph5502.bin` (Europe) |
+| PlayStation | `scph5501.bin` (USA), `scph5500.bin` (Japan), `scph5502.bin` (Europe), or `psxonpsp660.bin` |
 | Game Boy / Color / Advance | `gb_bios.bin`, `gbc_bios.bin`, `gba_bios.bin` |
 | Nintendo DS | `bios7.bin`, `bios9.bin`, `firmware.bin` |
 | Master System, Game Gear | `bios_E.sms` / `bios_U.sms` / `bios_J.sms`, `bios.gg` |

@@ -18,10 +18,13 @@ and BIOS files, browse files, and change almost every setting.
 
 - **Overview**: battery, storage, network, the running game.
 - **Library**: drop games or whole folders on **Add Games** (nuubOS sorts them into
-  systems), search, edit collections, download a game, reset statistics, delete.
+  systems), search, edit collections, download a game, reset statistics, delete,
+  and each game's Game Settings. While files upload, a card shows the progress, the
+  speed and the time left, with **Cancel**; keep the page open until it says the
+  upload is complete.
 - **Files**: browse internal storage, SD2 and USB drives; upload and download.
 - **BIOS Files**: which files each system needs, with a drop zone.
-- **Settings**: the same categories as on the console.
+- **Settings**: the same categories as on the console, System Settings included.
 - **SSH Keys** (Connectivity → SERVICES): add your public keys for password-less SSH.
 
 The pages use your Mood's colours and the console user's language. Things that need

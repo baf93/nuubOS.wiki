@@ -24,11 +24,14 @@ The screen, where the sound goes, and the console's own sounds.
 **Volume**
 : The volume of the output in use. Every output remembers its own volume. Press the bottom button to mute.
 
+**Volume Button Step**
+: How much one press of the volume buttons changes the volume: 1, 2, 5 or 10 %.
+
 **Applications**
 : The volume of games and apps compared with the system sounds.
 
 **Home Music**
-: Music on Home. nuubOS plays the MP3 files in your user's `music` folder, in random order; without any, a few built-in tracks. Set it to 0 to turn it off.
+: Music on Home, on or off; the row below it sets its volume. nuubOS plays the MP3 files in your user's `music` folder, in random order; without any, a few built-in tracks.
 
 **Test Sound**
 : Plays a sound on the current output.

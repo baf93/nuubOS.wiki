@@ -32,6 +32,7 @@ Storage, updates, information, and the tools for when something goes wrong.
 : Repair and reset tools, also available in safe mode:
 : - **Repair Settings**: finds and fixes damaged settings files. Games and saves are not touched.
 : - **Reset User Profile**: resets the current user's preferences, controls and app settings; saves are kept; the console restarts.
+: - **Reset RetroArch Settings**: puts the current user's RetroArch options, core options and remaps back to the defaults. Games, saves and states are kept.
 : - **Factory Reset**: erases users, settings, Wi-Fi networks and Bluetooth pairings, then starts the setup wizard. Games and BIOS files are kept.
 : - **Full Factory Reset**: like Factory Reset, and also erases every user's saves, states, screenshots and app data. Games and BIOS files are kept.
 : Each reset asks you to press again to confirm (the full one once more). See [Troubleshooting](Troubleshooting#recovery).

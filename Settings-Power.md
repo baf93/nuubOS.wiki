@@ -22,6 +22,9 @@ Battery life, sleep and charging.
 **Fast Startup** (experimental)
 : Off (default): the console checks its memory at every start, which can help if it freezes or restarts by itself. On: starts about 5 seconds faster, but on some consoles it can make them freeze or restart by itself. Turning it on asks for a second press. If your console freezes or restarts on its own, turn it off first.
 
+**Press Power to Sleep**
+: On (default): a short press on the power button puts the console to sleep; hold it for the power menu. Off: the power button opens the power menu.
+
 **Sleep After**
 : How long the console waits without any button press before it sleeps (1 minute to 2 hours), or **Off**. It never sleeps while music or a video plays, or during an update. A game stays exactly where it was.
 

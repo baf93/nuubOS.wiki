@@ -101,6 +101,9 @@ not just stretch the picture.
 > **nuubOS 1.0.0 is in its release candidate phase.** Only bug fixes go in until
 > 1.0.0. Keep a copy of your saves, read the [Known Issues](Known-Issues), and report
 > problems in the [issue tracker](https://github.com/baf93/nuubOS/issues).
+>
+> 💬 **Join the [nuubOS Discord](https://discord.gg/VHfUANfVvX)**: help, testing on your device, your setups
+> and the news first.
 
 ## Handy hotkeys
 

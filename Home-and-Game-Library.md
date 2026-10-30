@@ -13,10 +13,14 @@ Home has three rows. Move between them with up and down:
 - **Recently Played**: your last 15 games, with the cover, system, when you last
   played and for how long. The console starts here.
 - **Systems & Collections**: every system that has games, plus your collections.
-- **Applications**: Files, Media, Moonlight, Steam Link, Netplay, [PortMaster](Ports-and-PortMaster).
+- **Applications**: Files, Media, Moonlight, Steam Link, Netplay, [PortMaster](Ports-and-PortMaster),
+  Terminal and RetroArch (see below).
 
-The top bar shows the time, battery, Wi-Fi, Bluetooth headphones, connected
-controllers and a mute icon when the sound is off. Home can play background music
+Going past the last item of a row brings you back to the first (turn it off in
+**Settings → Gaming → Wrap Around Rows**).
+
+The top bar shows your name, the time, battery, Wi-Fi, Bluetooth headphones,
+connected controllers and a mute icon when the sound is off. Home can play background music
 (see [Settings](Settings-Display-and-Audio)).
 
 ## Starting a game
@@ -49,12 +53,14 @@ Actions along the bottom (move with left/right):
 - **Play**
 - **Collections**: add or remove the game from collections
 - **Tags**: Backlog, Playing, Completed, 100%, Dropped, and Broken
-- **Game Settings**: emulator, aspect ratio, video filter for this game only (see
-  [Playing Games](Playing-Games#game-settings))
-- **Update** / **Search Name**: download its cover and information again, or with a
-  better name
+- **Game Settings**: emulator, picture, accuracy, resolution, frameskip and controls
+  for this game only (see [Playing Games](Playing-Games#game-settings))
+- **Update** / **Advanced Search**: download its cover and information again, or
+  search with a better name, another system or another cover region (see
+  [Game Metadata](Game-Metadata#fix-a-single-game))
 - **Reset Play Statistics**
-- **Delete Game**: deletes the file (saves are kept)
+- **Delete Game**: deletes the file, or the whole folder of a game kept in its own
+  folder (saves are kept)
 
 ## Collections
 
@@ -67,6 +73,21 @@ Actions along the bottom (move with left/right):
 Make your own lists: Game Details → **Collections** → New Collection. Collections
 appear in **Systems & Collections**. On a collection, the top face button opens its
 management (rename, delete).
+
+In a system's or collection's game list, **L1 / R1** go to the previous or next
+system or collection, and **L2 / R2** move a page up or down.
+
+## Terminal and RetroArch
+
+**Home → Applications → Terminal** opens a command line on the console, the same as
+an SSH login. With the controller: confirm is Enter, back is Esc, the top button
+shows or hides the on-screen keyboard, the left button is Tab, the D-pad moves the
+cursor, L1/R1 scroll, L2/R2 change the text size and Select is Ctrl+C. With a USB or
+Bluetooth keyboard connected, the on-screen keyboard stays hidden. **Menu + Start**
+or the Quick Menu closes it.
+
+**Home → Applications → RetroArch** opens RetroArch's own menu without a game, for
+advanced options (see [Playing Games](Playing-Games#retroarchs-own-menu)).
 
 ## Find a Game
 

@@ -69,7 +69,8 @@ writes a file in the `diagnostics` folder of internal storage (reach it with the
 [Web Control Panel](Web-Control-Panel), File Sharing or by reading the card on a
 PC). It contains system information and logs; passwords, Wi-Fi keys and tokens are
 removed, and it never contains games, saves or BIOS files. Attach it to your
-[bug report](https://github.com/baf93/nuubOS/issues).
+[bug report](https://github.com/baf93/nuubOS/issues). Not sure it is a bug? Ask in
+`#help` on [Discord](https://discord.gg/VHfUANfVvX) first.
 
 ## A game does not start
 

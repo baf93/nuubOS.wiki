@@ -19,10 +19,12 @@ clock and the battery are at the top.
 - Resume
 - Save State, Load State, State Slot (shows when each slot was saved)
 - Player Assignment (when an external controller is connected)
-- Stylus and Screen Layout (Nintendo DS games, see [Playing Games](Playing-Games#nintendo-ds))
+- Stylus, Screen Layout and Small Screen Position (Nintendo DS games, see [Playing Games](Playing-Games#nintendo-ds))
+- Disc (games on more discs, see [Playing Games](Playing-Games#games-on-more-discs))
 - Restart Game
 - Cheats, Netplay (see [Playing Games](Playing-Games))
-- RetroArch: opens RetroArch's own menu, for advanced settings
+- RetroArch: opens RetroArch's own menu, for advanced settings (only with
+  **Settings → Gaming → RetroArch in the Quick Menu** on)
 - Screenshot
 - Performance Overlay: frame rate, CPU, temperature, battery on top of the game
 - Quit Game
@@ -30,8 +32,9 @@ clock and the battery are at the top.
 Load State, Restart Game and Quit Game ask for a second press, so you do not lose
 progress by mistake. The game is paused while the menu is open.
 
-**GAME / PORTMASTER** (during a port, or over PortMaster's own screen): Resume and
-Quit Game (Quit PortMaster). The port pauses while the menu is open. See
+**GAME / PORTMASTER / TERMINAL / RETROARCH** (during a port, over PortMaster's own
+screen, the Terminal or RetroArch's menu): Resume and Quit (Quit Game, Quit
+PortMaster, Quit Terminal, Quit RetroArch). The port pauses while the menu is open. See
 [Ports and PortMaster](Ports-and-PortMaster).
 
 **STREAM / STEAM LINK** (during a PC stream): Resume, PC Home Button, Steam Quick

@@ -56,6 +56,7 @@
 - [Known Issues](Known-Issues)
 - [Storage, SD2 and Backup](Storage-SD2-and-Backup)
 - [FAQ](FAQ)
+- [Discord community](https://discord.gg/VHfUANfVvX)
 
 **About**
 - [Release Notes](Release-Notes)

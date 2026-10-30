@@ -4,6 +4,77 @@ What changed in each published build. The console shows the same list under
 **Settings → System → Software Update → What's New**. Known problems:
 [Known Issues](Known-Issues).
 
+## 1.0.0-rc.4 (fourth release candidate)
+
+Many of your requests, more speed and fixes. Consoles on RC 3 update themselves:
+**Settings → System → Software Update**.
+
+**Games and emulation**
+
+- **System Settings**: emulator, picture, accuracy, resolution, frameskip and
+  controls for every game of a system at once (**Settings → Gaming → System
+  Settings**). A game with its own Game Settings keeps them.
+- **Controls per game and per system**: choose what each button presses in the game,
+  named as on that console. For example, X and Y can work as A and B on two-button
+  systems.
+- **Resolution per game** for the 3D systems (1x or 2x), and **Frameskip** per game:
+  Off, Auto or Auto (up to 3) for heavy scenes.
+- **Picture Position**: top, center (now the default) or bottom.
+- **Disc change** in the Quick Menu for games on more discs. Separate playlists for
+  each disc are joined into one game.
+- **PSP games in a folder** (homebrew, ports, downloadable games) start as on a real
+  PSP, so they find their files.
+- **Offline Achievements**: unlocks without a connection are sent when you are back
+  online (casual mode).
+- **Cheats now work on PSP and Nintendo DS**, and a cheat you turned off stays off.
+- **Nintendo DS runs faster in heavy 3D scenes**; the small screen of picture in
+  picture can sit in any corner.
+- **Saturn runs faster.**
+- **RetroArch** is hidden from the Quick Menu by default (**Settings → Gaming**),
+  opens without a game from **Applications**, and **Settings → System → Recovery →
+  Reset RetroArch Settings** puts its options back to the defaults.
+- **Menu + Start** also closes ports, PortMaster, the Terminal, PC streams and the
+  browser.
+
+**Library and storage**
+
+- **Data on SD2**: move saves, save states, BIOS files, screenshots or covers to the
+  second card, one kind at a time (**Settings → System → Storage**).
+- **Ports on SD2** (PortMaster page).
+- **Advanced Search** in Game Details: search name, search system and cover region
+  for one game. **Cover Region** for the whole library in **Settings → Gaming**.
+- BIOS files copied to the wrong folder are moved to the right one.
+- L1/R1 change system or collection in game lists, L2/R2 move a page; Home rows wrap
+  around (**Wrap Around Rows**).
+- A file inside a system's folder belongs to that system: the data files of a game
+  no longer show up as games of another system.
+- **Delete Game** on a game kept in its own folder removes the whole folder.
+
+**Console**
+
+- **Short press on Power = Sleep**; hold it for the power menu (**Settings →
+  Power**).
+- **Terminal** app on Home, with an on-screen keyboard or a real one.
+- **Vibration Intensity**: Off, Light or Strong. Light, the default, skips the faint
+  vibration some games keep sending.
+- **Volume Button Step**: 1, 2, 5 or 10 % per press.
+- **Home Music** can be turned off.
+- Your name in the top bar.
+- **Syncthing** can also sync your game folders.
+- The web panel shows the progress of uploads, with Cancel.
+- Ports built on **Godot 4, Java and Ren'Py** now start.
+
+**Fixes**
+
+- **Fixed: rare freezes and restarts under heavy load**, caused by a memory voltage
+  set too low on every supported model.
+- Restart and Power Off no longer show a black screen before the logo.
+- Emulators that cannot run on nuubOS are no longer offered.
+- The stick dead zone is round: diagonals react like the other directions.
+- The `psxonpsp660.bin` PlayStation BIOS is recognised.
+- Lower battery use: games that do not need full speed run the processor slower.
+- Secure connections updated (OpenSSL 4).
+
 ## 1.0.0-rc.3 (third release candidate)
 
 **PortMaster**, a Confirm/Back swap and fixes. Consoles on RC 2 update themselves:

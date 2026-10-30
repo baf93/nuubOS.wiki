@@ -13,7 +13,7 @@ How games play, save and look, and where their covers and BIOS files come from.
 Every user has theirs.
 
 **RetroAchievements**
-: Sign in with your [RetroAchievements](https://retroachievements.org) account to unlock achievements in supported games. **Hardcore Mode** makes them worth more but turns off save states, cheats and fast forward.
+: Sign in with your [RetroAchievements](https://retroachievements.org) account to unlock achievements in supported games. **Hardcore Mode** makes them worth more but turns off save states, cheats and fast forward. **Offline Achievements** (on by default, not in Hardcore Mode): achievements unlocked without a connection are sent when you are back online.
 
 **Console Boot Screens**
 : Shows the console's original start-up logo when a game starts. Needs that console's BIOS file. Off by default.
@@ -30,11 +30,20 @@ Every user has theirs.
 **Performance Overlay**
 : Shows frame rate, CPU use, temperature and battery over the game. Useful to see if a game runs at full speed.
 
+**Picture Position**
+: Where the game sits when it does not fill the screen: **Top**, **Center** (default) or **Bottom**.
+
 **Bezels**
 : A decorative frame around games that do not fill the whole screen.
 
 **CRT Effect**
 : Soft scanlines, like an old TV, for the consoles that were played on TVs.
+
+**RetroArch in the Quick Menu**
+: Off (default). On: the Quick Menu of a game gets a **RetroArch** row that opens RetroArch's own menu, for advanced options.
+
+**System Settings**
+: Emulator, picture, accuracy, resolution, frameskip and controls for **all the games of a system** at once. A game with its own Game Settings keeps them. See [Playing Games](Playing-Games#system-settings).
 
 ## LIBRARY (whole console)
 
@@ -44,8 +53,14 @@ Every user has theirs.
 **Show Unavailable Games**
 : Off (default): games whose file is missing, or that sit on an SD2 card that is not inserted, are hidden. On: they appear marked *Unavailable*, so you can see them or delete them from Game Details.
 
+**Wrap Around Rows**
+: On (default): on Home, going past the last item of a row returns to the first, and the other way round.
+
 **Metadata Source**
 : Where covers and descriptions come from: **ScreenScraper** (best, needs no account), **TheGamesDB**, or **libretro** (covers only). See [Game Metadata](Game-Metadata).
+
+**Cover Region**
+: Box art from this region when there is one: **Automatic**, **USA**, **Europe**, **Japan** or **World**. **Fill Missing Data** changes the covers already downloaded.
 
 **ScreenScraper Account** / **TheGamesDB API Key**
 : Optional. An account gives more downloads per day.

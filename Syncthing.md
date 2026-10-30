@@ -27,7 +27,10 @@ opens:
 2. **What to sync** (each one can be switched on or off later):
    - Saves (on by default), Save States, Screenshots,
    - Covers & Metadata,
-   - Play Activity (play time and last played add up across consoles).
+   - Play Activity (play time and last played add up across consoles),
+   - **Games** and **Games on SD2** (off by default): the ROM folder of this
+     console's card and of the SD2 card, shared by every profile. Games on SD2 waits
+     while the card is out.
 3. **Prepare the other device**: the guide tells you what to do there.
    - Another nuubOS console: open the same page on it.
    - A computer or NAS: install Syncthing from syncthing.net (or the NAS app).
@@ -47,7 +50,8 @@ opens:
 - Covers & Metadata are shared by every profile (they are the same for everyone).
 - Saves are matched by the game's file name: the same game must have the same file
   name on every device to share its save.
-- Games themselves are never synced.
+- Games are synced only if you switch on **Games** or **Games on SD2**: they can be
+  large, so make sure the other device has the space.
 - If two devices change the same save before syncing, Syncthing keeps both
   (`.sync-conflict` copy).
 - Deleted or replaced saves are kept for 30 days in `.stversions`.

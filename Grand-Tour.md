@@ -103,12 +103,12 @@ row of buttons:
 | **Play** | Start the game |
 | **Collections** | Add it to or remove it from collections |
 | **Tags** | Backlog, Playing, Completed, Mastered, Dropped, Broken... |
-| **Game Settings** | Emulator, picture, bezels, CRT look, controls for this game only |
+| **Game Settings** | Emulator, picture, accuracy, resolution, frameskip and controls for this game only |
 | **Get / Update Metadata** | Download cover and details again |
-| **Search Name** | The name used to look the game up, if the match was wrong |
+| **Advanced Search** | The name, system and cover region used to look the game up, if the match was wrong |
 | **Reset Play Statistics** | Forget play time and history for this game |
 | **Music & Videos Access** | Ports only: let this port read your music and videos (off by default) |
-| **Delete Game** | Delete the game file (or, for an unavailable game, only remove it from the library). Press twice to confirm. Saves are kept |
+| **Delete Game** | Delete the game file, or the whole folder of a game kept in its own folder (or, for an unavailable game, only remove it from the library). Press twice to confirm. Saves are kept |
 
 More: [Game Details](Home-and-Game-Library#game-details) · [Game settings](Playing-Games#game-settings).
 
@@ -156,6 +156,8 @@ More: [Quick Menu](Quick-Menu).
 
 **[PortMaster](Ports-and-PortMaster)** installs ports, PC games and engines made for handhelds; they appear under the **Ports** system.
 
+**Terminal** opens a command line on the console, and **RetroArch** opens RetroArch's own menu without a game ([Home and Game Library](Home-and-Game-Library#terminal-and-retroarch)).
+
 ---
 
 ## 10. Settings
@@ -170,11 +172,11 @@ that apply to everyone.
 |---|---|
 | [General](Settings-General) | Profile, language, Mood, users, date and time, keyboard |
 | [Connectivity](Settings-Connectivity) | Wi-Fi, Bluetooth, SSH, file sharing, web panel |
-| [Controllers & Input](Settings-Controllers-and-Input) | Players, remapping, Confirm/Back swap, rumble, RGB lights |
-| [Gaming](Settings-Gaming) | Achievements, save slots, hotkeys, bezels, CRT, library, metadata, BIOS |
+| [Controllers & Input](Settings-Controllers-and-Input) | Players, remapping, Confirm/Back swap, vibration, RGB lights |
+| [Gaming](Settings-Gaming) | Achievements, save slots, hotkeys, picture position, bezels, CRT, System Settings, library, metadata, BIOS |
 | [Display & Audio](Settings-Display-and-Audio) | Brightness, audio output, sounds, screen casting |
-| [Power](Settings-Power) | Battery Saver, sleep, HyperSleep, Fast Startup, charge limit, battery |
-| [System](Settings-System) | Storage, updates, information, backup, recovery, reset |
+| [Power](Settings-Power) | Battery Saver, sleep, HyperSleep, Fast Startup, power button, charge limit, battery |
+| [System](Settings-System) | Storage (data and ports on SD2), updates, information, backup, recovery, reset |
 
 ---
 

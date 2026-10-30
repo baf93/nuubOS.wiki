@@ -29,7 +29,8 @@ genre, players. See [Find a Game](Home-and-Game-Library#find-a-game).
 **top button** on it → **Get Metadata**. See [Game Metadata](Game-Metadata).
 
 **...fix a wrong cover or a game that is not found?**
-Game Details → **Search Name**: type the real title, then **Update Metadata**.
+Game Details → **Advanced Search** → **Search Name**: type the real title (or change
+**Search System** for a port of a game from another system), then **Update**.
 
 **...make a list of favourite games?**
 Game Details → **Collections** → **New Collection**. Collections appear on Home.

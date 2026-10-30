@@ -23,6 +23,9 @@ background.
 | **TheGamesDB** | Covers and information, matched by name | Optional API key |
 | **libretro thumbnails** | Covers only, matched by name | None |
 
+**Cover Region** on the same page picks the box art of one region when there is one
+(Automatic, USA, Europe, Japan, World).
+
 Sign in with **ScreenScraper Account** (or set the **TheGamesDB API Key**) on the
 same page. The password is stored only on the console, in a protected area.
 
@@ -51,8 +54,14 @@ themselves: run Fill Missing Data after adding games.
 In **Game Details** (top face button on a game):
 
 - **Update** looks the game up again.
-- **Search Name** sets the name to search with, for games with an unusual file name
-  ("tobu_dx_v2.gbc" → "Tobu Tobu Girl Deluxe"). The name is remembered for future updates.
+- **Advanced Search** opens the search options of that game, remembered for future
+  updates. Change them if the game is not found or the match is wrong:
+  - **Search Name**: the name to search with, for games with an unusual file name
+    ("tobu_dx_v2.gbc" → "Tobu Tobu Girl Deluxe").
+  - **Search System**: the system to search in, for a port of a game from another
+    system (a fan port of a console game, for example).
+  - **Cover Region**: the box art region of this game only; by default it follows
+    **Settings → Gaming → Cover Region**.
 
 ## Your own covers and information
 

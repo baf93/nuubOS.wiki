@@ -19,10 +19,9 @@ tested yet. Please report anything else in the
 
 - Random freezes or restarts on some consoles (clamshells in particular) went away
   with **Fast Startup** off, the default since RC 3 (**Settings → Power**).
-- Rare whole-console freezes or restarts have been seen during long, heavy Wi-Fi
-  transfers (copying hundreds of MB over the network), and once under heavy load on
-  battery. Under investigation. If it happens to you, note what you were doing and
-  report it.
+- Rare whole-console freezes or restarts during long, heavy Wi-Fi transfers or
+  heavy games came from a memory voltage set too low on every supported model; fixed
+  in RC 4. If you still see one, note what you were doing and report it.
 - Restarting the interface while a game runs (for example after a crash) can leave
   the game running invisibly; restart the console.
 
@@ -44,17 +43,14 @@ tested yet. Please report anything else in the
 - Rumble: controllers whose Linux driver has no rumble support (for example some
   8BitDo pads over Bluetooth) do not rumble.
 - Netplay works only on the local network.
-- Ports built on Godot 4, Java or Ren'Py do not start yet. With an Xbox-style
-  controller, A and B are swapped in ports (they follow the console's labels).
+- Ports made for X11 only do not start yet. With an Xbox-style controller, A and B
+  are swapped in ports (they follow the console's labels).
   See [Ports and PortMaster](Ports-and-PortMaster).
 
 ## Streaming, media, casting
 
 - Moonlight and Steam Link were tested with test streams; tests with real Sunshine
   hosts and Steam PCs are still in progress.
-- Steam Link's own interface is cut on the right on the 720x720 screen (RG CubeXX).
-- After the TV switches off and on during a Steam Link stream, Steam Link closes and
-  has to be opened again.
 - Jellyfin: plain `http://` only; not yet tested against many servers.
 - Screen casting needs testing with more receivers (Chromecast, Windows Miracast,
   DLNA TVs).

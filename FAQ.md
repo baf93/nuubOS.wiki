@@ -76,7 +76,9 @@ Nightly: newest work, for testers. RC: a release candidate, almost final. Stable
 tested release. See [Releases](Releases).
 
 **Can I use RetroArch's menu?**
-Yes: Quick Menu → RetroArch during a game.
+Yes: **Home → Applications → RetroArch** opens it without a game. To reach it during
+a game, turn on **Settings → Gaming → RetroArch in the Quick Menu**: the Quick Menu
+then has a RetroArch row.
 
 **Can I install other emulators?**
 Game Details → Game Settings → **Get More Emulators** downloads other libretro cores
@@ -93,3 +95,8 @@ are shared. See [Users and Profiles](Users-and-Profiles).
 **Can I control the console from my phone?**
 Yes, with the [Web Control Panel](Web-Control-Panel) in the phone's browser (on the
 same Wi-Fi): add games, change settings, see what is playing.
+
+**Where can I ask for help or talk with other users?**
+On the [nuubOS Discord](https://discord.gg/VHfUANfVvX): `#help` for problems, `#showcase` for your setups, and
+the testing channels if you want to try new builds first. Bugs are tracked on
+[GitHub](https://github.com/baf93/nuubOS/issues).
