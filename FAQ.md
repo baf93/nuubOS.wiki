@@ -6,8 +6,9 @@ Short answers to common questions. For step-by-step help see
 ## About nuubOS
 
 **Is nuubOS free?**
-Yes, for any noncommercial use. It may not be sold or preinstalled on hardware that is
-sold. See [License](License).
+Yes. nuubOS is free software under the GPL-3.0-or-later: you may use, study, change and
+share it. Some bundled emulators forbid commercial use under their own licenses. See
+[License](License).
 
 ## Games and saves
 

@@ -94,4 +94,4 @@ Menu, or try the other emulator. See
 
 If an update causes problems, nuubOS returns to the previous version by itself when
 the new one does not start. Otherwise, flash the previous image from
-[Releases](https://github.com/baf93/nuubOS/releases) after a backup.
+the [download page](https://sourceforge.net/projects/nuubos/files/) after a backup.

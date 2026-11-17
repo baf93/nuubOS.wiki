@@ -1,20 +1,24 @@
 # License
 
-nuubOS is **source-available for noncommercial use**.
+nuubOS is **free and open-source software** under the
+[GNU General Public License, version 3 or later](https://github.com/baf93/nuubOS/blob/main/LICENSE)
+(GPL-3.0-or-later), from 1.0.0-rc.5 on.
 
-- The nuubOS code and data are licensed under the
-  [PolyForm Noncommercial License 1.0.0](https://github.com/baf93/nuubOS/blob/main/LICENSE).
-  You may use, study, change and share nuubOS for any noncommercial purpose: personal
-  use, hobby projects, research, education, charities and public institutions.
-- **Commercial use is not allowed**: for example selling nuubOS, preinstalling it on
-  consoles that are sold, or including it in a paid product or service.
-- nuubUI and the Quick Menu are licensed under the **GPL-3.0**, because they are
-  built with the Slint toolkit.
+- You may use, study, change and share nuubOS for any purpose.
+- If you share nuubOS or a changed version, you must make its complete source code
+  available under the same license.
+- The license covers the code, not the name: a changed or rebuilt version must use
+  another name and logo and must not look like an official nuubOS release.
+- nuubUI and the Quick Menu are GPL-3.0-only, because they are built with the Slint
+  toolkit.
 - Every other program in nuubOS (Linux, RetroArch, the emulators, Syncthing and many
-  more) keeps its own license. Some emulators are themselves noncommercial only.
+  more) keeps its own license. Some bundled emulators (for example FBNeo, Genesis
+  Plus GX, MAME 2003-Plus, PicoDrive, Snes9x) forbid commercial use under their own
+  terms, so a nuubOS image that includes them cannot be sold or shipped on hardware
+  that is sold.
 
-Because it restricts commercial use, nuubOS is not "open source" in the strict OSI
-sense, even though all of its source code is public.
+Versions up to 1.0.0-rc.4 were published under the PolyForm Noncommercial License
+1.0.0 (earlier code under the MIT License); copies obtained under those terms keep them.
 
 ## Source code and license texts
 

@@ -42,7 +42,7 @@ Every update is signed by the nuubOS maintainer: the console refuses anything el
 ## Manual installation
 
 You can always flash a newer image from the
-[Releases page](https://github.com/baf93/nuubOS/releases) as in
+[download page](https://sourceforge.net/projects/nuubos/files/) as in
 [Installation](Installation). This erases the card: make a
 [backup](Storage-SD2-and-Backup#console-backup) to SD2 or a USB drive first, and
 restore it from the setup wizard.

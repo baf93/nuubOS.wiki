@@ -7,11 +7,11 @@
 Switch it on, pick a game, play. On the go, on your TV, with your family.</p>
 
 <p align="center">
-  <a href="https://github.com/baf93/nuubOS/releases"><b>⬇ Download</b></a> ·
+  <a href="https://sourceforge.net/projects/nuubos/files/"><b>⬇ Download</b></a> ·
   <a href="Installation"><b>Install in 5 minutes</b></a> ·
   <a href="Supported-Devices"><b>Supported devices</b></a>
 </p>
-<p align="center"><b>Now: 1.0.0-rc.3</b>, the third release candidate · <a href="Releases">All releases</a> · <a href="Release-Notes">What's new</a></p>
+<p align="center"><b>Now: 1.0.0-rc.5</b>, the last release candidate before 1.0.0 · <a href="Releases">All releases</a> · <a href="Release-Notes">What's new</a></p>
 <p align="center"><sub>No games, BIOS or copyrighted files included: you bring your own, legally. <a href="#no-games-no-bios-no-copyrighted-content">Why?</a></sub></p>
 
 ---
@@ -144,4 +144,4 @@ game company.
 
 <sub>Screenshots show free homebrew games, used under their licenses: *Tobu Tobu Girl* and *Tobu Tobu Girl Deluxe* by Tangram Games ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), *µCity* by Antonio Niño Díaz (GPL-3.0+), *Libbet and the Magic Floor* (zlib), *Concentration Room* and *Thwaite* (GPL-3.0+) by Damian Yerrick. Music: Kevin MacLeod, incompetech.com (CC BY 4.0).</sub>
 
-<sub>nuubOS is free for noncommercial use ([license](License)).</sub>
+<sub>nuubOS is free software under the GPL-3.0-or-later ([license](License)).</sub>

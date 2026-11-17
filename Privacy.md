@@ -9,7 +9,7 @@ The console uses the network only for features you turn on or start:
 | Feature | When | What leaves the console |
 |---|---|---|
 | Automatic Time | Automatic Time on, Wi-Fi connected | Time requests (NTP) |
-| Software Update | When you check or download; with Check Automatically on, also one check a day | Requests to GitHub for your channel's update information and the update file |
+| Software Update | When you check or download; with Check Automatically on, also one check a day | Requests to SourceForge (GitHub Releases only if SourceForge cannot provide it) for your channel's update information and the update file |
 | Game metadata and covers | Only when you ask | Game file name (and, for ScreenScraper, size and checksums) to the source you chose |
 | RetroAchievements | After you sign in, during games | Your user name, token, game and unlocks |
 | Moonlight / Steam Link | While you use them | The stream with your PC |

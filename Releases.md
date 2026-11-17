@@ -1,6 +1,7 @@
 # Releases
 
 Every nuubOS image is on the
+[download page on SourceForge](https://sourceforge.net/projects/nuubos/files/); stable releases are also on the
 [GitHub Releases page](https://github.com/baf93/nuubOS/releases). Installed consoles
 update themselves over Wi-Fi: see [Updates](Updates).
 
@@ -8,7 +9,7 @@ update themselves over Wi-Fi: see [Updates](Updates).
 
 | | |
 |---|---|
-| **Release candidate** | **1.0.0-rc.3**: the third release candidate of nuubOS 1.0.0. [What's new](Release-Notes#100-rc3-third-release-candidate) |
+| **Release candidate** | **1.0.0-rc.5**: the last release candidate of nuubOS 1.0.0. [What's new](Release-Notes#100-rc5-fifth-release-candidate) |
 | **Nightly** | `1.0.0-nightly.<date>`: the newest work, for testers |
 | **Stable** | 1.0.0 comes after the release candidates, once every supported device has been checked |
 

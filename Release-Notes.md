@@ -4,6 +4,51 @@ What changed in each published build. The console shows the same list under
 **Settings → System → Software Update → What's New**. Known problems:
 [Known Issues](Known-Issues).
 
+## 1.0.0-rc.5 (fifth release candidate)
+
+**The last release candidate before 1.0.0**: a cleaner Settings layout, fixes for what
+you reported on RC 4, and nuubOS is now **free software (GPL-3.0-or-later)**.
+Consoles on RC 4 update themselves: **Settings → System → Software Update**.
+
+**Settings**
+
+- **Settings reorganized**: a new **Library** category (scan, covers and info, BIOS
+  files, cheats); **Gaming** in sections (picture, saves, extras); Screen Casting in
+  Connectivity; Game Hotkeys and Vibration on the Controllers & Input page; Backup
+  next to Storage.
+- **Game Settings and System Settings** in sections (picture, speed, emulator,
+  controls); **Get More Emulators** is in the Emulator list.
+- The **top button on a system tile** on Home opens its System Settings.
+- First setup: **choose which button confirms** in the menus.
+
+**Games and emulation**
+
+- **Scaling** per game and per system (Smart, Integer, Integer Overscale, Off),
+  separate from Aspect Ratio. Thanks to thiagoa!
+- **Arcade, FBNeo, MAME, Neo Geo, Atomiswave and NAOMI** show the game's title instead
+  of the file name once metadata is downloaded.
+- **Steam Link** starts at 15 Mbit/s instead of Automatic, for a steadier picture
+  (change it in Steam Link's own settings).
+
+**Console**
+
+- **USB-C audio**: headsets, DACs and microphones. Thanks to DEV1lmig!
+- **Clamshells: Open Lid to Wake** (Settings → Power).
+- **Wi-Fi**: WPA3 networks, faster transfers, and the console moves to a stronger
+  access point when the signal gets weak. **Bluetooth**: the console shows up as
+  "nuubOS".
+- Updates can now come from more download hosts: they are served from SourceForge.
+
+**Fixes**
+
+- PICO-8 games could close when loading a save state.
+- A thin flickering line at the bottom of 720x480 screens (RG34XX family). Thanks to
+  thiagoa!
+- Some videos (for example 1480x1080) crashed or showed garbage.
+- Ports on SD2 did not start after a restart; the Miracast encoder download failed at
+  once.
+- RG40XX H: black screen after waking at the lowest brightness. Thanks to DEV1lmig!
+
 ## 1.0.0-rc.4 (fourth release candidate)
 
 **The biggest update so far**: settings for whole systems, your own button layout per
