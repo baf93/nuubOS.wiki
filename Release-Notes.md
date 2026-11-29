@@ -4,6 +4,29 @@ What changed in each published build. The console shows the same list under
 **Settings → System → Software Update → What's New**. Known problems:
 [Known Issues](Known-Issues).
 
+## 1.0.0-rc.6 (sixth release candidate)
+
+**The golden image for 1.0.0**: bug fixes only. Unless a critical bug shows up, it
+becomes **nuubOS 1.0.0 "Atlas"** about a week later. Consoles on RC 5 update
+themselves: **Settings → System → Software Update**. If Wi-Fi does not work on your
+console with RC 5, flash the RC 6 image instead.
+
+- **Wi-Fi** works again on the consoles that lost it with RC 5 (for example the
+  RG34XX SP) and is steadier while streaming.
+- **Clamshells** no longer wake up by themselves right after going to sleep with Open
+  Lid to Wake off, which drained the battery overnight. Waking with the power key is
+  no longer reported as a lid wake. Thanks to thiagoa!
+- **NES**: PAL-only games run at the right speed even when the file name has no
+  region.
+- **Saturn**: the US/EU BIOS is recognized in BIOS Files.
+- **PortMaster**: ports from a Mac package finish installing.
+- **Updates** also come from GitHub when the main download host does not answer
+  properly.
+- **Fast Startup** and **Open Lid to Wake** moved to **Settings → System →
+  EXPERIMENTAL**.
+- The license and source package of each release is much smaller: the source code is
+  shared between releases on SourceForge.
+
 ## 1.0.0-rc.5 (fifth release candidate)
 
 **The last release candidate before 1.0.0**: a cleaner Settings layout, fixes for what

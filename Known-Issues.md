@@ -18,7 +18,7 @@ tested yet. Please report anything else in the
 ## Stability
 
 - Random freezes or restarts on some consoles (clamshells in particular) went away
-  with **Fast Startup** off, the default since RC 3 (**Settings → Power**).
+  with **Fast Startup** off, the default since RC 3 (**Settings → System → EXPERIMENTAL**).
 - Rare whole-console freezes or restarts during long, heavy Wi-Fi transfers or
   heavy games came from a memory voltage set too low on every supported model; fixed
   in RC 4. If you still see one, note what you were doing and report it.
@@ -26,6 +26,13 @@ tested yet. Please report anything else in the
   the game running invisibly; restart the console.
 
 ## Games
+
+- PSP: in some games, RetroArch's Auto Frameskip together with a frameskip value makes
+  the game run too fast. If a PSP game runs fast, set **Frameskip** to Off in its
+  Game Settings.
+- Covers from libretro thumbnails: the libretro thumbnail server is not answering at
+  the moment, so the libretro source finds no covers. ScreenScraper and TheGamesDB
+  are not affected.
 
 - PSP: heavy 3D games draw fewer frames (they keep full game speed); right after
   loading, a heavy scene can take a few seconds to settle.

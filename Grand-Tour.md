@@ -175,8 +175,8 @@ that apply to everyone.
 | [Controllers & Input](Settings-Controllers-and-Input) | Players, remapping, Confirm/Back swap, vibration, RGB lights |
 | [Gaming](Settings-Gaming) | Achievements, save slots, hotkeys, picture position, bezels, CRT, System Settings, library, metadata, BIOS |
 | [Display & Audio](Settings-Display-and-Audio) | Brightness, audio output, sounds, screen casting |
-| [Power](Settings-Power) | Battery Saver, sleep, HyperSleep, Fast Startup, power button, charge limit, battery |
-| [System](Settings-System) | Storage (data and ports on SD2), updates, information, backup, recovery, reset |
+| [Power](Settings-Power) | Battery Saver, sleep, HyperSleep, power button, charge limit, battery |
+| [System](Settings-System) | Storage (data and ports on SD2), updates, information, backup, recovery, reset, experimental features |
 
 ---
 

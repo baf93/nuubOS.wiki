@@ -37,6 +37,18 @@ Storage, updates, information, and the tools for when something goes wrong.
 : - **Full Factory Reset**: like Factory Reset, and also erases every user's saves, states, screenshots and app data. Games and BIOS files are kept.
 : Each reset asks you to press again to confirm (the full one once more). See [Troubleshooting](Troubleshooting#recovery).
 
+
+## EXPERIMENTAL
+
+Features that can make some consoles unstable. Each asks for a second press before it
+turns on.
+
+**Fast Startup**
+: Off (default): the console checks its memory at every start, which can help if it freezes or restarts by itself. On: starts about 5 seconds faster, but on some consoles it can make them freeze or restart by itself. If your console freezes or restarts on its own, turn it off first.
+
+**Open Lid to Wake** (clamshells only)
+: Off (default): closing the lid uses HyperSleep, and only the power button wakes the console. On: opening the lid wakes it, but sleep with the lid closed uses more battery.
+
 ---
 
 Settings: [General](Settings-General) · [Connectivity](Settings-Connectivity) · [Controllers & Input](Settings-Controllers-and-Input) · [Gaming](Settings-Gaming) · [Display & Audio](Settings-Display-and-Audio) · [Power](Settings-Power) · [System](Settings-System)

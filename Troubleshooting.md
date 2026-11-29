@@ -6,7 +6,7 @@
   match one of the [Supported Devices](Supported-Devices) (upper/lower case,
   spaces, quotes and Windows line endings do not matter).
 - The console freezes or restarts by itself: check that **Fast Startup** is off in
-  **Settings → Power**.
+  **Settings → System → EXPERIMENTAL**.
 - Black or garbled screen on an RG35XX/RG34XX/RG40XX: try the `-v2` or `-v6` variant
   of your device name.
 - Write the card again with Raspberry Pi Imager ([Installation](Installation)); try
