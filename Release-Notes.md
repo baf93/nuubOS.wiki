@@ -6,7 +6,7 @@ What changed in each published build. The console shows the same list under
 
 ## 1.0.0 "Atlas"
 
-**Welcome to your new gaming home!** nuubOS 1.0 "Atlas" is here: the first stable
+**Welcome to your new retro gaming home!** nuubOS 1.0 "Atlas" is here: the first stable
 release. Six release candidates and weeks of community testing later, it is ready for
 everyone. Small System. Big Adventures.
 
