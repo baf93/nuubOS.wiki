@@ -34,8 +34,8 @@ everyone. Small System. Big Adventures.
 - **Wi-Fi** reconnects more reliably after sleep. Thanks to thiagoa!
 
 **The Atlas challenge:** somewhere in nuubOS 1.0 there is an easter egg. Find it,
-take a photo and share it with the [nuubOS community](https://discord.gg/VHfUANfVvX). No
-spoilers!
+take a photo and share it on your favourite social network or with the
+[nuubOS community](https://discord.gg/VHfUANfVvX). No spoilers!
 
 Thank you to everyone who tested the release candidates and reported what they
 found. What comes next: the
