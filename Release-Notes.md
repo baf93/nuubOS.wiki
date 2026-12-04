@@ -6,9 +6,9 @@ What changed in each published build. The console shows the same list under
 
 ## 1.0.0 "Atlas"
 
-**nuubOS 1.0 is here: the first stable release.** Six release candidates and a lot
-of community testing later, nuubOS is ready for everyone. Small System. Big
-Adventures.
+**Welcome to your new gaming home!** nuubOS 1.0 "Atlas" is here: the first stable
+release. Six release candidates and weeks of community testing later, it is ready for
+everyone. Small System. Big Adventures.
 
 - **A console home screen**: Recently Played, systems, collections, tags, Find a
   Game and cover art. One press continues where you left off.
@@ -32,7 +32,10 @@ Adventures.
 - **Game scraping** no longer stops when an online source does not answer.
 - **Amiga and Neo Geo** games start with the BIOS files you have.
 - **Wi-Fi** reconnects more reliably after sleep. Thanks to thiagoa!
-- Something new is hiding in **System Information**.
+
+**The Atlas challenge:** somewhere in nuubOS 1.0 there is an easter egg. Find it,
+take a photo and share it on the [nuubOS Discord](https://discord.gg/VHfUANfVvX). No
+spoilers!
 
 Thank you to everyone who tested the release candidates and reported what they
 found. What comes next: the
