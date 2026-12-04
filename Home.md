@@ -65,8 +65,7 @@ controls. Pick who is playing when the console starts.
 | ![Music](images/media_np.png) | ![Moonlight](images/moonlight_pcs.png) |
 | **A real music and video player.** Hi-res FLAC, your NAS, Jellyfin. Turn the screen off and keep listening. | **Stream your PC games** with Moonlight or Steam Link. |
 
-- **Plug it into your TV** and get a 1080p interface built for the sofa. It even works
-  as a **TV box with no battery and no screen**.
+- **Plug it into your TV** and get a 1080p interface built for the sofa.
 - **Cast your screen** to a Chromecast, a Windows PC or a DLNA TV.
 - **Sync your saves** between consoles and your PC with Syncthing: no cloud, no account.
 - **Manage it from your browser**: drop games and BIOS files, change settings.
