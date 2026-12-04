@@ -20,7 +20,7 @@ everyone. Small System. Big Adventures.
 - **A profile for everyone**: saves, language, controls and Mood of their own.
 - **PC game streaming** from your computer, **screen casting** to your TV.
 - **Music and video**, also from network folders and your media server.
-- **HDMI** up to 1080p, or a TV box without battery and screen.
+- **HDMI** up to 1080p, switching between TV and screen by itself.
 - **Web control panel**, file sharing, SSH, save sync between your consoles.
 - **Signed updates** with automatic rollback, one-button backups, 29 languages, no
   telemetry.
