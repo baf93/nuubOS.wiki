@@ -12,16 +12,16 @@ everyone. Small System. Big Adventures.
 
 - **A console home screen**: Recently Played, systems, collections, tags, Find a
   Game and cover art. One press continues where you left off.
-- **About 80 systems**, tuned for the H700: save states that never get lost, settings
+- **About 80 systems**, from the 8-bit classics to 3D handhelds and home consoles, tuned for this hardware: save states that never get lost, settings
   and controls per game and per system, bezels and a CRT look.
-- **RetroAchievements** with Hardcore Mode, cheats, disc change and netplay on your
+- **Achievements** with Hardcore Mode, cheats, disc change and netplay on your
   Wi-Fi.
-- **PortMaster**: PC games and engines ported to handhelds, each in its own sandbox.
+- **Ported PC games and engines**, installed from the console, each in its own sandbox.
 - **A profile for everyone**: saves, language, controls and Mood of their own.
-- **PC streaming** with Moonlight and Steam Link, **screen casting** to your TV.
-- **Music and video**, also from network folders and Jellyfin.
+- **PC game streaming** from your computer, **screen casting** to your TV.
+- **Music and video**, also from network folders and your media server.
 - **HDMI** up to 1080p, or a TV box without battery and screen.
-- **Web control panel**, file sharing, SSH, Syncthing between your consoles.
+- **Web control panel**, file sharing, SSH, save sync between your consoles.
 - **Signed updates** with automatic rollback, one-button backups, 29 languages, no
   telemetry.
 
@@ -30,11 +30,11 @@ everyone. Small System. Big Adventures.
 
 - **Web Administration** works again.
 - **Game scraping** no longer stops when an online source does not answer.
-- **Amiga and Neo Geo** games start with the BIOS files you have.
+- **Computer and arcade systems** start with the BIOS files you have.
 - **Wi-Fi** reconnects more reliably after sleep. Thanks to thiagoa!
 
 **The Atlas challenge:** somewhere in nuubOS 1.0 there is an easter egg. Find it,
-take a photo and share it on the [nuubOS Discord](https://discord.gg/VHfUANfVvX). No
+take a photo and share it with the [nuubOS community](https://discord.gg/VHfUANfVvX). No
 spoilers!
 
 Thank you to everyone who tested the release candidates and reported what they
