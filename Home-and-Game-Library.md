@@ -17,7 +17,7 @@ Home has three rows. Move between them with up and down:
   Terminal and RetroArch (see below).
 
 Going past the last item of a row brings you back to the first (turn it off in
-**Settings → Gaming → Wrap Around Rows**).
+**Settings → Library → Wrap Around Rows**).
 
 The top bar shows your name, the time, battery, Wi-Fi, Bluetooth headphones,
 connected controllers and a mute icon when the sound is off. Home can play background music

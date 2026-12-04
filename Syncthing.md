@@ -19,7 +19,7 @@ syncs.
 | *Settings → Gaming → Syncthing* |   |
 
 
-**Settings → Gaming → SYNCTHING → Syncthing** on. With no device yet, a guided setup
+**Settings → Gaming → SAVES → Syncthing** on. With no device yet, a guided setup
 opens:
 
 1. **What is the other device?** Another console, a computer or server, or an

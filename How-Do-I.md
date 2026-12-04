@@ -25,7 +25,7 @@ Press **Select** on Home and type part of the name, or filter by system, decade,
 genre, players. See [Find a Game](Home-and-Game-Library#find-a-game).
 
 **...get covers and descriptions?**
-**Settings → Gaming → Get Metadata for All Games** (Wi-Fi needed). For one game:
+**Settings → Library → Get Metadata for All Games** (Wi-Fi needed). For one game:
 **top button** on it → **Get Metadata**. See [Game Metadata](Game-Metadata).
 
 **...fix a wrong cover or a game that is not found?**
@@ -107,7 +107,7 @@ Assignment** during a game.
 **Settings → Controllers & Input → Controllers** → your controller → remap.
 
 **...change the game hotkeys?**
-**Settings → Gaming → Game Hotkeys.**
+**Settings → Controllers & Input → Game Hotkeys.**
 
 ## Users
 

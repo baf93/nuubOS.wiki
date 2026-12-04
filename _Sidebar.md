@@ -20,6 +20,7 @@
   - [Connectivity](Settings-Connectivity)
   - [Controllers & Input](Settings-Controllers-and-Input)
   - [Gaming](Settings-Gaming)
+  - [Library](Settings-Library)
   - [Display & Audio](Settings-Display-and-Audio)
   - [Power](Settings-Power)
   - [System](Settings-System)
@@ -60,6 +61,7 @@
 
 **About**
 - [Release Notes](Release-Notes)
+- [Roadmap](https://github.com/baf93/nuubOS/blob/main/ROADMAP.md)
 - [Privacy](Privacy)
 - [License](License)
 - [Technical docs](https://github.com/baf93/nuubOS/blob/main/docs/technical/README.md)

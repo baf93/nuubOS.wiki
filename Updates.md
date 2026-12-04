@@ -8,7 +8,9 @@ do not need to reflash the card.
 **Stable** for everyone, **RC** (release candidates, bug fixes only) and **Nightly**
 (testers). Choose it in **Update Channel**; a console flashed with an image follows
 that image's channel. Moving to a channel whose newest version is older than yours
-installs nothing until a newer one is published there. Versions and channels are
+installs nothing until a newer one is published there. A console on RC or Nightly
+also gets a Stable release when it is newer than what it runs: consoles on a 1.0
+release candidate are offered 1.0.0 by themselves. Versions and channels are
 explained in [Releases](Releases).
 
 ## How it works

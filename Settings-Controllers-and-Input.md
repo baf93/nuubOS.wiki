@@ -22,12 +22,18 @@ Which controller is which player, what every button does, and the console's rumb
 **Swap Confirm/Back Buttons**
 : Use the opposite face button to confirm in menus (Home, Settings, Quick Menu, keyboard): the right button confirms, the bottom one goes back. Per user. Games are not affected: their buttons stay as they are, or as you remapped them.
 
-Mappings are per user: everyone can have their own. Hotkeys used in games are in [Gaming](Settings-Gaming) → Game Hotkeys.
+**Game Hotkeys**
+: Change the **Menu + button** shortcuts used in games (save, load, fast forward, screenshot...). See [Controls](Controls#in-games-hotkeys).
 
-## RUMBLE & LIGHTING
+Mappings and hotkeys are per user: everyone can have their own.
 
-**Vibration**
-: Opens **Vibration Intensity** and **Test Rumble**. Vibration Intensity, for the console's own motor and your controllers: **Off**, **Light** (default: skips the faintest vibration some games keep sending, so the console does not buzz all the time) or **Strong** (every vibration the game asks for). Games that rumble also rumble your Bluetooth or USB controller.
+## RUMBLE (RUMBLE & LIGHTING on consoles with RGB lights)
+
+**Vibration Intensity**
+: For the console's own motor and your controllers: **Off**, **Light** (default: skips the faintest vibration some games keep sending, so the console does not buzz all the time) or **Strong** (every vibration the game asks for). Games that rumble also rumble your Bluetooth or USB controller.
+
+**Test Rumble**
+: A short vibration at the chosen intensity.
 
 **RGB Lighting** (RG40XX H/V, RG CubeXX)
 : The lights around the sticks: effect (Aurora, Spectrum, Breathe, Orbit, Battery...), colour, brightness, and which events light them up. In Battery Saver the lights run slower and dimmer.
@@ -36,4 +42,4 @@ More: [Controls](Controls).
 
 ---
 
-Settings: [General](Settings-General) · [Connectivity](Settings-Connectivity) · [Controllers & Input](Settings-Controllers-and-Input) · [Gaming](Settings-Gaming) · [Display & Audio](Settings-Display-and-Audio) · [Power](Settings-Power) · [System](Settings-System)
+Settings: [General](Settings-General) · [Connectivity](Settings-Connectivity) · [Controllers & Input](Settings-Controllers-and-Input) · [Gaming](Settings-Gaming) · [Library](Settings-Library) · [Display & Audio](Settings-Display-and-Audio) · [Power](Settings-Power) · [System](Settings-System)

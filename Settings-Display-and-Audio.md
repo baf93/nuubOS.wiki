@@ -50,19 +50,8 @@ The screen, where the sound goes, and the console's own sounds.
 **Power Sounds**
 : Sounds at start-up, sleep and power off.
 
-## SCREEN CASTING
-
-**Sound on the TV**
-: When you cast the screen, the sound plays on the TV too.
-
-**Casting Latency**
-: **Low** suits playing; **Smooth** copes better with a weak Wi-Fi.
-
-**Miracast Encoder**
-: Casting to Windows PCs and Miracast TVs needs the free OpenH264 video codec from Cisco. Choose this row to download it once; then it shows *Installed*.
-
 More: [TV and HDMI](TV-and-HDMI) · [Screen Casting](Screen-Casting) · [Media Player](Media-Player).
 
 ---
 
-Settings: [General](Settings-General) · [Connectivity](Settings-Connectivity) · [Controllers & Input](Settings-Controllers-and-Input) · [Gaming](Settings-Gaming) · [Display & Audio](Settings-Display-and-Audio) · [Power](Settings-Power) · [System](Settings-System)
+Settings: [General](Settings-General) · [Connectivity](Settings-Connectivity) · [Controllers & Input](Settings-Controllers-and-Input) · [Gaming](Settings-Gaming) · [Library](Settings-Library) · [Display & Audio](Settings-Display-and-Audio) · [Power](Settings-Power) · [System](Settings-System)

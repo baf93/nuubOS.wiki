@@ -29,7 +29,7 @@ emulators may not load.
 
 **What happens to my games if I take out the SD2 card?**
 Nothing is lost. Its games are hidden (or shown as *Unavailable* if you turn on
-**Settings → Gaming → Show Unavailable Games**) and come back with their history as
+**Settings → Library → Show Unavailable Games**) and come back with their history as
 soon as you put the card back. Saves always live on SD1.
 
 **Why is a game slow?**
@@ -73,8 +73,8 @@ Every controller labels its buttons differently; the dots show the position of t
 button to press. See [Controls](Controls).
 
 **What do Nightly, RC and Stable mean?**
-Nightly: newest work, for testers. RC: a release candidate, almost final. Stable: the
-tested release. See [Releases](Releases).
+Nightly: newest work, for testers. RC: a release candidate of the next version, almost
+final. Stable: the tested release, for everyone (1.0 "Atlas" now). See [Releases](Releases).
 
 **Can I use RetroArch's menu?**
 Yes: **Home → Applications → RetroArch** opens it without a game. To reach it during

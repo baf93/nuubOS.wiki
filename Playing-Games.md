@@ -135,7 +135,7 @@ achievements you unlock are kept and sent when you are back online.
 Quick Menu → **Cheats** during a game. nuubOS finds cheat files for the game in:
 
 - `cheats/<system>/<game name>.cht` on internal storage (your own files), and
-- the libretro cheat collection: download it once in **Settings → Gaming → Cheat
+- the libretro cheat collection: download it once in **Settings → Library → Cheat
   Collection** (about 37 MB).
 
 Choose a list, then switch the cheats on or off. Your choice is remembered for that

@@ -4,6 +4,40 @@ What changed in each published build. The console shows the same list under
 **Settings → System → Software Update → What's New**. Known problems:
 [Known Issues](Known-Issues).
 
+## 1.0.0 "Atlas"
+
+**nuubOS 1.0 is here: the first stable release.** Six release candidates and a lot
+of community testing later, nuubOS is ready for everyone. Small System. Big
+Adventures.
+
+- **A console home screen**: Recently Played, systems, collections, tags, Find a
+  Game and cover art. One press continues where you left off.
+- **About 80 systems**, tuned for the H700: save states that never get lost, settings
+  and controls per game and per system, bezels and a CRT look.
+- **RetroAchievements** with Hardcore Mode, cheats, disc change and netplay on your
+  Wi-Fi.
+- **PortMaster**: PC games and engines ported to handhelds, each in its own sandbox.
+- **A profile for everyone**: saves, language, controls and Mood of their own.
+- **PC streaming** with Moonlight and Steam Link, **screen casting** to your TV.
+- **Music and video**, also from network folders and Jellyfin.
+- **HDMI** up to 1080p, or a TV box without battery and screen.
+- **Web control panel**, file sharing, SSH, Syncthing between your consoles.
+- **Signed updates** with automatic rollback, one-button backups, 29 languages, no
+  telemetry.
+
+**New since 1.0.0-rc.6** (consoles on a release candidate update themselves:
+**Settings → System → Software Update**):
+
+- **Web Administration** works again.
+- **Game scraping** no longer stops when an online source does not answer.
+- **Amiga and Neo Geo** games start with the BIOS files you have.
+- **Wi-Fi** reconnects more reliably after sleep. Thanks to thiagoa!
+- Something new is hiding in **System Information**.
+
+Thank you to everyone who tested the release candidates and reported what they
+found. What comes next: the
+[Roadmap](https://github.com/baf93/nuubOS/blob/main/ROADMAP.md).
+
 ## 1.0.0-rc.6 (sixth release candidate)
 
 **The golden image for 1.0.0**: bug fixes only. Unless a critical bug shows up, it

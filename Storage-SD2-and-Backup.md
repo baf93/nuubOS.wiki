@@ -60,7 +60,7 @@ Ports have their own switch: [Ports and PortMaster](Ports-and-PortMaster).
 
 One backup of the whole console, kept up to date automatically.
 
-**Settings → System → Troubleshooting → Backup**:
+**Settings → System → Backup**:
 
 - **Automatic Backup** (on by default): after you play, once a day, and when the
   destination appears. Never during a game.

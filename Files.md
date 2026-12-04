@@ -73,7 +73,7 @@ is kept on the console only.
 ## Good to know
 
 - A game copied with **Add to Library** shows up on Home at once. A game copied with
-  plain Copy shows up after **Settings → Gaming → Scan for New Games** (or the next
+  plain Copy shows up after **Settings → Library → Scan for New Games** (or the next
   start).
 - Hidden system folders and files are not shown, so you cannot break the console
   from Files.

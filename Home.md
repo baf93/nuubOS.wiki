@@ -11,7 +11,7 @@ Switch it on, pick a game, play. On the go, on your TV, with your family.</p>
   <a href="Installation"><b>Install in 5 minutes</b></a> ·
   <a href="Supported-Devices"><b>Supported devices</b></a>
 </p>
-<p align="center"><b>Now: 1.0.0-rc.6</b>, the golden image for 1.0.0 "Atlas" · <a href="Releases">All releases</a> · <a href="Release-Notes">What's new</a></p>
+<p align="center"><b>Now: nuubOS 1.0 "Atlas"</b>, the first stable release · <a href="Releases">All releases</a> · <a href="Release-Notes">What's new</a> · <a href="https://github.com/baf93/nuubOS/blob/main/ROADMAP.md">Roadmap</a></p>
 <p align="center"><sub>No games, BIOS or copyrighted files included: you bring your own, legally. <a href="#no-games-no-bios-no-copyrighted-content">Why?</a></sub></p>
 
 ---
@@ -98,9 +98,10 @@ not just stretch the picture.
 4. **[Take the Grand Tour](Grand-Tour)**: every screen, one stop at a time.
 5. Looking for something specific? **[How do I...?](How-Do-I)** has the steps.
 
-> **nuubOS 1.0.0 is in its release candidate phase.** Only bug fixes go in until
-> 1.0.0. Keep a copy of your saves, read the [Known Issues](Known-Issues), and report
-> problems in the [issue tracker](https://github.com/baf93/nuubOS/issues).
+> **nuubOS 1.0 "Atlas" is here: the first stable release.** Read the
+> [Known Issues](Known-Issues), see what comes next in the
+> [Roadmap](https://github.com/baf93/nuubOS/blob/main/ROADMAP.md), and report problems
+> in the [issue tracker](https://github.com/baf93/nuubOS/issues).
 >
 > 💬 **Join the [nuubOS Discord](https://discord.gg/VHfUANfVvX)**: help, testing on your device, your setups
 > and the news first.

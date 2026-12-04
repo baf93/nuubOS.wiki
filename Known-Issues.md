@@ -1,8 +1,11 @@
 # Known Issues
 
-nuubOS 1.0.0 is a **release candidate**. This page lists what is known not to work or not to be
-tested yet. Please report anything else in the
-[issue tracker](https://github.com/baf93/nuubOS/issues).
+What is known not to work, or not to be tested yet, in **nuubOS 1.0 "Atlas"**. Fixes
+come as 1.0.x updates; the [Roadmap](https://github.com/baf93/nuubOS/blob/main/ROADMAP.md)
+shows their status and what 1.1 "Beacon" brings. Please report anything else in the
+[issue tracker](https://github.com/baf93/nuubOS/issues) or on
+[Discord](https://discord.gg/VHfUANfVvX), with a diagnostic report (**Settings → System
+→ Troubleshooting → Diagnostics**).
 
 ## Devices
 
@@ -11,6 +14,11 @@ tested yet. Please report anything else in the
   model is expected to work but is untested: lid, rotated screen (RG28XX), 720x480
   screen (RG34XX), sticks and lights may need fixes.
 - RG35XX Pro: brightness control (new backlight driver) is untested.
+- RG28XX: some units show no picture
+  ([#50](https://github.com/baf93/nuubOS/issues/50)).
+- RG34XX SP: on some units Wi-Fi does not connect.
+- RG35XX SP: once, after a whole night of sleep, the console woke with no sound and a
+  frozen game. If it happens to you, create a diagnostic report before restarting.
 - RG35XX SP: one unit stops at a black screen after the boot logo with
   `DEVICE=rg35xx-sp` (another boots fine). If yours does, please send the
   `nuubos-debug` folder from the NUUBOS_BOOT drive in an issue.
@@ -30,6 +38,10 @@ tested yet. Please report anything else in the
 - PSP: in some games, RetroArch's Auto Frameskip together with a frameskip value makes
   the game run too fast. If a PSP game runs fast, set **Frameskip** to Off in its
   Game Settings.
+- Nintendo DS: graphics glitches in some games
+  ([#34](https://github.com/baf93/nuubOS/issues/34)).
+- Arcade: some CPS games show a wrong name in the library.
+- Covers and game info: some PlayStation games are not found.
 - Covers from libretro thumbnails: the libretro thumbnail server is not answering at
   the moment, so the libretro source finds no covers. ScreenScraper and TheGamesDB
   are not affected.
@@ -50,6 +62,10 @@ tested yet. Please report anything else in the
 - Rumble: controllers whose Linux driver has no rumble support (for example some
   8BitDo pads over Bluetooth) do not rumble.
 - Netplay works only on the local network.
+- 32-bit ports (many PortMaster ports) do not run yet: they come with 1.1 "Beacon".
+  Some 3D scenes of native ports can stop with GPU errors
+  ([#44](https://github.com/baf93/nuubOS/issues/44)). The PortMaster file patcher's
+  animated background shakes ([#40](https://github.com/baf93/nuubOS/issues/40)).
 - Ports made for X11 only do not start yet. With an Xbox-style controller, A and B
   are swapped in ports (they follow the console's labels).
   See [Ports and PortMaster](Ports-and-PortMaster).
@@ -63,6 +79,9 @@ tested yet. Please report anything else in the
   DLNA TVs).
 
 ## Other
+
+- Web Administration: the Audio page can fail in the first seconds after the console
+  starts; open it again a moment later.
 
 - Translations: most of the 29 languages were written by machine and need review by
   native speakers. Corrections are welcome.

@@ -9,13 +9,16 @@ update themselves over Wi-Fi: see [Updates](Updates).
 
 | | |
 |---|---|
-| **Release candidate** | **1.0.0-rc.6**: the golden image for nuubOS 1.0.0 "Atlas". [What's new](Release-Notes#100-rc6-sixth-release-candidate) |
-| **Nightly** | `1.0.0-nightly.<date>`: the newest work, for testers |
-| **Stable** | 1.0.0 comes after the release candidates, once every supported device has been checked |
+| **Stable** | **1.0.0 "Atlas"**: the first stable release. [What's new](Release-Notes#100-atlas) |
+| **Release candidate** | Release candidates of the next version, when there is one |
+| **Nightly** | `1.1.0-nightly.<date>`: the newest work towards 1.1 "Beacon", for testers |
 
 Download the file ending in `-anbernic-h700.img.xz` and follow
 [Installation](Installation). One image works on every
 [supported device](Supported-Devices).
+
+What comes next, and the known bugs of the current release: the
+[Roadmap](https://github.com/baf93/nuubOS/blob/main/ROADMAP.md).
 
 ## Channels
 
@@ -34,7 +37,7 @@ nuubOS versions are `MAJOR.MINOR.PATCH`, the way most software counts:
 
 | Example | What it means |
 |---|---|
-| `1.0.0` | A stable release |
+| `1.0.0` | A stable release; every `MAJOR.MINOR` also has a codename (1.0 "Atlas", 1.1 "Beacon") |
 | `1.0.1` | Bug fixes for 1.0.0 |
 | `1.1.0` | New features |
 | `2.0.0` | A big change, for example one that needs a fresh installation |
@@ -49,6 +52,7 @@ with any bug.
 
 | Version | Date | Channel | Notes |
 |---|---|---|---|
+| 1.0.0-rc.1 … 1.0.0-rc.6 | 20 October – 29 November 2026 | RC | [Release Notes](Release-Notes) |
 | 0.5 nightly 2 (`v0.5-1792346944`) | 18 October 2026 | Nightly | [Release Notes](Release-Notes#05-nightly-2-build-1792346944-18-october-2026-tag-v05-1792346944) |
 | 0.5 nightly 1 (`v0.5-1792170322`) | 16 October 2026 | Nightly | [Release Notes](Release-Notes#05-nightly-1-build-1792170322-16-october-2026-tag-v05-1792170322) |
 

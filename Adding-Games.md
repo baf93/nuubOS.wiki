@@ -42,7 +42,7 @@ Pick whichever is easiest:
 4. **Card in your computer.** Copy into `roms/<system>/` on the USERDATA partition
    (exFAT, readable on Windows, macOS and Linux), or onto the SD2 card.
 
-After copying with methods 3 or 4, run **Settings → Gaming → Scan for New Games**
+After copying with methods 3 or 4, run **Settings → Library → Scan for New Games**
 (methods 1 and 2 scan by themselves; the console also scans at every start).
 
 ## Files that need care
@@ -70,12 +70,12 @@ Full guide: [Game Metadata](Game-Metadata).
 
 | | |
 |---|---|
-| ![Settings → Gaming → Library](images/gaming_library.png) |   |
-| *Settings → Gaming → Library* |   |
+| ![Settings → Library](images/library.png) |   |
+| *Settings → Library* |   |
 
 
 nuubOS can download covers, descriptions, release years and genres:
-**Settings → Gaming → Get Metadata for All Games** (or **Fill Missing Data**).
+**Settings → Library → Get Metadata for All Games** (or **Fill Missing Data**).
 Choose the source in **Metadata Source**:
 
 - **ScreenScraper** (the most complete; a free account at screenscraper.fr gives

@@ -74,7 +74,7 @@ removed, and it never contains games, saves or BIOS files. Attach it to your
 
 ## A game does not start
 
-- Check its BIOS files: **Settings → Gaming → BIOS Files** ([BIOS Files](BIOS-Files)).
+- Check its BIOS files: **Settings → Library → BIOS Files** ([BIOS Files](BIOS-Files)).
 - Arcade games need sets for the right emulator version ([Adding Games](Adding-Games#files-that-need-care)).
 - Try the other emulator: Game Details → Game Settings → Emulator.
 

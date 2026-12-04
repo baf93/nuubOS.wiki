@@ -7,15 +7,15 @@ them on Home, on the system pages and in Game Details, and uses them in Find a G
 
 | | |
 |---|---|
-| ![Settings → Gaming → Library](images/gaming_library.png) | ![Game Details](images/game_details.png) |
-| *Settings → Gaming → Library* | *What you get in Game Details* |
+| ![Settings → Library](images/library.png) | ![Game Details](images/game_details.png) |
+| *Settings → Library* | *What you get in Game Details* |
 
 Metadata is downloaded **only when you ask for it**. Nothing is fetched in the
 background.
 
 ## Choose a source
 
-**Settings → Gaming → LIBRARY → Metadata Source**:
+**Settings → Library → COVERS & INFO → Metadata Source**:
 
 | Source | What it gives | Account |
 |---|---|---|
@@ -61,7 +61,7 @@ In **Game Details** (top face button on a game):
   - **Search System**: the system to search in, for a port of a game from another
     system (a fan port of a console game, for example).
   - **Cover Region**: the box art region of this game only; by default it follows
-    **Settings → Gaming → Cover Region**.
+    **Settings → Library → Cover Region**.
 
 ## Your own covers and information
 

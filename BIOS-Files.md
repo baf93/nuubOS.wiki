@@ -8,8 +8,8 @@ ideally dumped from hardware you own.
 
 | | |
 |---|---|
-| ![Settings → Gaming → BIOS Files](images/bios.png) |   |
-| *Settings → Gaming → BIOS Files* |   |
+| ![Settings → Library → BIOS Files](images/bios.png) |   |
+| *Settings → Library → BIOS Files* |   |
 
 
 Copy them into the `bios` folder on internal storage (USERDATA), with the **exact
@@ -21,7 +21,7 @@ If you copy a file that belongs in a sub-folder (for example `naomi.zip`, which 
 in `dc/`) straight into `bios/`, nuubOS moves it into the right sub-folder by itself,
 after checking it when its checksum is known.
 
-On the console, **Settings → Gaming → BIOS Files** lists your systems first, then
+On the console, **Settings → Library → BIOS Files** lists your systems first, then
 the others, and checks each file: *ready*, *missing*, or *invalid* (a known file
 whose checksum does not match).
 
@@ -78,7 +78,7 @@ accurate boot, fewer compatibility problems):
 | Pokémon Mini | `bios.min` |
 | Amiga | `kick34005.A500`, `kick37175.A500`, `kick40068.A1200` (most floppy games need a real Kickstart) |
 
-The exact list for every system is in **Settings → Gaming → BIOS Files**: it is
+The exact list for every system is in **Settings → Library → BIOS Files**: it is
 always up to date with the emulators of your nuubOS version.
 
 ## Console boot screens

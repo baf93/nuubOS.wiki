@@ -34,6 +34,19 @@ The console reconnects by itself to the networks it knows. 2.4 GHz and 5 GHz bot
 
 Headphones take the sound as soon as they connect (when the audio output is Automatic).
 
+## SCREEN CASTING (your own)
+
+Shown while screen casting is available. See [Screen Casting](Screen-Casting).
+
+**Sound on the TV**
+: When you cast the screen, the sound plays on the TV too.
+
+**Casting Latency**
+: **Low** suits playing; **Smooth** copes better with a weak Wi-Fi.
+
+**Miracast Encoder**
+: Casting to Windows PCs and Miracast TVs needs the free OpenH264 video codec from Cisco. Choose this row to download it once; then it shows *Installed*.
+
 ## SERVICES
 
 **SSH, SCP and SFTP**
@@ -46,7 +59,7 @@ Headphones take the sound as soon as they connect (when the audio output is Auto
 : The [Web Control Panel](Web-Control-Panel) in a browser: add games, change settings, browse the library. The row shows the address, for example `https://192.168.1.42`.
 
 **Tailscale**
-: Reach this console from anywhere through your tailnet (your own private network of devices, [tailscale.com](https://tailscale.com)). The first time, **Download** fetches Tailscale's own app (about 25 MB, from tailscale.com). Then turn it on and choose **Sign In**: scan the code with your phone, or open the address on another device, and sign in to Tailscale. The row then shows the console's tailnet address; SSH, File Sharing and Web Administration, when on, answer at this address too. **Sign Out** and **Remove** take the console out of your tailnet. New in 1.0.0-rc.2: feedback welcome.
+: Reach this console from anywhere through your tailnet (your own private network of devices, [tailscale.com](https://tailscale.com)). The first time, **Download** fetches Tailscale's own app (about 25 MB, from tailscale.com). Then turn it on and choose **Sign In**: scan the code with your phone, or open the address on another device, and sign in to Tailscale. The row then shows the console's tailnet address; SSH, File Sharing and Web Administration, when on, answer at this address too. **Sign Out** and **Remove** take the console out of your tailnet.
 
 **Password**
 : The one password of these three services (user `root`). Press the bottom button to show it.
@@ -58,4 +71,4 @@ Headphones take the sound as soon as they connect (when the audio output is Auto
 
 ---
 
-Settings: [General](Settings-General) · [Connectivity](Settings-Connectivity) · [Controllers & Input](Settings-Controllers-and-Input) · [Gaming](Settings-Gaming) · [Display & Audio](Settings-Display-and-Audio) · [Power](Settings-Power) · [System](Settings-System)
+Settings: [General](Settings-General) · [Connectivity](Settings-Connectivity) · [Controllers & Input](Settings-Controllers-and-Input) · [Gaming](Settings-Gaming) · [Library](Settings-Library) · [Display & Audio](Settings-Display-and-Audio) · [Power](Settings-Power) · [System](Settings-System)

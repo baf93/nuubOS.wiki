@@ -46,7 +46,7 @@ Menu; held together with another button, it runs a hotkey:
 | Menu + Select | Nintendo DS: next screen layout |
 | Menu + R2 | Nintendo DS: stylus on/off |
 
-Each user can change them: **Settings → Gaming → Game Hotkeys**.
+Each user can change them: **Settings → Controllers & Input → Game Hotkeys**.
 
 The power button, in a game, puts the console to sleep with a short press, or opens
 the power menu and pauses the game when you hold it. Sleep keeps the game where it

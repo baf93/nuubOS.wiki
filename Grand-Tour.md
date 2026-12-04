@@ -171,10 +171,11 @@ that apply to everyone.
 | Category | Inside |
 |---|---|
 | [General](Settings-General) | Profile, language, Mood, users, date and time, keyboard |
-| [Connectivity](Settings-Connectivity) | Wi-Fi, Bluetooth, SSH, file sharing, web panel |
-| [Controllers & Input](Settings-Controllers-and-Input) | Players, remapping, Confirm/Back swap, vibration, RGB lights |
-| [Gaming](Settings-Gaming) | Achievements, save slots, hotkeys, picture position, bezels, CRT, System Settings, library, metadata, BIOS |
-| [Display & Audio](Settings-Display-and-Audio) | Brightness, audio output, sounds, screen casting |
+| [Connectivity](Settings-Connectivity) | Wi-Fi, Bluetooth, screen casting, SSH, file sharing, web panel, Tailscale |
+| [Controllers & Input](Settings-Controllers-and-Input) | Players, remapping, Confirm/Back swap, game hotkeys, vibration, RGB lights |
+| [Gaming](Settings-Gaming) | System Settings, picture position, bezels, CRT, save slots, Syncthing, achievements, overlay |
+| [Library](Settings-Library) | Scan for games, covers and info, BIOS files, cheats |
+| [Display & Audio](Settings-Display-and-Audio) | Brightness, audio output, volume, sounds |
 | [Power](Settings-Power) | Battery Saver, sleep, HyperSleep, power button, charge limit, battery |
 | [System](Settings-System) | Storage (data and ports on SD2), updates, information, backup, recovery, reset, experimental features |
 

@@ -45,7 +45,7 @@ Some models were sold with a newer screen. The variant names end in `-v2` or `-v
 | Screen | 640x480 on most models, 720x720 on the RG CubeXX, 720x480 on the RG34XX family, 480x640 turned sideways on the RG28XX |
 | Analog sticks | Two on RG35XX H, RG35XX Pro, RG34XX SP, RG40XX H and RG CubeXX; one on RG40XX-V; none on the others |
 | RGB lights | RG40XX H/V and RG CubeXX |
-| Lid (closing puts the console to sleep, opening wakes it: Settings → Power → Open Lid to Wake) | RG35XX SP, RG34XX SP, RG SP |
+| Lid (closing puts the console to sleep, opening wakes it: Settings → System → EXPERIMENTAL → Open Lid to Wake) | RG35XX SP, RG34XX SP, RG SP |
 | Second card slot (SD2) | All models |
 | HDMI output | All models with an HDMI port |
 | Wi-Fi and Bluetooth | Models with Wi-Fi (Realtek RTL8821CS). The original RG35XX 2024 has none |

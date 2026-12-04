@@ -14,7 +14,8 @@ safe, or back it up, so you can go back to it.
 ## 1. Download
 
 Open the [download page](https://sourceforge.net/projects/nuubos/files/) and download
-`nuubOS-<version>-anbernic-h700.img.xz` from the newest version folder. Stable
+`nuubOS-<version>-anbernic-h700.img.xz` from the newest version folder (for example
+`v1.0.0`; the `channel-…` and `sources` folders are for the consoles and the license). Stable
 releases are also on the [GitHub Releases page](https://github.com/baf93/nuubOS/releases).
 
 Optional: check the download against `SHA256SUMS` from the same release.
