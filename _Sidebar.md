@@ -5,6 +5,7 @@
 **Get nuubOS**
 - [Supported Devices](Supported-Devices)
 - [Releases](Releases)
+- [Nightly Builds](Nightly-Builds)
 - [Installation](Installation)
 - [First Boot and Setup](First-Boot-and-Setup)
 - [Updates](Updates)

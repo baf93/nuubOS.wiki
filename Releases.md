@@ -11,7 +11,7 @@ update themselves over Wi-Fi: see [Updates](Updates).
 |---|---|
 | **Stable** | **1.0.0 "Atlas"**: the first stable release. [What's new](Release-Notes#100-atlas) |
 | **Release candidate** | Release candidates of the next version, when there is one |
-| **Nightly** | `1.1.0-nightly.<date>`: the newest work towards 1.1 "Beacon", for testers |
+| **Nightly** | `1.1.0-nightly.<date>`: the newest work towards 1.1 "Beacon", for testers. [Nightly Builds](Nightly-Builds) |
 
 Download the file ending in `-anbernic-h700.img.xz` and follow
 [Installation](Installation). One image works on every

@@ -2,7 +2,7 @@
 
 What changed in each published build. The console shows the same list under
 **Settings → System → Software Update → What's New**. Known problems:
-[Known Issues](Known-Issues).
+[Known Issues](Known-Issues). Nightly builds have their own page: [Nightly Builds](Nightly-Builds).
 
 ## 1.0.0 "Atlas"
 
