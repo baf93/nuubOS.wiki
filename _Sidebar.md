@@ -45,6 +45,7 @@
 - [Media Player](Media-Player)
 - [PC Streaming](PC-Streaming)
 - [Screen Casting](Screen-Casting)
+- [External Applications](External-Applications)
 
 **Connect**
 - [Wi-Fi and Bluetooth](Wi-Fi-and-Bluetooth)
