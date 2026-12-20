@@ -54,6 +54,13 @@ certutil -hashfile nuubOS-...img.xz SHA256        # Windows: compare by eye
 
    Spaces, quotes and Windows line endings around the name are fine.
 
+   Some models were sold with a newer screen and have their own name ending in `-v2`
+   or `-v6`, for example `rg40xx-v-v2` for newer RG40XX-V units. If the screen stays
+   black (or shows garbled colours) while you hear the boot music and the lights come
+   on, switch the console off and use the variant name: see
+   [Which variant do I have?](Supported-Devices#which-variant-do-i-have). Choosing the
+   wrong variant does not harm the console.
+
 4. Save the file and eject the card safely.
 
 > **Windows** may say that it needs to format other partitions of the card, or show

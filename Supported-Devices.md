@@ -34,9 +34,10 @@ Some models were sold with a newer screen. The variant names end in `-v2` or `-v
 (for "panel revision 6").
 
 - Start with the plain name (for example `rg35xx-plus`).
-- If the screen stays black or shows garbled colours after the boot logo should
-  appear, switch the card off, change the name to the variant (`rg35xx-plus-v6`)
-  and try again. Choosing the wrong variant does not harm the console.
+- If the screen stays black (even with the backlight on, the boot music playing and
+  the lights on) or shows garbled colours after the boot logo should appear,
+  switch the console off, change the name to the variant (`rg35xx-plus-v6`) and
+  try again. Choosing the wrong variant does not harm the console.
 
 ## What each model supports
 
