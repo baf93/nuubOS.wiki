@@ -39,6 +39,7 @@
   - [Arcade](Systems-Arcade)
   - [Computers](Systems-Computers)
   - [Fantasy Consoles and Engines](Systems-Fantasy-Consoles-and-Engines)
+- [Standalone Emulators](Standalone-Emulators)
 
 **Apps**
 - [Files](Files)

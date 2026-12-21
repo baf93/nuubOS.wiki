@@ -1,6 +1,6 @@
 # Systems and Emulators
 
-nuubOS plays games through [RetroArch](https://www.retroarch.com/) and libretro emulators ("cores") chosen and tuned for the H700: **84 systems**. Each system has a default emulator; where there are more, pick one per game in **Game Details → Game Settings → Emulator**. **Get More Emulators** in the same place downloads other cores from the libretro servers.
+nuubOS plays games through [RetroArch](https://www.retroarch.com/) and libretro emulators ("cores") chosen and tuned for the H700: **84 systems**. Each system has a default emulator; where there are more, pick one per game in **Game Details → Game Settings → Emulator**. **Get More Emulators** in the same place downloads other cores from the libretro servers. Since 1.1 Beacon nightly 4 some systems also have a [standalone emulator](Standalone-Emulators), and you can add your own.
 
 ## Browse by kind
 
