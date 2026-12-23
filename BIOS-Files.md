@@ -23,7 +23,9 @@ after checking it when its checksum is known.
 
 On the console, **Settings → Library → BIOS Files** lists your systems first, then
 the others, and checks each file: *ready*, *missing*, or *invalid* (a known file
-whose checksum does not match).
+whose checksum does not match). *Not verifiable* means the file is there but has no
+single correct checksum to compare it with, like the Nintendo DS `firmware.bin`:
+every DS has its own. That is normal and not an error.
 
 ## Required
 
@@ -85,3 +87,16 @@ always up to date with the emulators of your nuubOS version.
 
 With BIOS files present, you can choose whether games show the console's original
 boot logo: **Settings → Gaming → Console Boot Screens** (off by default).
+
+### Nintendo DS games don't start (white screen)
+
+The DS runs fine **without** any BIOS file. With all three files (`bios7.bin`,
+`bios9.bin`, `firmware.bin`) present and **Console Boot Screens** on, the emulator
+boots the real DS menu first. A firmware dumped from a DSi or 3DS, or a bad dump,
+hangs there on a white screen, for every game. To fix it:
+
+1. Turn **Settings → Gaming → Console Boot Screens** off, or remove `firmware.bin`
+   from the `bios` folder (or replace it with one dumped from a DS / DS Lite).
+2. If you quit a game while it was stuck, it may have saved its state on that white
+   screen: start the game fresh (Game Details → **Start from the Beginning**)
+   instead of continuing.
