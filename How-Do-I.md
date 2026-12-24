@@ -75,7 +75,10 @@ Gaming). See [Cheats](Playing-Games#cheats).
 **Settings → General → Language.** Each user has their own.
 
 **...change the colours?**
-**Settings → General → Mood.** See [Moods](Moods).
+**Settings → General → Mood.** See [Moods](Moods). From 1.1 nightly 4: **Settings → General → Theme**, see [Themes](Themes).
+
+**...make my own theme?**
+In the web panel: **Theme Editor**, see [Theme Studio](Theme-Studio). Or write it by hand: [Themes in Code](Themes-in-Code).
 
 **...turn off the music on Home?**
 **Settings → Display & Audio → Home Music**: set it to the lowest level.

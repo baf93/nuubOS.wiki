@@ -41,6 +41,66 @@ under **What's New** before you install. When 1.1.0 comes out, its
 [Release Notes](Release-Notes) sum them all up, and this list starts again with the
 nightlies of the version after.
 
+### 1.1.0 nightly 4 (24 December 2026)
+
+A big one: Vulkan for games, themes that change the whole look of nuubOS, and a faster
+start. This one is big, so something may need fixing: every report helps.
+
+- **Themes**: colors, fonts, backgrounds, sounds, Home and its lists, the top and
+  bottom bars, the login screen, menus, the Quick Menu and notifications, and the
+  layout of Home, the game list, Game Details and Start Game. See [Themes](Themes).
+- **Theme gallery** in **Settings → General → Theme**, and **six new themes**:
+  Kapow!, Jingle, Cartridge, Gazette, Lounge and Terminal.
+- **[Theme Studio](Theme-Studio)** (first beta) in the web panel's Theme Editor:
+  start from any theme, a copy or from scratch, click anything to restyle it, move
+  the pieces, design your own game cards, add your own fonts, icons and sounds, or
+  write the theme by hand ([Themes in Code](Themes-in-Code)). A theme store comes
+  later.
+- Themes can bring their own **bezels and shaders**.
+- **Faster start-up**, from power on to Home.
+- **Vulkan** for games is now the default: smoother, with less input lag (switch back
+  per game in **Game Settings → Video Driver**). **PPSSPP** runs as a standalone
+  emulator, now the default for its games.
+- **Bring your own emulators and apps**: safely sandboxed, yet fully part of nuubOS.
+- **Pocket Native** games, **PICO-8 with Splore** (bring your own
+  copy), **Java phone games**, **KOReader** for e-books and comics (it follows your
+  swapped A/B buttons too).
+- **USB file transfer**, **private networks**, **TV channel lists** in Media,
+  **480i/576i for CRT TVs** (experimental).
+- Music with the lid closed, new save folder choices (By Game Folder, One Folder),
+  Wait for Sync After Sleep, Re-download All Metadata, Advanced Search for more
+  systems, regional and hack folders as their own sections, Quick Menu on Sleep, a
+  battery percentage that learns from your own console, a Game Menu row for ported
+  games and Only Important Notifications in ported games too.
+- **Fixes** for Wi-Fi, Bluetooth, updates after sleep and sound after a long sleep.
+
+### 1.1.0 nightly 3 (18 December 2026)
+
+Fixes for what you reported, and the first new features.
+
+- **New Start Game page**: hold A on a game to see every save with its picture,
+  continue from the latest, start fresh, or delete a save with X.
+- **Game Details**: Start from the Beginning, and **Rename** to give a game your own
+  name in the list. **Game View**: games as a list instead of cards.
+- **Long lists show where you are**, and long names scroll in a loop.
+- **Text Size** (Default, Large, Extra Large), **Night Light** with strength and
+  schedule, and **Color Temperature** is back.
+- **Screenshots everywhere**: Menu + L2 also works in menus, the Quick Menu and
+  ported games.
+- **Better default picture**: games fill the screen keeping their shape, with a sharp
+  filter that avoids shimmering. New **LCD Grid** filter.
+- **Dual-screen games**: the emulator updated to its newest version, faster and more
+  accurate, with **Auto Swap Screens** in the Quick Menu. In-game saves move over by
+  themselves; save states made with the old version can't be loaded.
+- A second emulator for 8-bit home console games.
+- **Fixes**: heavy shaders at full speed again, Console Boot Screens and save states,
+  charge limit and battery percentage, more ported PC games start, volume changes and
+  VPN settings no longer lost.
+- **Lid closed for 3 hours** → deep sleep to save battery.
+- **Experimental**: power HDMI adapters from the battery.
+- **Battery logs wanted**: let the console run down fully once, save a Diagnostic
+  Report and post it on Discord, so each model gets its own battery curve.
+
 ### 1.1.0 nightly 2 (13 December 2026)
 
 Mostly fixes for what you reported after the first nightly. Thank you for every

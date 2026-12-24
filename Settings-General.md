@@ -21,6 +21,9 @@ These belong to the user who is playing now. Every user can have different ones.
 **Mood**
 : The colours of the interface. Each Mood is a complete colour set; the console and the web panel use the same one. See [Moods](Moods).
 
+**Theme** (1.1 nightly 4 and later, in place of Mood)
+: The whole look of nuubOS: opens the theme gallery with a picture of each theme; A uses one. See [Themes](Themes).
+
 ## USERS (whole console)
 
 **Manage Users**
